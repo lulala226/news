@@ -2,6 +2,87 @@
 // 每日排程新文章請插入陣列最前方（最新一期排在 index 0）
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-17-lignosat-wooden-satellite",
+    episode: "EP.03",
+    date: "2026-12-17",
+    category: "太空科技 · 傳統工藝",
+    titleZh: "不用螺絲和膠水的「木頭衛星」飛上太空？日本千年榫卯接上未來科技",
+    titleEn: "Made Without Screws or Glue: The Wooden Satellite That Flew to Space",
+    coverImage: "assets/post-2026-12-17-ep03.jpg",
+    storyParagraphs: [
+      "提到「人造衛星」，你腦中是不是立刻浮現閃閃發亮的金屬外殼？但日本京都大學與住友林業攜手研發的「LignoSat-1」，卻是一顆邊長只有 10 公分、重約 900 公克的迷你「木頭衛星」！它選用日本國產「朴木（honoki）」打造，更讓人驚豔的是，整座木質外框借鏡日本傳統木工「榫卯」技法，完全不用一顆螺絲或一滴膠水，就把木板緊緊卡合在一起，並於 2024 年 11 月搭火箭升空、12 月從國際太空站（ISS）正式釋放進軌道。",
+      "為什麼大費周章送木頭上太空？原來傳統鋁製衛星在任務結束、重返大氣層燒毀時，會留下大量氧化鋁微粒，長期下來可能影響高空環境與臭氧層；但木頭在沒有氧氣與水分的太空不會腐爛，回到大氣層時還能乾乾淨淨燃燒殆盡、不留有害金屬灰燼！雖然 LignoSat-1 在約四個月的軌道飛行中遇上無線電通訊失聯的難題、並於 2025 年 4 月重返大氣層燒毀，但它已率先替「木頭也能耐受宇宙極端溫差與輻射」寫下重要里程碑。"
+    ],
+    followUp: "最新動態追蹤（2025–2026）：LignoSat-1 雖因電源與天線訊號異常沒能成功傳回數據，團隊卻沒有停下腳步，透過故障樹分析鎖定原因後，在 2026 年持續推進改良版「LignoSat-1R」——把偶極天線改成 45 度斜角以避開電磁干擾、升級飛控軟體讓系統獨立觸發天線展開，並加上從國際太空站肉眼可見的 LED 電源指示燈，朝下一階段（目標 2027 會計年度）發射邁進；長遠甚至計畫打造木造月球與火星基地！",
+    takeaways: [
+      "「沒傳回訊號」不等於失敗，而是升級的起點：LignoSat-1 沒收到預期數據，團隊卻沒有氣餒，反而逐項拆解問題推出改良版 LignoSat-1R。下次段考失常或社團練習卡關時，別急著否定自己，找出哪個環節卡住並微調，下一次一定更穩！",
+      "老智慧與新科技從來不衝突：把千年不用螺絲的木工榫卯送進外太空，證明「舊知識」加上「新點子」往往能撞出最環保的解方。寫作文或做專題找不到靈感時，不妨回頭翻翻生活經驗或課本裡的舊知識，寶藏說不定就藏在裡面！"
+    ],
+    sources: [
+      {
+        title: "Government of Japan (Kizuna) — The World's First Wooden Satellite (2026)",
+        url: "https://www.japan.go.jp/kizuna/2026/04/worlds_first_wooden_satellite.html"
+      },
+      {
+        title: "Kyoto University — LignoSat: The World's First Wooden Satellite & Timber Science",
+        url: "https://www.thats.pr.kyoto-u.ac.jp/2025/05/28/15798/"
+      },
+      {
+        title: "UNISEC-Global — LignoSat-1 Analysis & LignoSat-1R Upgrade Plan (2026)",
+        url: "https://unisec-global.org/pdf/virtual-meeting/2026/71st/LignoSat.pdf"
+      }
+    ],
+    grammar: {
+      badge: "高頻介系詞 · 條件與對比",
+      focus: "without + V-ing / 名詞（沒有……／不用……）",
+      whyWhen: "想強調某件事「不靠某個工具就辦到了」（像不用螺絲也能組衛星），或是提醒「別在沒做某件事的狀況下行動」（像沒吃早餐就趕著出門）時，英文母語者超愛用 without！一句話就能省掉好幾個贅字，讓表達既俐落又有重點。",
+      tip: "小提醒：without 和上一期學過的 instead of 一樣都是「介系詞」，後面如果要接動作，動詞一定要記得加上 -ing 變成動名詞（例如 without using），千萬不能直接放原形動詞喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          context: "故事場景",
+          en: "Japanese engineers built the wooden satellite frame without using any screws or glue.",
+          zh: "日本工程師沒用任何螺絲或膠水，就組裝出這座木頭衛星的外框。"
+        },
+        {
+          context: "校園日常",
+          en: "Leo finished the English presentation without looking at his notes once.",
+          zh: "Leo 一次都沒偷看小抄，就順利完成了這場英文簡報。"
+        },
+        {
+          context: "學習心法",
+          en: "You cannot master a new skill without making a few mistakes along the way.",
+          zh: "在學會一項新技能的路上，不可能完全不犯錯。"
+        }
+      ],
+      formula: "主詞 + 動詞 + ... + without + [名詞 / V-ing（沒使用或沒發生的動作）].",
+      formulaNote: "補充小撇步：想提醒同學「千萬別沒……就……」，用祈使句超順口，例如：Don't leave the classroom without turning off the lights!（沒關燈前別離開教室喔！）"
+    },
+    visualAdvice: {
+      concept: "採用「微距木藝 × 浩瀚軌道」構圖：畫面中央偏右，一顆溫潤蜂蜜色日本朴木打造的立方體衛星（LignoSat）正輕盈漂浮在深邃靛藍的地球軌道上，細緻呈現不用螺絲的傳統榫卯接縫木紋，並展開兩片深藍色太陽能小翼；左下角映出弧形發光的地球晨曦線與柔和雲海，把日本千年木藝與未來永續航太融合成一張讓學生一看就驚呼的封面。",
+      prompt: "A warm, inspiring 16:9 editorial illustration of Japan's LignoSat wooden satellite floating peacefully in low Earth orbit, no text or watermarks. At center-right, a compact cubic satellite crafted from warm honey-toned Japanese magnolia wood shows crisp interlocking traditional mortise-and-tenon joinery seams without any screws or glue, with two sleek dark-blue solar wing panels extended and a tiny warm amber indicator light glowing softly. Below and to the left, the gentle curved horizon of Earth glows with golden sunrise light over soft teal oceans and swirling white clouds against a deep indigo starry cosmos. Refined Monocle and contemporary science picture-book illustration style, crisp ink outlines, harmonious warm honey-wood, indigo cosmos, teal ocean, and ivory palette, 16:9 aspect ratio."
+    },
+    discussion: {
+      questionZh: "如果把生活中的某件「現代塑膠或金屬用品」換成天然材質（像木頭、竹子或紙），甚至不用膠水就能組裝，你最想改造哪一樣？為什麼？",
+      questionEn: "If you could redesign one everyday plastic or metal object using a natural material like wood or bamboo—without using any glue—what would it be and why?",
+      starters: [
+        {
+          en: "I would redesign my... using bamboo or wood because...",
+          zh: "我想用竹子或木頭來重新設計我的……，因為……"
+        },
+        {
+          en: "It would be cool to put it together without using glue by...",
+          zh: "如果能透過……的方式、不用膠水就組裝起來，一定超酷！"
+        },
+        {
+          en: "Even if my first design doesn't work well, I can improve it by...",
+          zh: "就算我的第一個設計不太順利，我還是可以透過……來改良它。"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-17-iceland-carbfix-co2-into-stone",
     episode: "EP.02",
     date: "2026-12-17",
