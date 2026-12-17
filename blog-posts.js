@@ -2,6 +2,88 @@
 // 每日排程新文章請插入陣列最前方（最新一期排在 index 0）
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-17-finland-reading-dogs",
+    episode: "EP.05",
+    date: "2026-12-17",
+    publishTime: "16:00",
+    category: "北歐教育 · 學習心法",
+    titleZh: "在芬蘭圖書館「唸書給狗狗聽」？不打斷也不評分，意外治好孩子不敢開口的毛病",
+    titleEn: "Reading Aloud to a Dog: Finland's Gentle Secret to Fearless Learning",
+    coverImage: "assets/post-2026-12-17-ep05.jpg",
+    storyParagraphs: [
+      "國中上英文課被老師點起來唸課文，你是不是也曾經心跳加速、超怕唸錯發音被同學偷笑？在北歐芬蘭，圖書館和學校想到一個超療癒的解方——請「狗狗」來當專屬聽眾！這項「伴讀犬（Lukukoira）」活動最早於 2011 年由芬蘭卡里納（Kaarina）的 Maarit Haapasaari 帶著她的伯恩山犬 Hilma-Maria 率先引進，後來更由芬蘭養犬俱樂部（Finnish Kennel Club）培訓認證，發給合格伴讀犬一條醒目的「黃色領巾」，走進全國各地圖書館值班。",
+      "活動進行時，房間裡只會有學生、伴讀犬和志工飼主三方，學生可以預約每次 5 到 15 分鐘的一對一朗讀時光。為什麼對著毛小孩唸書這麼有效？因為狗狗絕對不會打斷你、不會糾正你的文法，更不會因為你唸得慢或卡詞而不耐煩；牠只會安靜趴在地毯上、豎起耳朵溫柔聆聽。當「被評分」的壓力消失了，原本害羞或坐不住的孩子反而能慢慢靜下心來，甚至驚訝地發現：「原來我其實唸得很好！」"
+    ],
+    followUp: "最新動態追蹤（2025–2026）：芬蘭全國已有超過 170 隻官方認證的黃領巾伴讀犬在各地服務；首都圈 Helmet 圖書館系統（涵蓋赫爾辛基、埃斯波、萬塔）截至 2025–2026 年仍每週開放免費預約。埃斯波市圖書館更把「毛茸茸聽眾」擴大成多元伴讀動物，連貓咪和兔子都加入值班，部分鄉村甚至出現農場裡的「伴讀牛」！",
+    takeaways: [
+      "「安全感」往往比「糾正錯誤」更能讓人勇敢開口：學英文口說或朗讀時，先幫自己找一個零壓力的練習夥伴（像是錄音給自己聽、對著寵物或好朋友試唸），先把「敢開口」的肌肉練起來，再慢慢修細節，進步會快很多！",
+      "當個像伴讀犬一樣溫柔的「傾聽者」：同學上台報告卡住或英文唸錯時，不嘲笑、給一個點頭微笑，你的友善眼神，可能就是別人突破心防、愛上學習的關鍵力量。"
+    ],
+    sources: [
+      {
+        title: "ThisisFINLAND — Finnish reading dogs help kids learn and grow",
+        url: "https://finland.fi/life-society/finnish-reading-dogs-help-kids-learn-and-grow/"
+      },
+      {
+        title: "Finnish Kennel Club — Official Reading Dogs Program (Lukukoirat)",
+        url: "https://www.kennelliitto.fi/en/dogs/reading-dogs/"
+      },
+      {
+        title: "Espoo City Library — Reading Companion Animals (Dogs, Cats & Bunnies)",
+        url: "https://www.espoo.fi/en/culture-and-leisure/libraries/reading-companion-animals-espoo-city-library"
+      }
+    ],
+    grammar: {
+      badge: "高頻情緒片語 · 克服恐懼",
+      focus: "be afraid of + V-ing / 名詞（害怕……）",
+      whyWhen: "學英文最常見的心魔，就是「怕犯錯、怕開口」！當你想在作文或對話裡表達自己或同學「害怕做某件事」（像是怕上台唸英文、怕被笑），英文最道地直覺的講法就是 be afraid of + V-ing / 名詞；前面加上 Don't，馬上變成老師與同學互挺的超暖打氣金句！",
+      tip: "會考必考小雷達：of 是介系詞，後面如果接動作，動詞一定要加 -ing（例如 afraid of making mistakes）！如果想直接接原形動詞，則要把 of 換成 to（be afraid to + V，例如 afraid to speak）。千萬別混寫成 afraid to making 喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          context: "故事場景",
+          en: "Many students are afraid of reading aloud in class, so Finnish libraries invite calm dogs to listen.",
+          zh: "很多學生害怕在班上大聲朗讀，所以芬蘭圖書館邀請溫馴的狗狗來當聽眾。"
+        },
+        {
+          context: "英語學習",
+          en: "Don't be afraid of making mistakes when you speak English—every mistake helps you grow!",
+          zh: "說英文的時候別害怕犯錯——每一次的失誤都在幫助你成長！"
+        },
+        {
+          context: "校園生活",
+          en: "At first, Amy was afraid of joining the English speech contest, but her classmates cheered her on.",
+          zh: "一開始 Amy 很害怕參加英文演講比賽，但全班同學都替她加油打氣。"
+        }
+      ],
+      formula: "主詞 + be 動詞 + (not) afraid of + [名詞 / V-ing（擔心的事物或動作）].",
+      formulaNote: "口語替換超方便：把 of 換成 to 改接「原形動詞」意思幾乎一樣！例如：Don't be afraid to ask questions in class.（別害怕在課堂上舉手發問。）"
+    },
+    visualAdvice: {
+      concept: "採用「暖陽窗邊 × 溫馨陪伴（Cozy Reading Corner）」構圖：在北歐圖書館充滿原木書架與落地窗的安靜角落，一隻披著亮黃色領巾（芬蘭官方伴讀犬標誌）的溫馴伯恩山犬安靜趴在編織地毯上、耳朵專注聆聽；身旁一位微笑的國中生坐在抱枕上抱著打開的故事書輕聲朗讀，窗外透進金色冬陽與雪景松林，把「零壓力、被溫柔傾聽」的安心感畫進每一個細節。",
+      prompt: "A warm, heartwarming 16:9 editorial illustration of a Finnish library reading dog listening to a teenager read aloud, no text or watermarks. Inside a sunlit Nordic wooden public library corner with tall bookshelves and large windows overlooking snowy pine trees under soft golden winter daylight, a gentle Bernese mountain dog wearing a bright yellow reading-dog scarf lies calmly on a cozy woven rug with attentive ears. Beside the dog, a smiling junior-high student in a warm knit sweater sits comfortably on floor cushions holding an open illustrated storybook and reading aloud happily. Refined Monocle and contemporary picture-book editorial style, crisp ink outlines, harmonious honey oak, golden yellow, Nordic forest teal, soft terracotta, and ivory palette, 16:9 aspect ratio."
+    },
+    discussion: {
+      questionZh: "如果在台灣國中的英文課堂或學校圖書館，也能邀請一種「零壓力的超級聽眾」（例如伴讀犬、貓咪或抱枕玩偶）陪你練習唸英文，你最想選誰？為什麼？",
+      questionEn: "If your junior high English class or school library invited a stress-free listener—like a reading dog, a cat, or even a stuffed toy—to help you practice reading aloud, which one would you choose and why?",
+      starters: [
+        {
+          en: "I used to be afraid of reading English aloud because...",
+          zh: "我以前很害怕大聲唸英文，因為……"
+        },
+        {
+          en: "If I could practice with a reading dog at our school library, I would feel...",
+          zh: "如果能在學校圖書館對著伴讀犬練習，我會覺得……"
+        },
+        {
+          en: "To help classmates feel less afraid of making mistakes, our class can...",
+          zh: "為了讓同學不再那麼害怕犯錯，我們班可以試著……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-17-notpla-seaweed-packaging",
     episode: "EP.04",
     date: "2026-12-17",
