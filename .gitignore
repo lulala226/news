@@ -1,0 +1,5 @@
+# OS & Cloud Drive metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

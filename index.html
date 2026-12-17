@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MERIDIAN 經緯日報 — 全球即時深度新聞</title>
+  <meta name="description" content="MERIDIAN 經緯日報：每日精選全球科技 AI、國際財經、世界政經、氣候科學與太空趨勢深度新聞。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161614'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23F8F6F1'%3EM%3C/text%3E%3Ccircle cx='50' cy='16' r='5' fill='%23C43E2B'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="edition-pill" id="edition-issue">第 351 期</span>
+        <span class="utility-date" id="edition-date">2026年12月17日 星期四</span>
+        <span class="utility-sep" aria-hidden="true">·</span>
+        <span class="utility-meta" id="edition-weather">台北 19°C 多雲時晴</span>
+      </div>
+      <div class="utility-right">
+        <span class="live-clock" id="live-clock" aria-label="目前時間">--:--</span>
+        <button class="utility-btn" id="open-composer-btn" type="button" title="新增自訂快訊">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+          <span>發布快訊</span>
+        </button>
+        <button class="utility-btn" id="saved-shortcut-btn" type="button" title="檢視已收藏文章">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>收藏</span>
+          <span class="badge-count" id="saved-count">0</span>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="切換深淺色主題" title="切換深淺色主題">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="masthead-side masthead-left">
+        <span class="masthead-kicker">GLOBAL DISPATCH</span>
+        <span class="masthead-sub" id="edition-location">台北 · 倫敦 · 邁阿密</span>
+      </div>
+      <a href="#top" class="brand-lockup" id="brand-home" aria-label="回到經緯日報首頁">
+        <span class="brand-en">MERIDIAN</span>
+        <span class="brand-zh">經緯日報 <span class="brand-dot" aria-hidden="true"></span> 全球即時深度新聞</span>
+      </a>
+      <div class="masthead-side masthead-right">
+        <span class="masthead-kicker">INDEPENDENT EDITION</span>
+        <span class="masthead-sub">每日精選 · 深度解析</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breaking News Ticker -->
+  <div class="ticker-bar" aria-label="即時快訊">
+    <div class="container ticker-inner">
+      <div class="ticker-label">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>即時快訊</span>
+      </div>
+      <div class="ticker-viewport">
+        <div class="ticker-track" id="ticker-track"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation & Search -->
+  <nav class="sticky-nav" aria-label="新聞分類導覽">
+    <div class="container nav-inner">
+      <div class="category-tabs" id="category-tabs" role="tablist">
+        <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">全部焦點</button>
+        <button class="tab-btn" data-category="tech" role="tab" aria-selected="false">科技 AI</button>
+        <button class="tab-btn" data-category="finance" role="tab" aria-selected="false">國際財經</button>
+        <button class="tab-btn" data-category="world" role="tab" aria-selected="false">世界政經</button>
+        <button class="tab-btn" data-category="science" role="tab" aria-selected="false">氣候科學</button>
+        <button class="tab-btn" data-category="space" role="tab" aria-selected="false">太空趨勢</button>
+        <button class="tab-btn tab-saved" data-category="saved" role="tab" aria-selected="false">已收藏</button>
+      </div>
+      <div class="search-box">
+        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" placeholder="搜尋新聞標題、關鍵字…（按 / 聚焦）" aria-label="搜尋新聞" autocomplete="off" />
+        <button class="search-clear" id="search-clear" type="button" aria-label="清除搜尋" hidden>&times;</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Editorial Content -->
+  <main id="top" class="main-content">
+    <!-- Front-Page Hero (Hidden when filtering/searching) -->
+    <section class="hero-section container" id="hero-section" aria-label="頭條焦點與今日必讀">
+      <div class="hero-grid">
+        <article class="lead-story" id="lead-story"></article>
+        <aside class="briefing-col" aria-label="今日必讀">
+          <div class="section-rule-header">
+            <span class="rule-kicker">DAILY BRIEFING</span>
+            <h2 class="rule-title">今日必讀</h2>
+          </div>
+          <ol class="briefing-list" id="briefing-list"></ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Global Snapshot Metrics Strip -->
+    <section class="metrics-section container" id="metrics-section" aria-label="全球指標快覽">
+      <div class="metrics-strip" id="metrics-strip"></div>
+    </section>
+
+    <!-- Visual Editors' Picks (3-column bespoke illustrations) -->
+    <section class="visual-picks-section container" id="visual-picks-section" aria-label="編輯視覺精選">
+      <div class="section-header-bar">
+        <div>
+          <span class="rule-kicker">VISUAL REPORT</span>
+          <h2 class="section-heading">深度專題精選</h2>
+        </div>
+        <span class="section-caption">編輯部精選年度跨領域焦點議題</span>
+      </div>
+      <div class="visual-grid" id="visual-grid"></div>
+    </section>
+
+    <!-- All / Filtered Articles Feed -->
+    <section class="feed-section container" aria-label="最新報導列表">
+      <div class="section-header-bar">
+        <div>
+          <span class="rule-kicker" id="feed-kicker">LATEST DISPATCH</span>
+          <h2 class="section-heading" id="feed-heading">最新報導</h2>
+        </div>
+        <div class="feed-controls">
+          <span class="result-meta" id="result-meta"></span>
+        </div>
+      </div>
+
+      <div class="articles-grid" id="articles-grid"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">✦</div>
+        <h3 id="empty-title">找不到符合條件的新聞</h3>
+        <p id="empty-desc">試試看切換其他分類或清除搜尋關鍵字。</p>
+        <button class="btn-outline" id="reset-filters-btn" type="button">重設篩選條件</button>
+      </div>
+    </section>
+
+    <!-- Editorial Newsletter CTA -->
+    <section class="newsletter-section container" aria-label="訂閱每日晨報">
+      <div class="newsletter-card">
+        <div class="newsletter-copy">
+          <span class="rule-kicker">MORNING BRIEFING</span>
+          <h2>每天清晨七點，三分鐘掌握世界脈動</h2>
+          <p>由經緯編輯部親自策展，去蕪存菁，將全球科技、財經與氣候關鍵動態準時送進你的信箱。</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="newsletter-input-group">
+            <input type="email" id="newsletter-email" placeholder="輸入你的電子信箱（例如 hello@example.com）" required aria-label="電子信箱" />
+            <button type="submit" class="btn-primary">免費訂閱</button>
+          </div>
+          <p class="newsletter-note">隨時可一鍵取消訂閱 · 絕不寄送垃圾郵件</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">MERIDIAN <span>經緯日報</span></div>
+        <p class="footer-desc">以精煉的編輯視角與沉靜的閱讀體驗，記錄正在重塑世界的科技、財經與地球變遷。</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>新聞分類</h4>
+          <ul>
+            <li><button type="button" class="footer-cat-link" data-category="tech">科技 AI</button></li>
+            <li><button type="button" class="footer-cat-link" data-category="finance">國際財經</button></li>
+            <li><button type="button" class="footer-cat-link" data-category="world">世界政經</button></li>
+            <li><button type="button" class="footer-cat-link" data-category="science">氣候科學</button></li>
+            <li><button type="button" class="footer-cat-link" data-category="space">太空趨勢</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>閱讀工具</h4>
+          <ul>
+            <li><button type="button" id="footer-saved-btn">已收藏文章</button></li>
+            <li><button type="button" id="footer-composer-btn">發布自訂快訊</button></li>
+            <li><a href="https://github.com/lulala226/news" target="_blank" rel="noopener noreferrer">GitHub 原始碼</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 MERIDIAN 經緯日報 · News Updates Edition</span>
+      <button type="button" class="back-top-btn" id="back-top-btn">回到頂部 &uarr;</button>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Editorial Article Reader Modal -->
+  <div class="modal-backdrop" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="reader-progress-track" aria-hidden="true">
+      <div class="reader-progress-bar" id="reader-progress-bar"></div>
+    </div>
+    <div class="reader-shell" id="reader-shell">
+      <div class="reader-toolbar">
+        <div class="reader-toolbar-left">
+          <span class="reader-cat-badge" id="reader-category"></span>
+          <span class="reader-readtime" id="reader-readtime"></span>
+        </div>
+        <div class="reader-toolbar-right">
+          <div class="font-size-group" role="group" aria-label="調整閱讀字體大小">
+            <button type="button" class="font-btn" data-size="sm" title="小字體">A-</button>
+            <button type="button" class="font-btn active" data-size="md" title="標準字體">A</button>
+            <button type="button" class="font-btn" data-size="lg" title="大字體">A+</button>
+          </div>
+          <button type="button" class="toolbar-action-btn" id="reader-bookmark-btn" title="收藏文章">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <span id="reader-bookmark-text">收藏</span>
+          </button>
+          <button type="button" class="toolbar-action-btn" id="reader-share-btn" title="複製連結">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            <span>分享</span>
+          </button>
+          <button type="button" class="modal-close-btn" id="reader-close-btn" aria-label="關閉閱讀視窗">&times;</button>
+        </div>
+      </div>
+
+      <article class="reader-article" id="reader-article" data-font-size="md">
+        <header class="reader-header">
+          <div class="reader-tag" id="reader-tag"></div>
+          <h1 class="reader-title" id="reader-title"></h1>
+          <p class="reader-subtitle" id="reader-subtitle"></p>
+          <div class="reader-byline">
+            <div class="byline-author">
+              <strong id="reader-author"></strong>
+              <span id="reader-author-role"></span>
+            </div>
+            <div class="byline-time" id="reader-time"></div>
+          </div>
+        </header>
+
+        <figure class="reader-figure" id="reader-figure" hidden>
+          <img id="reader-image" src="" alt="" />
+          <figcaption id="reader-caption"></figcaption>
+        </figure>
+
+        <div class="reader-takeaways" id="reader-takeaways" hidden>
+          <h3>重點速覽</h3>
+          <ul id="reader-takeaways-list"></ul>
+        </div>
+
+        <blockquote class="reader-quote" id="reader-quote" hidden></blockquote>
+
+        <div class="reader-body" id="reader-body"></div>
+
+        <div class="reader-custom-actions" id="reader-custom-actions" hidden>
+          <button type="button" class="btn-danger-outline" id="delete-custom-btn">刪除此篇自訂快訊</button>
+        </div>
+
+        <section class="reader-related" id="reader-related">
+          <h3>延伸閱讀</h3>
+          <div class="related-grid" id="related-grid"></div>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <!-- Compose Custom News Update Modal -->
+  <div class="modal-backdrop" id="composer-modal" role="dialog" aria-modal="true" aria-labelledby="composer-title" hidden>
+    <div class="composer-card">
+      <div class="composer-header">
+        <div>
+          <span class="rule-kicker">NEWSROOM STUDIO</span>
+          <h2 id="composer-title">發布自訂即時快訊</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="composer-close-btn" aria-label="關閉視窗">&times;</button>
+      </div>
+      <form id="composer-form" class="composer-form">
+        <div class="form-row-2">
+          <label class="form-field">
+            <span>新聞分類</span>
+            <select id="compose-category" required>
+              <option value="tech">科技 AI</option>
+              <option value="finance">國際財經</option>
+              <option value="world">世界政經</option>
+              <option value="science">氣候科學</option>
+              <option value="space">太空趨勢</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>作者署名</span>
+            <input type="text" id="compose-author" value="特約編輯" required maxlength="30" />
+          </label>
+        </div>
+        <label class="form-field">
+          <span>新聞標題</span>
+          <input type="text" id="compose-title" placeholder="輸入引人注目的新聞標題…" required maxlength="100" />
+        </label>
+        <label class="form-field">
+          <span>導言摘要</span>
+          <input type="text" id="compose-subtitle" placeholder="以一兩句話概括新聞核心重點…" required maxlength="180" />
+        </label>
+        <label class="form-field">
+          <span>內文內容（以空行分隔段落）</span>
+          <textarea id="compose-body" rows="5" placeholder="撰寫完整報導內容…" required></textarea>
+        </label>
+        <div class="composer-footer">
+          <button type="button" class="btn-outline" id="composer-cancel-btn">取消</button>
+          <button type="submit" class="btn-primary">立即發布至首頁</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
