@@ -7,7 +7,18 @@
     SAVED: "meridian_saved_ids",
     CUSTOM: "meridian_custom_articles",
     FONT_SIZE: "meridian_reader_font",
-    SUBSCRIBED: "meridian_subscribed_email"
+    SUBSCRIBED: "meridian_subscribed_email",
+    CEFR_LEVEL: "meridian_cefr_level",
+    LANG_MODE: "meridian_lang_mode",
+    TTS_RATE: "meridian_tts_rate"
+  };
+
+  const CEFR_LEVELS = ["Pre-A1", "A1-A2", "B1", "B2"];
+  const CEFR_SHORT = {
+    "Pre-A1": { title: "Pre-A1", sub: "超入門" },
+    "A1-A2": { title: "A1–A2", sub: "國中核心" },
+    "B1": { title: "B1", sub: "進階閱讀" },
+    "B2": { title: "B2", sub: "外媒深度" }
   };
 
   const CATEGORY_NAMES = {
@@ -20,6 +31,10 @@
     saved: "已收藏文章"
   };
 
+  const savedLevel = localStorage.getItem(STORAGE_KEYS.CEFR_LEVEL);
+  const savedLang = localStorage.getItem(STORAGE_KEYS.LANG_MODE);
+  const savedRate = parseFloat(localStorage.getItem(STORAGE_KEYS.TTS_RATE));
+
   const state = {
     category: "all",
     search: "",
@@ -27,12 +42,20 @@
     customArticles: loadJSON(STORAGE_KEYS.CUSTOM, []),
     activeArticleId: null,
     activeBlogId: (window.MERIDIAN_BLOG_POSTS && window.MERIDIAN_BLOG_POSTS[0]?.id) || null,
+    activeThematicId: (window.MERIDIAN_THEMATIC_SPOTLIGHTS && window.MERIDIAN_THEMATIC_SPOTLIGHTS[0]?.id) || null,
+    cefrLevel: CEFR_LEVELS.includes(savedLevel) ? savedLevel : "A1-A2",
+    langMode: ["bilingual", "en", "zh"].includes(savedLang) ? savedLang : "bilingual",
+    ttsRate: [0.75, 0.92, 1.05].includes(savedRate) ? savedRate : 0.92,
+    dirSearch: "",
+    dirTheme: "all",
+    dirExpanded: true,
     classroomMode: false,
     fontSize: localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "md"
   };
 
   const data = window.MERIDIAN_DATA;
   const blogPosts = window.MERIDIAN_BLOG_POSTS || [];
+  const thematicSpotlights = window.MERIDIAN_THEMATIC_SPOTLIGHTS || [];
 
   // DOM References
   const els = {
@@ -49,8 +72,19 @@
     searchClear: document.getElementById("search-clear"),
     heroSection: document.getElementById("hero-section"),
     dailyBlogSection: document.getElementById("daily-blog-section"),
+    episodeDirectoryPanel: document.getElementById("episode-directory-panel"),
+    directoryCount: document.getElementById("directory-count"),
+    directoryBody: document.getElementById("directory-body"),
+    blogDirSearch: document.getElementById("blog-dir-search"),
+    blogDirCats: document.getElementById("blog-dir-cats"),
+    episodeDirectoryList: document.getElementById("episode-directory-list"),
+    toggleDirectoryBtn: document.getElementById("toggle-directory-btn"),
+    toggleDirectoryLabel: document.getElementById("toggle-directory-label"),
     episodeBar: document.getElementById("episode-bar"),
     dailyBlogCard: document.getElementById("daily-blog-card"),
+    thematicSection: document.getElementById("thematic-section"),
+    thematicTabs: document.getElementById("thematic-tabs"),
+    thematicCard: document.getElementById("thematic-card"),
     classroomModeBtn: document.getElementById("classroom-mode-btn"),
     classroomModeLabel: document.getElementById("classroom-mode-label"),
     metricsSection: document.getElementById("metrics-section"),
@@ -77,8 +111,8 @@
     readerTag: document.getElementById("reader-tag"),
     readerTitle: document.getElementById("reader-title"),
     readerSubtitle: document.getElementById("reader-subtitle"),
-    readerAuthor: document.getElementById("reader-author"),
-    readerAuthorRole: document.getElementById("reader-author-role"),
+    readerSourceWrap: document.getElementById("reader-source-wrap"),
+    readerSource: document.getElementById("reader-source"),
     readerTime: document.getElementById("reader-time"),
     readerFigure: document.getElementById("reader-figure"),
     readerImage: document.getElementById("reader-image"),
@@ -228,42 +262,252 @@
     return `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
   }
 
-  function speakEnglish(text) {
+  function stopSVG() {
+    return `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>`;
+  }
+
+  let activeSpeakButton = null;
+
+  function clearSpeakingHighlight() {
+    if (activeSpeakButton) {
+      activeSpeakButton.classList.remove("speaking");
+      activeSpeakButton = null;
+    }
+    document.querySelectorAll(".speaking").forEach((el) => el.classList.remove("speaking"));
+  }
+
+  function stopSpeech(silent) {
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    clearSpeakingHighlight();
+    if (!silent) showToast("已停止英文朗讀");
+  }
+
+  function pickEnglishVoice() {
+    if (!("speechSynthesis" in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    return (
+      voices.find((v) => /en-US/i.test(v.lang) && /(Google|Aria|Jenny|Guy|Samantha|Natural)/i.test(v.name)) ||
+      voices.find((v) => /en-US/i.test(v.lang)) ||
+      voices.find((v) => /^en/i.test(v.lang)) ||
+      null
+    );
+  }
+
+  function countWords(text) {
+    const cleaned = String(text || "").trim();
+    if (!cleaned) return 0;
+    return cleaned.split(/\s+/).length;
+  }
+
+  function speakEnglish(text, triggerBtn) {
     if (!("speechSynthesis" in window)) {
       showToast("此瀏覽器不支援語音朗讀");
       return;
     }
+    const cleanText = String(text || "").trim();
+    if (!cleanText) return;
+
+    // Clicking the currently speaking button toggles stop
+    if (triggerBtn && triggerBtn === activeSpeakButton && window.speechSynthesis.speaking) {
+      stopSpeech(false);
+      return;
+    }
+
     window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = "en-US";
-    utter.rate = 0.92;
-    window.speechSynthesis.speak(utter);
-    showToast("正在朗讀英文例句…");
+    clearSpeakingHighlight();
+
+    const voice = pickEnglishVoice();
+    // Split long passages into sentence chunks so browsers never truncate B1/B2 audio
+    const chunks = cleanText
+      .split(/(?<=[.!?])\s+|\n+/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+
+    if (triggerBtn) {
+      triggerBtn.classList.add("speaking");
+      activeSpeakButton = triggerBtn;
+    }
+
+    chunks.forEach((chunk, index) => {
+      const utter = new SpeechSynthesisUtterance(chunk);
+      utter.lang = "en-US";
+      utter.rate = state.ttsRate;
+      if (voice) utter.voice = voice;
+      if (index === chunks.length - 1) {
+        utter.onend = () => clearSpeakingHighlight();
+        utter.onerror = () => clearSpeakingHighlight();
+      }
+      window.speechSynthesis.speak(utter);
+    });
+
+    const speedLabel = state.ttsRate <= 0.8 ? "慢速" : state.ttsRate >= 1.0 ? "正常語速" : "標準語速";
+    showToast(`正在朗讀英文（${speedLabel} ${state.ttsRate}x）…`);
   }
 
-  // Rendering: Daily 16:00 Bilingual English Blog (6 Modules)
+  function renderTTSBar(fullText, labelText) {
+    const speeds = [
+      { rate: 0.75, label: "0.75x 慢速" },
+      { rate: 0.92, label: "0.92x 標準" },
+      { rate: 1.05, label: "1.05x 正常" }
+    ];
+    return `
+      <div class="tts-control-bar">
+        <button type="button" class="tts-play-btn" data-speak-text="${escapeHTML(fullText)}" title="朗讀英文全文">
+          ${speakSVG()}
+          <span>${escapeHTML(labelText || "朗讀整篇英文")}</span>
+        </button>
+        <button type="button" class="tts-stop-btn" data-stop-speech="true" title="停止朗讀">
+          ${stopSVG()}
+          <span>停止</span>
+        </button>
+        <div class="tts-speed-group" role="group" aria-label="調整朗讀語速">
+          ${speeds
+            .map(
+              (sp) => `
+              <button type="button" class="tts-speed-btn ${state.ttsRate === sp.rate ? "active" : ""}" data-tts-rate="${sp.rate}">
+                ${sp.label}
+              </button>
+            `
+            )
+            .join("")}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderCEFRTabs() {
+    return `
+      <div class="cefr-tabs" role="tablist" aria-label="選擇英文難度等級">
+        ${CEFR_LEVELS.map((lvl) => {
+          const info = CEFR_SHORT[lvl];
+          const isActive = state.cefrLevel === lvl;
+          return `
+            <button type="button" class="cefr-btn cefr-${lvl.toLowerCase().replace(/[^a-z0-9]/g, "")} ${isActive ? "active" : ""}" data-cefr-level="${lvl}" role="tab" aria-selected="${isActive}">
+              <span class="cefr-code">${info.title}</span>
+              <span class="cefr-sub">${info.sub}</span>
+            </button>
+          `;
+        }).join("")}
+      </div>
+    `;
+  }
+
+  // Rendering: Searchable & Filterable Episode Directory (各 EP 日期與目錄總覽)
+  function renderEpisodeDirectory() {
+    if (!els.episodeDirectoryList || !els.blogDirCats || blogPosts.length === 0) return;
+
+    const themes = ["all", ...new Set(blogPosts.map((p) => p.themeGroup || p.category).filter(Boolean))];
+    els.blogDirCats.innerHTML = themes
+      .map((theme) => {
+        const isActive = state.dirTheme === theme;
+        const label = theme === "all" ? `全部主題 (${blogPosts.length})` : theme;
+        return `
+          <button type="button" class="dir-cat-btn ${isActive ? "active" : ""}" data-dir-theme="${escapeHTML(theme)}" role="tab" aria-selected="${isActive}">
+            ${escapeHTML(label)}
+          </button>
+        `;
+      })
+      .join("");
+
+    const q = state.dirSearch.trim().toLowerCase();
+    const filtered = blogPosts.filter((post) => {
+      const themeMatch = state.dirTheme === "all" || (post.themeGroup || post.category) === state.dirTheme;
+      if (!themeMatch) return false;
+      if (!q) return true;
+      const hay = [
+        post.episode,
+        post.date,
+        post.category,
+        post.themeGroup || "",
+        post.titleZh,
+        post.titleEn,
+        post.grammar?.focus || ""
+      ]
+        .join(" ")
+        .toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (els.directoryCount) {
+      els.directoryCount.textContent = `共收錄 ${blogPosts.length} 期 · 顯示 ${filtered.length} 期`;
+    }
+
+    if (els.directoryBody) {
+      els.directoryBody.hidden = !state.dirExpanded;
+    }
+    if (els.toggleDirectoryBtn && els.toggleDirectoryLabel) {
+      els.toggleDirectoryBtn.setAttribute("aria-expanded", String(state.dirExpanded));
+      els.toggleDirectoryLabel.textContent = state.dirExpanded ? "收合目錄" : "展開目錄";
+    }
+
+    if (filtered.length === 0) {
+      els.episodeDirectoryList.innerHTML = `
+        <div class="dir-empty">找不到符合「${escapeHTML(state.dirSearch)}」的專欄期數，請試著換個關鍵字或切換全部主題。</div>
+      `;
+      return;
+    }
+
+    els.episodeDirectoryList.innerHTML = filtered
+      .map((post) => {
+        const isActive = post.id === state.activeBlogId;
+        return `
+          <button type="button" class="dir-item-card ${isActive ? "active" : ""}" data-blog-id="${escapeHTML(post.id)}" data-scroll-blog="true">
+            <div class="dir-item-top">
+              <span class="dir-ep-badge">${escapeHTML(post.episode)}</span>
+              <span class="dir-date-badge">📅 ${escapeHTML(post.date)}</span>
+              <span class="dir-cat-tag">${escapeHTML(post.themeGroup || post.category)}</span>
+            </div>
+            <div class="dir-title-zh">${escapeHTML(post.titleZh)}</div>
+            <div class="dir-title-en">${escapeHTML(post.titleEn)}</div>
+            <div class="dir-item-footer">
+              <span class="dir-grammar-pill">文法：${escapeHTML(post.grammar?.focus || "")}</span>
+              <span class="dir-open-hint">${isActive ? "閱讀中 ✓" : "前往閱讀 →"}</span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+  }
+
+  // Rendering: Daily Bilingual English Blog (6 Modules + 4 CEFR Levels + TTS)
   function renderDailyBlog() {
     if (!els.dailyBlogSection || !els.dailyBlogCard || blogPosts.length === 0) return;
 
     const active = blogPosts.find((p) => p.id === state.activeBlogId) || blogPosts[0];
     state.activeBlogId = active.id;
 
-    // Episode Archive Switcher
+    renderEpisodeDirectory();
+
+    // Episode Quick Archive Switcher
     els.episodeBar.innerHTML = blogPosts
       .map((post) => {
         const isActive = post.id === active.id;
         return `
           <button type="button" class="episode-pill ${isActive ? "active" : ""}" data-blog-id="${escapeHTML(post.id)}">
             <span class="ep-code">${escapeHTML(post.episode)}</span>
-            <span>${escapeHTML(post.date)}</span>
+            <span class="ep-date">${escapeHTML(post.date)}</span>
             <span>·</span>
-            <span>${escapeHTML(post.titleZh.slice(0, 16))}${post.titleZh.length > 16 ? "…" : ""}</span>
+            <span>${escapeHTML(post.titleZh.slice(0, 15))}${post.titleZh.length > 15 ? "…" : ""}</span>
           </button>
         `;
       })
       .join("");
 
-    // Render full 6-module card
+    const leveledPack =
+      (active.leveledEnglish && active.leveledEnglish[state.cefrLevel]) ||
+      (active.leveledEnglish && active.leveledEnglish["A1-A2"]) ||
+      { label: state.cefrLevel, hint: "", paragraphs: [] };
+
+    const enParagraphs = leveledPack.paragraphs || [];
+    const fullEnglishStory = enParagraphs.join(" ");
+    const storyWordCount = countWords(fullEnglishStory);
+
+    const showEn = state.langMode === "bilingual" || state.langMode === "en";
+    const showZh = state.langMode === "bilingual" || state.langMode === "zh";
+
+    // Render full 6-module bilingual card
     els.dailyBlogCard.innerHTML = `
       <div class="blog-hero-header">
         <div class="blog-cover-wrap">
@@ -272,9 +516,8 @@
         <div class="blog-hero-meta">
           <div class="blog-ep-row">
             <span class="blog-ep-tag">${escapeHTML(active.episode)}</span>
+            <span class="blog-date-pill">📅 ${escapeHTML(active.date)} ${escapeHTML(active.publishTime || "16:00")}</span>
             <span class="cat-label">${escapeHTML(active.category)}</span>
-            <span>·</span>
-            <span>${escapeHTML(active.date)} ${escapeHTML(active.publishTime || "16:00")} 更新</span>
           </div>
           <h3 class="blog-title-zh">${escapeHTML(active.titleZh)}</h3>
           <div class="blog-title-en-row">
@@ -283,30 +526,129 @@
               ${speakSVG()}
             </button>
           </div>
+          <div class="blog-hero-cefr-summary">
+            <span>支援 4 級英語文本：<strong>Pre-A1 · A1–A2 · B1 · B2</strong></span>
+          </div>
         </div>
       </div>
 
       <div class="blog-modules-body">
-        <!-- Module 2: Story & Life Insights -->
+        <!-- Module 2: Bilingual Story & 4-Level CEFR Reading + TTS -->
         <section class="blog-module">
           <div class="blog-module-header">
-            <span class="module-badge"><span class="module-num">02</span> 故事與生活啟發</span>
-            <span class="tag-pill">內容為王 · 事實查核</span>
+            <span class="module-badge"><span class="module-num">02</span> 中英雙語故事與生活啟發（四級分級閱讀）</span>
+            <div class="lang-toggle-group" role="group" aria-label="切換閱讀語言顯示">
+              <button type="button" class="lang-btn ${state.langMode === "bilingual" ? "active" : ""}" data-lang-mode="bilingual">中英雙語</button>
+              <button type="button" class="lang-btn ${state.langMode === "en" ? "active" : ""}" data-lang-mode="en">純英文</button>
+              <button type="button" class="lang-btn ${state.langMode === "zh" ? "active" : ""}" data-lang-mode="zh">純中文</button>
+            </div>
           </div>
-          <div class="blog-story-text">
-            ${(active.storyParagraphs || []).map((p) => `<p>${escapeHTML(p)}</p>`).join("")}
+
+          <!-- CEFR Level Selector & TTS Controls -->
+          <div class="cefr-reading-panel">
+            <div class="cefr-panel-top">
+              <span class="cefr-panel-label">選擇英文難度等級（CEFR）：</span>
+              ${renderCEFRTabs()}
+            </div>
+            <div class="cefr-panel-meta">
+              <span class="cefr-hint-badge">目前級別：<strong>${escapeHTML(leveledPack.label || state.cefrLevel)}</strong>${leveledPack.hint ? ` · ${escapeHTML(leveledPack.hint)}` : ""} · 約 ${storyWordCount} 字</span>
+            </div>
+            ${renderTTSBar(fullEnglishStory, `朗讀 ${CEFR_SHORT[state.cefrLevel].title} 英文全文`)}
           </div>
+
+          <div class="bilingual-grid mode-${state.langMode}">
+            ${
+              showEn
+                ? `
+                <div class="bilingual-col bilingual-col-en">
+                  <div class="bilingual-col-label">
+                    <span>ENGLISH READING · ${escapeHTML(CEFR_SHORT[state.cefrLevel].title)}</span>
+                    <span class="col-sub-hint">點右側喇叭可逐段跟讀</span>
+                  </div>
+                  <div class="blog-story-en">
+                    ${enParagraphs
+                      .map(
+                        (p, idx) => `
+                        <div class="en-para-row">
+                          <p>${escapeHTML(p)}</p>
+                          <button type="button" class="speak-btn speak-btn-sm" data-speak-text="${escapeHTML(p)}" title="朗讀第 ${idx + 1} 段英文" aria-label="朗讀第 ${idx + 1} 段英文">
+                            ${speakSVG()}
+                          </button>
+                        </div>
+                      `
+                      )
+                      .join("")}
+                  </div>
+                </div>
+              `
+                : ""
+            }
+            ${
+              showZh
+                ? `
+                <div class="bilingual-col bilingual-col-zh">
+                  <div class="bilingual-col-label">
+                    <span>中文故事導讀 · CHINESE VERSION</span>
+                  </div>
+                  <div class="blog-story-text">
+                    ${(active.storyParagraphs || []).map((p) => `<p>${escapeHTML(p)}</p>`).join("")}
+                  </div>
+                </div>
+              `
+                : ""
+            }
+          </div>
+
           ${
             active.followUp
-              ? `<div class="blog-followup-box"><strong>📌 後續追蹤：</strong>${escapeHTML(active.followUp)}</div>`
+              ? `
+              <div class="blog-followup-box">
+                ${showZh ? `<div class="followup-zh"><strong>📌 後續追蹤：</strong>${escapeHTML(active.followUp)}</div>` : ""}
+                ${
+                  showEn && active.followUpEn
+                    ? `
+                    <div class="followup-en-row">
+                      <p class="followup-en"><strong>Latest Update:</strong> ${escapeHTML(active.followUpEn)}</p>
+                      <button type="button" class="speak-btn speak-btn-sm" data-speak-text="${escapeHTML(active.followUpEn)}" title="朗讀英文後續追蹤" aria-label="朗讀英文後續追蹤">
+                        ${speakSVG()}
+                      </button>
+                    </div>
+                  `
+                    : ""
+                }
+              </div>
+            `
               : ""
           }
+
           <div class="blog-takeaways">
-            <h4>✨ 給國中師生的生活與學習小啟發</h4>
+            <h4>✨ 給國中師生的生活與學習小啟發 · Key Takeaways</h4>
             <ul>
-              ${(active.takeaways || []).map((t) => `<li>${escapeHTML(t)}</li>`).join("")}
+              ${(active.takeaways || [])
+                .map((t, i) => {
+                  const enT = active.takeawaysEn && active.takeawaysEn[i];
+                  return `
+                    <li>
+                      ${showZh ? `<div class="takeaway-zh">${escapeHTML(t)}</div>` : ""}
+                      ${
+                        showEn && enT
+                          ? `
+                          <div class="takeaway-en-row">
+                            <span class="takeaway-en">${escapeHTML(enT)}</span>
+                            <button type="button" class="speak-btn speak-btn-sm" data-speak-text="${escapeHTML(enT)}" title="朗讀英文啟發" aria-label="朗讀英文啟發">
+                              ${speakSVG()}
+                            </button>
+                          </div>
+                        `
+                          : ""
+                      }
+                    </li>
+                  `;
+                })
+                .join("")}
             </ul>
           </div>
+
           ${
             active.sources && active.sources.length
               ? `<div class="blog-sources">
@@ -374,7 +716,12 @@
             <span class="tag-pill">Sentence Starters × 3</span>
           </div>
           <p class="discussion-q-zh">${escapeHTML(active.discussion.questionZh)}</p>
-          <p class="discussion-q-en">${escapeHTML(active.discussion.questionEn)}</p>
+          <div class="discussion-en-row">
+            <p class="discussion-q-en">${escapeHTML(active.discussion.questionEn)}</p>
+            <button type="button" class="speak-btn" data-speak-text="${escapeHTML(active.discussion.questionEn)}" title="朗讀英文提問" aria-label="朗讀英文提問">
+              ${speakSVG()}
+            </button>
+          </div>
           <div class="starters-grid">
             ${(active.discussion.starters || [])
               .map(
@@ -410,6 +757,109 @@
     `;
   }
 
+  // Rendering: Thematic English Spotlight (主題式英語新知)
+  function renderThematicSpotlight() {
+    if (!els.thematicSection || !els.thematicTabs || !els.thematicCard || thematicSpotlights.length === 0) return;
+
+    const active = thematicSpotlights.find((t) => t.id === state.activeThematicId) || thematicSpotlights[0];
+    state.activeThematicId = active.id;
+
+    els.thematicTabs.innerHTML = thematicSpotlights
+      .map((theme) => {
+        const isActive = theme.id === active.id;
+        return `
+          <button type="button" class="thematic-tab-btn ${isActive ? "active" : ""}" data-thematic-id="${escapeHTML(theme.id)}" role="tab" aria-selected="${isActive}">
+            <span class="thematic-icon">${theme.icon}</span>
+            <span class="thematic-tab-meta">
+              <span class="thematic-code">${escapeHTML(theme.code)} · ${escapeHTML(theme.tag)}</span>
+              <span class="thematic-tab-title">${escapeHTML(theme.titleZh.slice(0, 18))}${theme.titleZh.length > 18 ? "…" : ""}</span>
+            </span>
+          </button>
+        `;
+      })
+      .join("");
+
+    const levelPack =
+      (active.leveledEnglish && active.leveledEnglish[state.cefrLevel]) ||
+      (active.leveledEnglish && active.leveledEnglish["A1-A2"]) ||
+      { label: state.cefrLevel, paragraphs: [] };
+    const enText = (levelPack.paragraphs || []).join(" ");
+
+    els.thematicCard.innerHTML = `
+      <div class="thematic-card-head">
+        <div class="blog-ep-row">
+          <span class="blog-ep-tag">${escapeHTML(active.code)}</span>
+          <span class="blog-date-pill">📅 ${escapeHTML(active.date)}</span>
+          <span class="cat-label">${escapeHTML(active.tag)}</span>
+        </div>
+        <h3 class="thematic-title-zh">${active.icon} ${escapeHTML(active.titleZh)}</h3>
+        <div class="blog-title-en-row">
+          <p class="blog-title-en">${escapeHTML(active.titleEn)}</p>
+          <button type="button" class="speak-btn" data-speak-text="${escapeHTML(active.titleEn)}" title="朗讀英文主題標題" aria-label="朗讀英文主題標題">
+            ${speakSVG()}
+          </button>
+        </div>
+        <p class="thematic-summary-zh">${escapeHTML(active.summaryZh)}</p>
+      </div>
+
+      <div class="thematic-cefr-block">
+        <div class="cefr-panel-top">
+          <span class="cefr-panel-label">主題短文分級（同步四級 CEFR）：</span>
+          ${renderCEFRTabs()}
+        </div>
+        ${renderTTSBar(enText, `朗讀 ${CEFR_SHORT[state.cefrLevel].title} 主題短文`)}
+        <div class="thematic-en-passage">
+          ${(levelPack.paragraphs || [])
+            .map(
+              (p) => `
+              <div class="en-para-row">
+                <p>${escapeHTML(p)}</p>
+                <button type="button" class="speak-btn speak-btn-sm" data-speak-text="${escapeHTML(p)}" title="朗讀此段英文" aria-label="朗讀此段英文">
+                  ${speakSVG()}
+                </button>
+              </div>
+            `
+            )
+            .join("")}
+        </div>
+      </div>
+
+      <div class="thematic-phrases-wrap">
+        <div class="bilingual-col-label">
+          <span>KEY THEMATIC EXPRESSIONS · 主題必學道地表達（支援一鍵朗讀）</span>
+        </div>
+        <div class="phrase-grid">
+          ${(active.phrases || [])
+            .map(
+              (ph) => `
+              <div class="phrase-card">
+                <div class="phrase-head">
+                  <div>
+                    <div class="phrase-en">${escapeHTML(ph.en)}</div>
+                    <div class="phrase-zh">${escapeHTML(ph.zh)}</div>
+                  </div>
+                  <button type="button" class="speak-btn speak-btn-sm" data-speak-text="${escapeHTML(ph.en)}" title="朗讀片語" aria-label="朗讀片語">
+                    ${speakSVG()}
+                  </button>
+                </div>
+                <div class="phrase-example">
+                  <div class="phrase-ex-row">
+                    <span class="phrase-ex-en">${escapeHTML(ph.exampleEn)}</span>
+                    <button type="button" class="speak-btn speak-btn-sm" data-speak-text="${escapeHTML(ph.exampleEn)}" title="朗讀例句" aria-label="朗讀例句">
+                      ${speakSVG()}
+                    </button>
+                  </div>
+                  <div class="phrase-ex-zh">${escapeHTML(ph.exampleZh)}</div>
+                </div>
+              </div>
+            `
+            )
+            .join("")}
+        </div>
+      </div>
+    `;
+  }
+
   // Rendering: Front-Page Hero
   function renderHero() {
     const all = getAllArticles();
@@ -434,7 +884,7 @@
         <h1 class="lead-title">${escapeHTML(lead.title)}</h1>
         <p class="lead-deck">${escapeHTML(lead.subtitle)}</p>
         <div class="lead-footer">
-          <div class="author-inline">文／<strong>${escapeHTML(lead.author)}</strong> · ${escapeHTML(lead.authorRole || "編輯部")}</div>
+          <div class="author-inline">📅 ${escapeHTML(lead.date)} · ${escapeHTML(lead.timeAgo)}</div>
           <div class="lead-actions">
             <span class="read-cta">閱讀全文 &rarr;</span>
             <button type="button" class="bookmark-icon-btn ${isSaved ? "saved" : ""}" data-bookmark-id="${escapeHTML(lead.id)}" aria-label="收藏頭條新聞" title="收藏文章">
@@ -456,7 +906,7 @@
             <div>
               <span class="cat-label">${escapeHTML(item.categoryLabel)}</span>
               <h3 class="briefing-title">${escapeHTML(item.title)}</h3>
-              <div class="briefing-meta">${escapeHTML(item.author)} · ${escapeHTML(item.timeAgo)} · ${item.readTime} 分鐘</div>
+              <div class="briefing-meta">${escapeHTML(item.date)} · ${escapeHTML(item.timeAgo)} · ${item.readTime} 分鐘</div>
             </div>
           </li>
         `;
@@ -499,7 +949,7 @@
               <h3 class="card-title">${escapeHTML(article.title)}</h3>
               <p class="card-excerpt">${escapeHTML(article.subtitle)}</p>
               <div class="card-footer">
-                <span>${escapeHTML(article.author)} · ${article.readTime} 分鐘閱讀</span>
+                <span>${escapeHTML(article.date)} · ${article.readTime} 分鐘閱讀</span>
                 <button type="button" class="bookmark-icon-btn ${isSaved ? "saved" : ""}" data-bookmark-id="${escapeHTML(article.id)}" aria-label="收藏文章" title="收藏文章">
                   ${bookmarkSVG()}
                 </button>
@@ -515,6 +965,7 @@
   function renderFeed() {
     const isFrontPageMode = state.category === "all" && state.search.trim() === "";
     if (els.dailyBlogSection) els.dailyBlogSection.hidden = !isFrontPageMode;
+    if (els.thematicSection) els.thematicSection.hidden = !isFrontPageMode;
     els.heroSection.hidden = !isFrontPageMode;
     els.metricsSection.hidden = !isFrontPageMode;
     els.visualSection.hidden = !isFrontPageMode;
@@ -533,9 +984,9 @@
         const haystack = [
           a.title,
           a.subtitle,
-          a.author,
           a.categoryLabel,
           a.tag || "",
+          a.date || "",
           ...(a.content || [])
         ]
           .join(" ")
@@ -600,7 +1051,7 @@
             <h3 class="card-title">${escapeHTML(article.title)}</h3>
             <p class="card-excerpt">${escapeHTML(article.subtitle)}</p>
             <div class="card-footer">
-              <span>${escapeHTML(article.author)} · ${article.readTime} 分鐘閱讀</span>
+              <span>${escapeHTML(article.date)} · ${article.readTime} 分鐘閱讀</span>
               <button type="button" class="bookmark-icon-btn ${isSaved ? "saved" : ""}" data-bookmark-id="${escapeHTML(article.id)}" aria-label="收藏文章" title="收藏文章">
                 ${bookmarkSVG()}
               </button>
@@ -614,6 +1065,7 @@
   function renderAll() {
     renderTicker();
     renderDailyBlog();
+    renderThematicSpotlight();
     renderHero();
     renderMetrics();
     renderVisualPicks();
@@ -643,8 +1095,13 @@
     els.readerTag.textContent = article.isCustom ? "自訂即時快訊" : article.tag || "深度報導";
     els.readerTitle.textContent = article.title;
     els.readerSubtitle.textContent = article.subtitle;
-    els.readerAuthor.textContent = article.author;
-    els.readerAuthorRole.textContent = article.authorRole || "經緯編輯部";
+    if (article.source) {
+      els.readerSourceWrap.hidden = false;
+      els.readerSource.textContent = `資料來源：${article.source}`;
+    } else {
+      els.readerSourceWrap.hidden = true;
+      els.readerSource.textContent = "";
+    }
     els.readerTime.textContent = `${article.date} · ${article.timeAgo}`;
 
     if (article.image) {
@@ -752,7 +1209,8 @@
   function handleComposeSubmit(e) {
     e.preventDefault();
     const category = document.getElementById("compose-category").value;
-    const author = document.getElementById("compose-author").value.trim() || "特約編輯";
+    const sourceInput = document.getElementById("compose-source");
+    const source = sourceInput ? sourceInput.value.trim() : "";
     const title = document.getElementById("compose-title").value.trim();
     const subtitle = document.getElementById("compose-subtitle").value.trim();
     const rawBody = document.getElementById("compose-body").value.trim();
@@ -782,8 +1240,7 @@
       title,
       subtitle,
       image: "",
-      author,
-      authorRole: "駐站特約作者",
+      source,
       date: today,
       timeAgo: "剛剛發布",
       readTime,
@@ -874,25 +1331,106 @@
       els.classroomModeBtn.addEventListener("click", () => {
         state.classroomMode = !state.classroomMode;
         els.dailyBlogSection.classList.toggle("classroom-mode", state.classroomMode);
+        if (els.thematicSection) els.thematicSection.classList.toggle("classroom-mode", state.classroomMode);
         els.classroomModeBtn.classList.toggle("active-mode", state.classroomMode);
         els.classroomModeLabel.textContent = state.classroomMode ? "退出投影模式" : "課堂投影模式";
         showToast(state.classroomMode ? "已開啟課堂投影大字模式" : "已恢復標準瀏覽模式");
       });
     }
 
-    // Delegated click for blog switcher, speech, copy, articles & bookmarks
+    // Episode Directory search & collapse toggle
+    if (els.blogDirSearch) {
+      els.blogDirSearch.addEventListener("input", () => {
+        state.dirSearch = els.blogDirSearch.value;
+        renderEpisodeDirectory();
+      });
+    }
+    if (els.toggleDirectoryBtn) {
+      els.toggleDirectoryBtn.addEventListener("click", () => {
+        state.dirExpanded = !state.dirExpanded;
+        renderEpisodeDirectory();
+      });
+    }
+
+    // Delegated click for blog switcher, CEFR levels, language mode, TTS, directory, thematic & articles
     document.addEventListener("click", async (e) => {
+      const dirThemeBtn = e.target.closest("[data-dir-theme]");
+      if (dirThemeBtn) {
+        state.dirTheme = dirThemeBtn.dataset.dirTheme;
+        renderEpisodeDirectory();
+        return;
+      }
+
       const blogPill = e.target.closest("[data-blog-id]");
       if (blogPill) {
+        stopSpeech(true);
         state.activeBlogId = blogPill.dataset.blogId;
         renderDailyBlog();
+        if (blogPill.dataset.scrollBlog === "true" && els.dailyBlogCard) {
+          els.dailyBlogCard.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        return;
+      }
+
+      const cefrBtn = e.target.closest("[data-cefr-level]");
+      if (cefrBtn) {
+        const nextLevel = cefrBtn.dataset.cefrLevel;
+        if (CEFR_LEVELS.includes(nextLevel)) {
+          stopSpeech(true);
+          state.cefrLevel = nextLevel;
+          localStorage.setItem(STORAGE_KEYS.CEFR_LEVEL, nextLevel);
+          renderDailyBlog();
+          renderThematicSpotlight();
+          showToast(`已切換英文分級至 ${CEFR_SHORT[nextLevel].title}（${CEFR_SHORT[nextLevel].sub}）`);
+        }
+        return;
+      }
+
+      const langBtn = e.target.closest("[data-lang-mode]");
+      if (langBtn) {
+        const nextMode = langBtn.dataset.langMode;
+        if (["bilingual", "en", "zh"].includes(nextMode)) {
+          state.langMode = nextMode;
+          localStorage.setItem(STORAGE_KEYS.LANG_MODE, nextMode);
+          renderDailyBlog();
+          const labels = { bilingual: "中英雙語對照", en: "純英文閱讀", zh: "純中文導讀" };
+          showToast(`已切換為${labels[nextMode]}模式`);
+        }
+        return;
+      }
+
+      const rateBtn = e.target.closest("[data-tts-rate]");
+      if (rateBtn) {
+        const nextRate = parseFloat(rateBtn.dataset.ttsRate);
+        if (!isNaN(nextRate)) {
+          state.ttsRate = nextRate;
+          localStorage.setItem(STORAGE_KEYS.TTS_RATE, String(nextRate));
+          renderDailyBlog();
+          renderThematicSpotlight();
+          showToast(`朗讀語速已調整為 ${nextRate}x`);
+        }
+        return;
+      }
+
+      const stopBtn = e.target.closest("[data-stop-speech]");
+      if (stopBtn) {
+        e.stopPropagation();
+        stopSpeech(false);
+        return;
+      }
+
+      const thematicBtn = e.target.closest("[data-thematic-id]");
+      if (thematicBtn) {
+        stopSpeech(true);
+        state.activeThematicId = thematicBtn.dataset.thematicId;
+        renderThematicSpotlight();
         return;
       }
 
       const speakBtn = e.target.closest("[data-speak-text]");
       if (speakBtn) {
         e.stopPropagation();
-        speakEnglish(speakBtn.dataset.speakText);
+        speakEnglish(speakBtn.dataset.speakText, speakBtn);
         return;
       }
 

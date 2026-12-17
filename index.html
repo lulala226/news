@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161614'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23F8F6F1'%3EM%3C/text%3E%3Ccircle cx='50' cy='16' r='5' fill='%23C43E2B'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261217-v2" />
 </head>
 <body>
   <!-- Top Utility Bar -->
@@ -99,28 +99,71 @@
         <div class="blog-top-title">
           <span class="blog-live-badge">
             <span class="pulse-dot" aria-hidden="true"></span>
-            每日 16:00 自動更新
+            中英雙語 · CEFR 四級分級朗讀
           </span>
           <span class="rule-kicker">WORLD INSIGHTS FOR TEENS &amp; TEACHERS</span>
-          <h2 class="blog-section-heading">看世界長知識 · 生活小啟發（台灣國中英語專欄）</h2>
+          <h2 class="blog-section-heading">看世界長知識 · 生活小啟發（台灣國中雙語專欄）</h2>
         </div>
         <div class="blog-top-controls">
+          <a href="#episode-directory-panel" class="utility-btn">
+            <span>專欄目錄</span>
+          </a>
+          <a href="#thematic-section" class="utility-btn">
+            <span>主題式英語新知</span>
+          </a>
           <button type="button" class="utility-btn" id="classroom-mode-btn" title="放大英文句型與提問，適合教室大螢幕投影">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
             <span id="classroom-mode-label">課堂投影模式</span>
           </button>
           <a href="#hero-section" class="utility-btn">
-            <span>前往全球時事</span>
+            <span>全球時事</span>
             <span aria-hidden="true">&darr;</span>
           </a>
         </div>
       </div>
 
+      <!-- Searchable & Filterable Episode Directory (各 EP 日期與快速查找目錄) -->
+      <div class="episode-directory-panel" id="episode-directory-panel" aria-label="各期專欄目錄總覽">
+        <div class="directory-header">
+          <div class="directory-title-group">
+            <span class="rule-kicker">EPISODE DIRECTORY</span>
+            <h3 class="directory-heading">各期專欄目錄與日期查找</h3>
+            <span class="directory-count" id="directory-count"></span>
+          </div>
+          <div class="directory-actions">
+            <div class="directory-search-wrap">
+              <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="blog-dir-search" placeholder="依 EP、日期、關鍵字或文法查找…" aria-label="搜尋專欄目錄" autocomplete="off" />
+            </div>
+            <button type="button" class="utility-btn" id="toggle-directory-btn" aria-expanded="true">
+              <span id="toggle-directory-label">收合目錄</span>
+            </button>
+          </div>
+        </div>
+        <div class="directory-body" id="directory-body">
+          <div class="directory-cat-bar" id="blog-dir-cats" role="tablist" aria-label="依主題篩選專欄"></div>
+          <div class="directory-grid" id="episode-directory-list"></div>
+        </div>
+      </div>
+
       <!-- Episode Archive Switcher -->
-      <div class="episode-bar" id="episode-bar" aria-label="往期精選切換"></div>
+      <div class="episode-bar" id="episode-bar" aria-label="往期精選快速切換"></div>
 
       <!-- Active 6-Module Daily Blog Card -->
       <article class="daily-blog-card" id="daily-blog-card"></article>
+    </section>
+
+    <!-- Thematic English Knowledge Spotlight (主題式英語新知) -->
+    <section class="thematic-section container" id="thematic-section" aria-label="主題式英語新知">
+      <div class="section-header-bar">
+        <div>
+          <span class="rule-kicker">THEMATIC ENGLISH SPOTLIGHT</span>
+          <h2 class="section-heading">主題式英語新知 · 四級分級閱讀與朗讀</h2>
+        </div>
+        <span class="section-caption">結合台灣生活情境 × Pre-A1 至 B2 雙語朗讀與必學表達</span>
+      </div>
+      <div class="thematic-tabs" id="thematic-tabs" role="tablist" aria-label="切換英語新知主題"></div>
+      <article class="thematic-card" id="thematic-card"></article>
     </section>
 
     <!-- Front-Page Hero (Hidden when filtering/searching) -->
@@ -264,9 +307,8 @@
           <h1 class="reader-title" id="reader-title"></h1>
           <p class="reader-subtitle" id="reader-subtitle"></p>
           <div class="reader-byline">
-            <div class="byline-author">
-              <strong id="reader-author"></strong>
-              <span id="reader-author-role"></span>
+            <div class="byline-source" id="reader-source-wrap" hidden>
+              <span id="reader-source"></span>
             </div>
             <div class="byline-time" id="reader-time"></div>
           </div>
@@ -321,8 +363,8 @@
             </select>
           </label>
           <label class="form-field">
-            <span>作者署名</span>
-            <input type="text" id="compose-author" value="特約編輯" required maxlength="30" />
+            <span>資料來源（選填）</span>
+            <input type="text" id="compose-source" placeholder="例如：校內公告、國際新聞整理（可留空）" maxlength="40" />
           </label>
         </div>
         <label class="form-field">
