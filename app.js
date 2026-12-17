@@ -26,10 +26,13 @@
     savedIds: new Set(loadJSON(STORAGE_KEYS.SAVED, [])),
     customArticles: loadJSON(STORAGE_KEYS.CUSTOM, []),
     activeArticleId: null,
+    activeBlogId: (window.MERIDIAN_BLOG_POSTS && window.MERIDIAN_BLOG_POSTS[0]?.id) || null,
+    classroomMode: false,
     fontSize: localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "md"
   };
 
   const data = window.MERIDIAN_DATA;
+  const blogPosts = window.MERIDIAN_BLOG_POSTS || [];
 
   // DOM References
   const els = {
@@ -45,6 +48,11 @@
     searchInput: document.getElementById("search-input"),
     searchClear: document.getElementById("search-clear"),
     heroSection: document.getElementById("hero-section"),
+    dailyBlogSection: document.getElementById("daily-blog-section"),
+    episodeBar: document.getElementById("episode-bar"),
+    dailyBlogCard: document.getElementById("daily-blog-card"),
+    classroomModeBtn: document.getElementById("classroom-mode-btn"),
+    classroomModeLabel: document.getElementById("classroom-mode-label"),
     metricsSection: document.getElementById("metrics-section"),
     visualSection: document.getElementById("visual-picks-section"),
     leadStory: document.getElementById("lead-story"),
@@ -216,6 +224,192 @@
     els.tickerTrack.innerHTML = html + html;
   }
 
+  function speakSVG() {
+    return `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
+  }
+
+  function speakEnglish(text) {
+    if (!("speechSynthesis" in window)) {
+      showToast("此瀏覽器不支援語音朗讀");
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "en-US";
+    utter.rate = 0.92;
+    window.speechSynthesis.speak(utter);
+    showToast("正在朗讀英文例句…");
+  }
+
+  // Rendering: Daily 15:50 Bilingual English Blog (6 Modules)
+  function renderDailyBlog() {
+    if (!els.dailyBlogSection || !els.dailyBlogCard || blogPosts.length === 0) return;
+
+    const active = blogPosts.find((p) => p.id === state.activeBlogId) || blogPosts[0];
+    state.activeBlogId = active.id;
+
+    // Episode Archive Switcher
+    els.episodeBar.innerHTML = blogPosts
+      .map((post) => {
+        const isActive = post.id === active.id;
+        return `
+          <button type="button" class="episode-pill ${isActive ? "active" : ""}" data-blog-id="${escapeHTML(post.id)}">
+            <span class="ep-code">${escapeHTML(post.episode)}</span>
+            <span>${escapeHTML(post.date)}</span>
+            <span>·</span>
+            <span>${escapeHTML(post.titleZh.slice(0, 16))}${post.titleZh.length > 16 ? "…" : ""}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    // Render full 6-module card
+    els.dailyBlogCard.innerHTML = `
+      <div class="blog-hero-header">
+        <div class="blog-cover-wrap">
+          <img src="${escapeHTML(active.coverImage)}" alt="${escapeHTML(active.titleZh)}" />
+        </div>
+        <div class="blog-hero-meta">
+          <div class="blog-ep-row">
+            <span class="blog-ep-tag">${escapeHTML(active.episode)}</span>
+            <span class="cat-label">${escapeHTML(active.category)}</span>
+            <span>·</span>
+            <span>${escapeHTML(active.date)} 15:50 更新</span>
+          </div>
+          <h3 class="blog-title-zh">${escapeHTML(active.titleZh)}</h3>
+          <div class="blog-title-en-row">
+            <p class="blog-title-en">${escapeHTML(active.titleEn)}</p>
+            <button type="button" class="speak-btn" data-speak-text="${escapeHTML(active.titleEn)}" title="朗讀英文標題" aria-label="朗讀英文標題">
+              ${speakSVG()}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-modules-body">
+        <!-- Module 2: Story & Life Insights -->
+        <section class="blog-module">
+          <div class="blog-module-header">
+            <span class="module-badge"><span class="module-num">02</span> 故事與生活啟發</span>
+            <span class="tag-pill">內容為王 · 事實查核</span>
+          </div>
+          <div class="blog-story-text">
+            ${(active.storyParagraphs || []).map((p) => `<p>${escapeHTML(p)}</p>`).join("")}
+          </div>
+          ${
+            active.followUp
+              ? `<div class="blog-followup-box"><strong>📌 後續追蹤：</strong>${escapeHTML(active.followUp)}</div>`
+              : ""
+          }
+          <div class="blog-takeaways">
+            <h4>✨ 給國中師生的生活與學習小啟發</h4>
+            <ul>
+              ${(active.takeaways || []).map((t) => `<li>${escapeHTML(t)}</li>`).join("")}
+            </ul>
+          </div>
+          ${
+            active.sources && active.sources.length
+              ? `<div class="blog-sources">
+                  <span class="blog-sources-label">查證來源：</span>
+                  ${active.sources
+                    .map(
+                      (s) =>
+                        `<a class="source-chip" href="${escapeHTML(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.title)} ↗</a>`
+                    )
+                    .join("")}
+                </div>`
+              : ""
+          }
+        </section>
+
+        <!-- Modules 3 & 4: Contextual Grammar Gem + Inductive Sentence Patterns -->
+        <div class="blog-two-col">
+          <section class="blog-module">
+            <div class="blog-module-header">
+              <span class="module-badge"><span class="module-num">03</span> 情境文法彩蛋</span>
+              <span class="tag-pill">${escapeHTML(active.grammar.badge)}</span>
+            </div>
+            <div class="grammar-focus-pill">${escapeHTML(active.grammar.focus)}</div>
+            <p class="grammar-desc">${escapeHTML(active.grammar.whyWhen)}</p>
+            <div class="grammar-tip">💡 ${escapeHTML(active.grammar.tip)}</div>
+          </section>
+
+          <section class="blog-module">
+            <div class="blog-module-header">
+              <span class="module-badge"><span class="module-num">04</span> 實用句型庫（歸納式教學）</span>
+              <span class="tag-pill">先例句 ➔ 後公式</span>
+            </div>
+            <div class="example-list">
+              ${(active.patterns.examples || [])
+                .map(
+                  (ex) => `
+                  <div class="example-card">
+                    <div class="example-top">
+                      <div>
+                        <span class="example-ctx">${escapeHTML(ex.context)}</span>
+                        <p class="example-en">${escapeHTML(ex.en)}</p>
+                        <p class="example-zh">${escapeHTML(ex.zh)}</p>
+                      </div>
+                      <button type="button" class="speak-btn" data-speak-text="${escapeHTML(ex.en)}" title="朗讀英文例句" aria-label="朗讀英文例句">
+                        ${speakSVG()}
+                      </button>
+                    </div>
+                  </div>
+                `
+                )
+                .join("")}
+            </div>
+            <div class="formula-box">
+              <div class="formula-kicker">句型結構公式 PATTERN FORMULA</div>
+              <div class="formula-code">${escapeHTML(active.patterns.formula)}</div>
+              <div class="formula-note">${escapeHTML(active.patterns.formulaNote)}</div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Module 6: Classroom Discussion & Sentence Starters -->
+        <section class="blog-module">
+          <div class="blog-module-header">
+            <span class="module-badge"><span class="module-num">06</span> 課堂／思辨提問 &amp; 表達鷹架</span>
+            <span class="tag-pill">Sentence Starters × 3</span>
+          </div>
+          <p class="discussion-q-zh">${escapeHTML(active.discussion.questionZh)}</p>
+          <p class="discussion-q-en">${escapeHTML(active.discussion.questionEn)}</p>
+          <div class="starters-grid">
+            ${(active.discussion.starters || [])
+              .map(
+                (st) => `
+                <div class="starter-card">
+                  <div>
+                    <div class="starter-en">${escapeHTML(st.en)}</div>
+                    <div class="starter-zh">${escapeHTML(st.zh)}</div>
+                  </div>
+                  <div class="starter-actions">
+                    <button type="button" class="speak-btn" data-speak-text="${escapeHTML(st.en)}" title="朗讀英文開頭句" aria-label="朗讀英文開頭句">
+                      ${speakSVG()}
+                    </button>
+                    <button type="button" class="utility-btn" data-copy-text="${escapeHTML(st.en)}" title="複製句型開頭">複製</button>
+                  </div>
+                </div>
+              `
+              )
+              .join("")}
+          </div>
+        </section>
+
+        <!-- Module 5: Blog Cover Concept & AI Image Prompt -->
+        <section class="blog-module">
+          <div class="blog-module-header">
+            <span class="module-badge"><span class="module-num">05</span> Blog 封面與配圖建議（16:9）</span>
+            <button type="button" class="utility-btn" data-copy-text="${escapeHTML(active.visualAdvice.prompt)}">複製英文生圖 Prompt</button>
+          </div>
+          <p class="grammar-desc" style="margin-bottom:0">${escapeHTML(active.visualAdvice.concept)}</p>
+          <div class="prompt-box">${escapeHTML(active.visualAdvice.prompt)}</div>
+        </section>
+      </div>
+    `;
+  }
+
   // Rendering: Front-Page Hero
   function renderHero() {
     const all = getAllArticles();
@@ -320,6 +514,7 @@
   // Rendering: Main Articles Feed
   function renderFeed() {
     const isFrontPageMode = state.category === "all" && state.search.trim() === "";
+    if (els.dailyBlogSection) els.dailyBlogSection.hidden = !isFrontPageMode;
     els.heroSection.hidden = !isFrontPageMode;
     els.metricsSection.hidden = !isFrontPageMode;
     els.visualSection.hidden = !isFrontPageMode;
@@ -418,6 +613,7 @@
 
   function renderAll() {
     renderTicker();
+    renderDailyBlog();
     renderHero();
     renderMetrics();
     renderVisualPicks();
@@ -673,8 +869,45 @@
     els.savedShortcutBtn.addEventListener("click", openSaved);
     els.footerSavedBtn.addEventListener("click", openSaved);
 
-    // Delegated click for articles & bookmarks
-    document.addEventListener("click", (e) => {
+    // Classroom projection mode toggle
+    if (els.classroomModeBtn) {
+      els.classroomModeBtn.addEventListener("click", () => {
+        state.classroomMode = !state.classroomMode;
+        els.dailyBlogSection.classList.toggle("classroom-mode", state.classroomMode);
+        els.classroomModeBtn.classList.toggle("active-mode", state.classroomMode);
+        els.classroomModeLabel.textContent = state.classroomMode ? "退出投影模式" : "課堂投影模式";
+        showToast(state.classroomMode ? "已開啟課堂投影大字模式" : "已恢復標準瀏覽模式");
+      });
+    }
+
+    // Delegated click for blog switcher, speech, copy, articles & bookmarks
+    document.addEventListener("click", async (e) => {
+      const blogPill = e.target.closest("[data-blog-id]");
+      if (blogPill) {
+        state.activeBlogId = blogPill.dataset.blogId;
+        renderDailyBlog();
+        return;
+      }
+
+      const speakBtn = e.target.closest("[data-speak-text]");
+      if (speakBtn) {
+        e.stopPropagation();
+        speakEnglish(speakBtn.dataset.speakText);
+        return;
+      }
+
+      const copyBtn = e.target.closest("[data-copy-text]");
+      if (copyBtn) {
+        e.stopPropagation();
+        try {
+          await navigator.clipboard.writeText(copyBtn.dataset.copyText);
+          showToast("已複製到剪貼簿！");
+        } catch {
+          showToast("複製失敗，請手動選取文字");
+        }
+        return;
+      }
+
       const bookmarkBtn = e.target.closest("[data-bookmark-id]");
       if (bookmarkBtn) {
         toggleBookmark(bookmarkBtn.dataset.bookmarkId, e);
