@@ -2,6 +2,87 @@
 // 每日排程新文章請插入陣列最前方（最新一期排在 index 0）
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-17-iceland-carbfix-co2-into-stone",
+    episode: "EP.02",
+    date: "2026-12-17",
+    category: "生活科普 · 氣候創新",
+    titleZh: "把二氧化碳變成「石頭」？冰島科學家不用兩年就辦到的地球魔法",
+    titleEn: "Turning Air Pollution into Solid Stone: Iceland's Underground Climate Magic",
+    coverImage: "assets/post-2026-12-17-ep02.jpg",
+    storyParagraphs: [
+      "我們每天都在喝氣泡水——把二氧化碳打進水裡，喝起來清爽又消暑。但在火山與冰川交織的冰島，科學家竟然用同樣的「氣泡水原理」，解開了困擾全球的暖化難題！這項名為 Carbfix 的技術，會先把空氣或地熱發電廠捕捉到的二氧化碳溶進水裡，變成超級濃縮的「氣泡水」，再注入地底深處的黑色玄武岩層。",
+      "神奇的事就在地底下發生了：玄武岩富含鈣、鎂、鐵等礦物質，當這股二氧化碳氣泡水遇上岩石，就會加速大自然原本需要幾千年才能完成的化學反應，在不到兩年內把氣體永久結晶成雪白色的碳酸鹽「固體石頭」！一旦變成岩石，二氧化碳就再也不會外洩回大氣中，安全又持久。"
+    ],
+    followUp: "最新動態追蹤（2025–2026）：Carbfix 於 2025 年 4 月拿到歐盟史上第一張「陸上地質封存」正式許可（過往歐盟只核准海底封存），肯定這套礦化技術的安全性；同時獲歐盟創新基金支持的跨國據點「Coda Terminal」也持續推進，未來滿載運作後，預計每年可接收北歐工業碳排並將多達 300 萬公噸二氧化碳永久鎖成岩石。",
+    takeaways: [
+      "大自然其實早就藏著最棒的解方：Carbfix 並不是發明憑空消失的黑科技，而是觀察岩石的自然反應、幫大自然「按下快轉鍵」——學習時也是一樣，懂得借力使力比死記硬背更有效率！",
+      "把看不見的麻煩變成「具體可控的形狀」：漂浮在空氣裡的二氧化碳很難抓，變成石頭就穩妥了。面對考前焦慮或一堆待辦事項時，把它們寫成一張清楚的清單，壓力瞬間就變得好處理得多。"
+    ],
+    sources: [
+      {
+        title: "EU Horizon Magazine — Europe expands carbon storage with nature-inspired tech",
+        url: "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/offshore-onshore-europe-expands-carbon-storage-nature-inspired-tech"
+      },
+      {
+        title: "WIPO Magazine — Carbfix technology turns CO2 into stone",
+        url: "https://www.wipo.int/en/web/wipo-magazine/articles/carbfix-carbon-capture-and-storage-technology-turns-cosub2sub-into-stone-91406"
+      },
+      {
+        title: "Carbfix Official — Building the Coda CO2 Mineral Storage Terminal in Iceland",
+        url: "https://www.carbfix.com/carbfixbuilds-aco2mineralstorage-terminalin-iceland"
+      }
+    ],
+    grammar: {
+      badge: "高頻動詞片語 · 轉變與升級",
+      focus: "turn A into B（把 A 變成 B）",
+      whyWhen: "每當你要形容「某樣原本普通、甚至像麻煩的東西（A），經過巧思或努力後蛻變成更有價值的新樣貌（B）」時，英文母語者幾乎直覺就會用 turn A into B！不論聊科學發明、舊物改造，或分享自己如何把失誤變經驗，這組片語都超有畫面感。",
+      tip: "小提醒：turn 後面直接放「原本的東西 A」，into 後面放「變身後的結果 B」；如果是過去發生的事，記得把 turn 改成 turned 喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          context: "故事場景",
+          en: "Scientists in Iceland turn carbon dioxide into solid stone in less than two years.",
+          zh: "冰島科學家在不到兩年內，就能把二氧化碳變成堅固的石頭。"
+        },
+        {
+          context: "學習心法",
+          en: "You can turn your exam mistakes into helpful study notes for next time.",
+          zh: "你可以把段考的錯題，轉變成下次考前超實用的複習筆記。"
+        },
+        {
+          context: "校園生活",
+          en: "Our class turned an empty corner of the classroom into a cozy reading nook.",
+          zh: "我們班把教室裡一個空著的角落，改造成了溫馨的閱讀小天地。"
+        }
+      ],
+      formula: "主詞 + turn(s) / turned + [原本的東西 A] + into + [變身後的新樣子 B].",
+      formulaNote: "如果是「自然變成……」（不用講是誰變的），也可以直接用 A turns into B，例如：Water turns into ice at 0°C.（水在零度會結成冰。）"
+    },
+    visualAdvice: {
+      concept: "採用地質剖面圖（Geological Cross-section）視角：上方 1/3 呈現翠綠苔原、冰島白色地熱圓頂與溫柔極光晨曦；下方 2/3 切開深黑色幾何玄武岩地層，描繪閃耀藍綠色的氣泡水流注入地底，並在岩縫中凝結出如雪白星脈般的碳酸鹽結晶，把抽象的化學礦化變成一目了然的視覺奇觀。",
+      prompt: "A warm, awe-inspiring 16:9 geological cross-section editorial illustration of Iceland's Carbfix technology turning CO2 into stone, no text or watermarks. Top third shows mossy green Icelandic volcanic hills and a sleek white geothermal dome releasing gentle steam beneath a glowing Nordic dawn sky with soft aurora ribbons. Bottom two-thirds reveal dark geometric basalt rock strata underground where sparkling glacial-turquoise bubbly water flows down slender pipes and crystallizes into luminous chalk-white carbonate mineral veins embedded naturally within the dark volcanic rock. Refined Monocle and contemporary science picture-book illustration style, crisp ink lines, harmonious mossy green, basalt charcoal, turquoise, ivory, and warm amber dawn palette, 16:9 aspect ratio."
+    },
+    discussion: {
+      questionZh: "在你的日常生活或學習裡，有沒有哪件原本讓你覺得「很煩或沒用」的事物，其實可以換個方式「變廢為寶」？",
+      questionEn: "In your daily life or studies, is there something annoying or 'useless' that you could turn into something helpful or fun?",
+      starters: [
+        {
+          en: "I want to turn my daily commute time into...",
+          zh: "我想把每天通勤的時間，變成……"
+        },
+        {
+          en: "Instead of throwing away..., we could turn it into...",
+          zh: "與其把……丟掉，我們可以把它改造成……"
+        },
+        {
+          en: "Looking back, I turned a difficult challenge into a great lesson when...",
+          zh: "回想起來，當……的時候，我把一個棘手的挑戰變成了很棒的一課。"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-17-amsterdam-underwater-bike-garage",
     episode: "EP.01",
     date: "2026-12-17",
