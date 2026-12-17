@@ -241,7 +241,7 @@
     showToast("正在朗讀英文例句…");
   }
 
-  // Rendering: Daily 15:50 Bilingual English Blog (6 Modules)
+  // Rendering: Daily 16:00 Bilingual English Blog (6 Modules)
   function renderDailyBlog() {
     if (!els.dailyBlogSection || !els.dailyBlogCard || blogPosts.length === 0) return;
 
@@ -274,7 +274,7 @@
             <span class="blog-ep-tag">${escapeHTML(active.episode)}</span>
             <span class="cat-label">${escapeHTML(active.category)}</span>
             <span>·</span>
-            <span>${escapeHTML(active.date)} 15:50 更新</span>
+            <span>${escapeHTML(active.date)} ${escapeHTML(active.publishTime || "16:00")} 更新</span>
           </div>
           <h3 class="blog-title-zh">${escapeHTML(active.titleZh)}</h3>
           <div class="blog-title-en-row">

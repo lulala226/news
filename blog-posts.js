@@ -1,6 +1,88 @@
-// MERIDIAN 經緯英語雙語誌 — 每日 15:50【看世界長知識 / 生活小啟發】專欄資料
+// MERIDIAN 經緯英語雙語誌 — 每日 16:00【看世界長知識 / 生活小啟發】專欄資料
 // 每日排程新文章請插入陣列最前方（最新一期排在 index 0）
 window.MERIDIAN_BLOG_POSTS = [
+  {
+    id: "2026-12-17-notpla-seaweed-packaging",
+    episode: "EP.04",
+    date: "2026-12-17",
+    publishTime: "16:00",
+    category: "綠色飲食新知 · 減塑創新",
+    titleZh: "用「海藻」做的外帶餐盒，吃完四週自動消失？英國球場掀起零塑膠革命",
+    titleEn: "Made From Seaweed, Gone in Weeks: The Plastic-Free Box Changing Stadiums",
+    coverImage: "assets/post-2026-12-17-ep04.jpg",
+    storyParagraphs: [
+      "你有沒有想過，平常買便當或看球賽吃的紙餐盒，為什麼裝湯裝油都不會漏？原來絕大多數「紙盒」內層都悄悄塗了一層薄薄的塑膠淋膜，讓它既難回收、又得花上百年才能分解。英國倫敦新創團隊 Notpla（名字就是「Not Plastic 不是塑膠」的縮寫！）靈機一動：既然海洋裡的海藻每天能長高好幾十公分、不用澆水也不必施肥，不如用天然海藻萃取物取代塑膠淋膜！",
+      "這項海藻塗層餐盒摸起來和一般外帶盒一樣防水防油，卻完全不含塑膠，用完放進堆肥就像果皮一樣，在四到六週內就能自然分解回歸大地！Notpla 更研發出可以直接一口咬破喝水的「可食用海藻水球（Ooho）」，因此在 2022 年抱回威廉王子設立的「為地球奮鬥獎（Earthshot Prize）」百萬英鎊大獎。"
+    ],
+    followUp: "最新動態追蹤（2025–2026）：Notpla 已與英國餐飲龍頭 Compass Group 旗下 Levy UK + Ireland 簽訂長期大合約，在溫布頓網球賽、倫敦 O2 體育館、熱刺球場等超過 50 座指標場館導入約 7,500 萬件海藻包裝；2025 年初更完成威爾斯三大主場（含卡地夫千年球場）全面上線，截至 2026 年底已進軍歐洲 10 國市場，累積取代數千萬件一次性塑膠製品。",
+    takeaways: [
+      "最強的創新，往往從「拆解理所當然的小事」開始：大家每天都在用外帶紙盒，卻少有人追問內層那層看不見的塑膠膜。在生活與學習中多問一句「為什麼一定要這樣？」，就是創意的起點。",
+      "環保不是「忍耐不便」，而是「找到更聰明的替代品」：用海藻盒照樣大口吃炸雞看球賽，卻不再製造百年垃圾——當我們想戒掉壞習慣時，也可以替自己找一個同樣有趣、更健康的替代選項！"
+    ],
+    sources: [
+      {
+        title: "The Earthshot Prize — Notpla brings seaweed packaging to major UK sporting venues",
+        url: "https://earthshotprize.org/news/prince-william-champions-notplas-new-partnership-to-bring-sustainable-packaging-to-sporting-events/"
+      },
+      {
+        title: "Compass Group UK — Welsh stadiums take the lead on plastic-free matchdays with Notpla (2025)",
+        url: "https://www.compass-group.co.uk/media/welsh-stadiums-take-the-lead-on-plastic-free-matchdays-with-notpla-s-seaweed-based-packaging-in-a-first-for-cardiff-s-principality-stadium/"
+      },
+      {
+        title: "Notpla Official — Serving Up Change at Scale: Allianz Stadium & European Expansion",
+        url: "https://www.notpla.com/magazine-posts/serving-up-change-at-scale"
+      }
+    ],
+    grammar: {
+      badge: "生活高頻被動 · 原料改造",
+      focus: "be made from + 原料（看不出原本樣貌）",
+      whyWhen: "逛超市、看環保新聞或介紹特色食物時，常需要說「這個東西是用某某原料做的」。當原料經過加工已經「完全變身」、外表看不出原本長相時（例如海藻變成透明餐盒淋膜、牛奶變成起司），道地英文就會用 be made from！",
+      tip: "生活直覺記法：如果一眼還看得出原本材質（像是木頭桌子 a table made of wood），用 of；像魔法一樣徹底變身看不出來（像是海藻餐盒 made from seaweed），就用 from！"
+    },
+    patterns: {
+      examples: [
+        {
+          context: "故事場景",
+          en: "These waterproof takeout boxes are made from natural seaweed instead of plastic.",
+          zh: "這些防水的外帶餐盒是用天然海藻製成的，而不是塑膠。"
+        },
+        {
+          context: "飲食日常",
+          en: "Did you know that tofu is made from soybeans and cheese is made from milk?",
+          zh: "你知道豆腐是由黃豆製成、起司是由牛奶製成的嗎？"
+        },
+        {
+          context: "校園環保",
+          en: "The new eco-friendly straws at our school shop are made from rice and sugarcane.",
+          zh: "我們學校福利社的新款環保吸管，是由米和甘蔗渣製成的。"
+        }
+      ],
+      formula: "主詞（成品）+ be 動詞 (is / are / was / were) + made from + [經過加工變身的原料].",
+      formulaNote: "介紹環保商品或在地小吃時超好用，例如：This drink is made from fresh local lemons.（這杯飲料是用當地新鮮檸檬做的。）"
+    },
+    visualAdvice: {
+      concept: "採用「由左至右的奇幻轉化（Transformation Flow）」構圖：左側描繪陽光穿透清澈海洋、隨波搖曳的翠綠海藻，中央自然幻化為散發淡淡海藻光澤的牛皮紙外帶盒與晶瑩可食用水球，右側銜接綠意盎然的陽光球場野餐草地，前景畫上一只正回歸土壤並冒出嫩芽的餐盒，溫柔呼應「取自自然、回歸自然」。",
+      prompt: "A warm, vibrant 16:9 editorial narrative illustration showing seaweed transforming into plastic-free food packaging, no text or watermarks. Left side depicts sunlit emerald-green seaweed fronds swaying gracefully in sparkling turquoise ocean water; across the center, the kelp smoothly transforms into natural kraft takeout boxes with a subtle translucent seaweed sheen and glowing edible water bubbles; right side shows cheerful teenagers and fans enjoying snacks on a sunlit green stadium park lawn, with a small green sprout growing next to a gently composting box in the foreground. Refined Monocle and contemporary picture-book editorial style, crisp ink outlines, harmonious ocean emerald, warm kraft amber, sunlit ivory, seafoam teal, and soft terracotta palette, 16:9 aspect ratio."
+    },
+    discussion: {
+      questionZh: "在台灣的早餐店、手搖飲店或學校福利社中，你最想把哪一樣「一次性塑膠包裝」換成海藻或其他天然材料？為什麼？",
+      questionEn: "At a Taiwanese breakfast shop, bubble tea store, or school cafeteria, which single-use plastic item would you most want to replace with seaweed packaging, and why?",
+      starters: [
+        {
+          en: "I would love to see bubble tea cups made from seaweed because...",
+          zh: "我超想看到用海藻做的手搖飲杯子，因為……"
+        },
+        {
+          en: "Every day at school, students throw away lots of..., so...",
+          zh: "每天在學校，大家都會丟掉好多……，所以……"
+        },
+        {
+          en: "Even if the eco-friendly box costs a little more, I think it is worth it because...",
+          zh: "就算環保餐盒貴一點點，我覺得也很值得，因為……"
+        }
+      ]
+    }
+  },
   {
     id: "2026-12-17-lignosat-wooden-satellite",
     episode: "EP.03",
