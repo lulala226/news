@@ -3,6 +3,148 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-20-repair-cafe-fixing-together",
+    episode: "EP.08",
+    date: "2026-12-20",
+    publishTime: "15:55",
+    navCat: "sustainability",
+    themeGroupEn: "Green Innovation",
+    themeGroup: "綠色永續創新",
+    categoryEn: "Green Living · Community Skills",
+    category: "綠色生活 · 共學修繕",
+    titleEn: "Tea, Tools, and Second Chances: How 'Repair Cafés' Turn Broken Stuff into Pride",
+    titleZh: "壞掉先別丟！荷蘭吹向全球的「修理咖啡館」，一邊喝茶一邊把舊愛修回來",
+    coverImage: "assets/post-2026-12-20-ep08.jpg",
+    storyParagraphs: [
+      "桌上型小電扇突然不轉、耳機只有一邊有聲音，或是書包拉鍊卡住時，你的第一反應是不是「算了，直接丟掉買新的」？但在荷蘭阿姆斯特丹發起、如今已紅遍全球的「修理咖啡館（Repair Café）」，大家卻流行帶著壞掉的物品出門喝杯熱茶，請社區裡熱心的退休技師、手作達人一對一教你親手把它救回來！",
+      "這項點子由荷蘭前記者 Martine Postma 在 2009 年創立，目的就是對抗「隨用即丟文化（throwaway culture）」。現場免費提供螺絲起子、縫紉機與各式零件工具，不直接幫你「代修」，而是陪著你一起找問題、鎖螺絲、縫補衣物。原本快進垃圾桶的電器與玩具，往往只要一點點耐心就能重獲新生；更棒的是，青少年從長輩手上學到了超實用的生活技能，也把維修變成最有成就感的社區約會！"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "Sometimes a small fan or a pair of headphones breaks. Many people used to throw broken things away right away.",
+          "At a Repair Café, friendly helpers bring tools and share warm tea. They sit with kids and fix things together. It saves money, helps the Earth, and feels great!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "When a desk fan stops spinning or a backpack zipper breaks, people used to throw it in the trash and buy a new one. In 2009, Martine Postma started the first Repair Café in Amsterdam to change that habit.",
+          "Repair Cafés are free community spaces filled with tools, spare parts, and skilled volunteers. Visitors do not just drop off broken items—they sit beside a helper, drink a cup of tea, and learn how to fix things themselves. Thousands of Repair Cafés around the world now help students and families save useful things, cut waste, and feel proud of their own hands."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "In a fast-moving world, we used to replace broken headphones, toasters, or torn clothes without thinking twice. To push back against throwaway habits, Dutch journalist Martine Postma launched the very first Repair Café in Amsterdam in 2009, turning repair into a welcoming neighborhood hangout.",
+          "Inside a Repair Café, volunteer electricians, bike mechanics, and tailors work side by side with visitors over coffee or tea. Rather than fixing items behind closed doors, helpers pass on practical know-how step by step. Today, thousands of local groups worldwide—and even volunteer teams visiting classrooms—prove that fixing something together builds both a greener planet and lasting confidence."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Modern consumers used to treat minor faults as an instant signal to discard household electronics and buy replacements. Challenging that throwaway mindset, Dutch sustainability advocate Martine Postma founded the first Repair Café in Amsterdam in 2009—creating a free community workshop where repair skills are shared as openly as a cup of tea.",
+          "Stocked with tools and staffed by experienced volunteers, Repair Cafés invite visitors to troubleshoot everything from desk fans to torn tote bags alongside experts. By reviving practical literacy across generations, the global movement extends product lifespans, reduces carbon emissions from manufacturing, and transforms everyday maintenance from a lonely chore into joyful, hands-on empowerment."
+        ]
+      }
+    },
+    followUpEn: "2026 Update: According to Repair Café International in December 2026, volunteer repairers in North Rhine-Westphalia, Germany set a new world record by fixing 3,451 broken items in October—including 303 repairs in a single day at Wuppertal's Repair & Share Festival—while Repair Café volunteers also bring classroom starter kits to help schools teach hands-on fixing.",
+    followUp: "最新動態追蹤（2026）：根據 Repair Café International 於 2026 年 12 月發布的最新消息，德國北萊因－西發利亞邦（North Rhine-Westphalia）的志工修繕團隊在 10 月共同修復了 3,451 件故障物品，打破世界紀錄（超越 2024 年英國紀錄），其中光是在伍珀塔爾（Wuppertal）的單日活動就修好 303 件！同時，Repair Café 志工也透過「校園教室啟動包」走進學校，帶領孩子在課堂上體驗動手修理的樂趣。",
+    takeawaysEn: [
+      "Fix mistakes instead of giving up: A broken fan often needs just one loose wire reconnected—and in English class, a grammar slip isn't failure, it's a tiny part waiting to be tuned!",
+      "Skills grow when generations team up: Asking a teacher, parent, or neighbor to show you how something works turns everyday problem-solving into warm connection."
+    ],
+    takeaways: [
+      "「修好它」比「放棄重來」更有力量：電風扇卡住往往只是裡頭一條小線鬆了；學英文寫錯字、講錯時態也一樣，不用灰心丟掉自信，抓出小問題微調一下就又順暢啦！",
+      "跨世代共學最接地氣：向家裡的長輩、老師或社區達人請教一招生活手藝，不只省錢減廢，更能把「不會」變成「我做得到」的滿滿成就感！"
+    ],
+    sources: [
+      {
+        title: "Repair Café International — Official Website",
+        url: "https://www.repaircafe.org/en/"
+      },
+      {
+        title: "Repair Café — About & Classroom Repair Lessons",
+        url: "https://www.repaircafe.org/en/about/"
+      },
+      {
+        title: "Repair Café — German Repairers Break World Record (Dec 2026)",
+        url: "https://www.repaircafe.org/en/german-repairers-break-world-record-for-repairs/"
+      },
+      {
+        title: "Repair Café — Starter Kit: Repair Café in the Classroom",
+        url: "https://www.repaircafe.org/en/starter-kit-repair-cafe-in-the-classroom/"
+      }
+    ],
+    grammar: {
+      badgeEn: "High-Frequency Trap & Gem",
+      badge: "會考必考＆實用句型",
+      focusEn: "used to + V (Base Form)",
+      focus: "過去常常……（現在已不再如此）",
+      whyWhenEn: "Want to share a proud change from the past to today—like habits you outgrew or old fears you overcame? Use 'used to + base verb'! Just watch out for Taiwan's classic exam trap: 'used to + V' means a PAST habit, while 'be used to + V-ing / Noun' means you are ALREADY comfortable with something now!",
+      whyWhen: "想分享「以前常常這樣，但現在已經改變、進步了」的成長故事，就用 used to + 原形動詞！但台灣國中會考最愛考的陷阱是：used to + 原形 V 表示「過去習慣」，如果前面多了 be 動詞（be used to + V-ing / 名詞），意思就變成「現在已經習慣於……」，兩者千萬別搞混喔！",
+      tipEn: "Memory trick: No 'be' before 'used to' = Past habit + Base Verb ('used to throw'). With 'be' ('am used to') = Present comfort + V-ing/Noun ('am used to speaking').",
+      tip: "超好記口訣：前面「沒有 be 動詞」＝過去常常 + 原形動詞（used to throw）；前面「有 be 動詞」＝現在習慣於 + V-ing / 名詞（am used to fixing）！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "Many people used to throw away broken headphones, but now they bring them to a Repair Café.",
+          zh: "許多人以前常常把壞掉的耳機直接丟掉，但現在會帶去修理咖啡館。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "I used to feel nervous when speaking English in class, but now I enjoy sharing ideas with my team.",
+          zh: "我以前在英文課開口時常常很緊張，但現在很享受跟組員分享想法。"
+        },
+        {
+          contextEn: "Home & Family",
+          context: "家庭日常",
+          en: "My grandpa used to fix old radios at the kitchen table every Sunday afternoon.",
+          zh: "我阿公以前每個星期天下午都會在餐桌旁修理舊收音機。"
+        }
+      ],
+      formulaEn: "Subject + used to + [Base Verb], but now + [Present Change].",
+      formula: "主詞 + used to + [原形動詞], but now + [現在的改變]",
+      formulaNoteEn: "Question & negative tip: After 'did' or 'didn't', drop the '-d'—say 'Did you use to...?' and 'I didn't use to...'",
+      formulaNote: "否定與疑問提醒：遇到助動詞 did / didn't 時，記得把 used 的 d 拿掉，寫成 didn't use to + 原形 V 或 Did you use to...?！"
+    },
+    discussion: {
+      questionEn: "If our school hosted a weekend 'Campus Repair Café,' what broken item from your room or schoolbag would you bring to fix—or what practical skill would you love to learn from a classmate or elder?",
+      questionZh: "如果學校週末舉辦一場「校園修理咖啡館」，你最想帶房間或書包裡哪一樣壞掉的小物來救救看？或是最想跟同學、長輩學哪一項生活小技能？",
+      starters: [
+        {
+          en: "I would bring my broken ... because I used to think it couldn't be fixed.",
+          zh: "我想帶壞掉的……去修，因為我以前都以為它沒救了。"
+        },
+        {
+          en: "I would love to learn how to ... from a volunteer or elder in my neighborhood.",
+          zh: "我很想跟社區裡的志工或長輩學習怎麼……"
+        },
+        {
+          en: "Before throwing something away, our class can try to...",
+          zh: "在把東西丟進垃圾桶之前，我們班可以先試著……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-19-barcelona-bike-bus",
     episode: "EP.07",
     date: "2026-12-19",
