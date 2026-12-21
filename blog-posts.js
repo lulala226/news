@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-21-human-library-unjudge-someone",
+    episode: "EP.09",
+    date: "2026-12-21",
+    publishTime: "15:55",
+    navCat: "education",
+    themeGroupEn: "Education & Mindsets",
+    themeGroup: "教育與學習心法",
+    categoryEn: "Empathy · Open Dialogue",
+    category: "同理心 · 真人對話",
+    titleEn: "Don't Judge a Book by Its Cover: How Denmark's 'Human Library' Turns Strangers into Stories",
+    titleZh: "在這座圖書館借的不是書，是「真人」！丹麥風靡全球的真人圖書館，用 30 分鐘聊天化解偏見",
+    coverImage: "assets/post-2026-12-21-ep09.jpg",
+    storyParagraphs: [
+      "進到圖書館卻看不到紙本書，架子上等著你「借閱」的竟然是一個個活生生的人？這不是科幻電影，而是 2000 年在丹麥哥本哈根誕生的「真人圖書館（The Human Library）」。創辦人 Ronni Abergel 和夥伴最初在音樂節發起這個點子，口號就是超有力量的「Unjudge someone（放下成見去認識一個人）」，希望打破「以貌取人（judge a book by its cover）」的刻板印象。",
+      "在這裡，每一位志工就是一本「真人書（Human Book）」，書名可能是〈轉學三次的國中生〉、〈聽障街舞老師〉或〈從社恐變演講冠軍的女孩〉。讀者只要登記借書，就能和「真人書」面對面坐下來，花 30 分鐘輕鬆聊天、自由提問。當我們願意專心聽一個人說完他的故事，原本覺得遙遠或奇怪的標籤瞬間融化了，換來的是滿滿的理解與驚喜——原來每個人背後都有一本精彩的好書！"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "In Denmark, there is a special library. You do not borrow paper books there. You borrow real people!",
+          "Each person is a 'Human Book' with a life story. Readers spend 30 minutes talking and listening to them. A good talk helps people understand each other and make new friends."
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "Have you ever heard the saying, 'Don't judge a book by its cover'? In 2000, Ronni Abergel and his friends started The Human Library in Denmark to bring that idea to life. Instead of paper books, visitors can 'borrow' real volunteers called Human Books.",
+          "Every Human Book has a different background and a story to share. Readers spend 30 minutes sitting face to face, asking honest questions, and listening with respect. Today, this warm idea has spread to over 85 countries, showing students that a short conversation can turn strangers into understanding neighbors."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "We often form quick opinions about classmates or strangers just by looking at how they dress or act. Back in 2000, Danish social activist Ronni Abergel and three friends launched The Human Library at a summer festival in Denmark with a simple motto: 'Unjudge someone.' Instead of checking out printed novels, visitors borrow real people who volunteer as open books.",
+          "During each 30-minute loan, readers spend time chatting one-on-one with someone whose life looks very different from their own—from an artist living with anxiety to a refugee starting school in a new country. By creating a safe space for honest questions, The Human Library proves that prejudice fades the moment we truly listen."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "First impressions can quietly lock people into unfair stereotypes long before a single word is spoken. Hoping to challenge everyday prejudice, Danish activist Ronni Abergel and his co-founders created The Human Library in Copenhagen in 2000. Guided by the motto 'Unjudge someone,' the initiative invites visitors to borrow living volunteers—each titled after a personal experience or identity—rather than paper volumes.",
+          "In small, respectful sessions, readers spend 30 minutes engaging directly with Human Books, asking questions they might normally hesitate to voice. Now active in more than 85 countries, the movement turns curiosity into empathy, reminding young people and educators alike that genuine dialogue can bridge divides no textbook can solve alone."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: Now operating in over 85 countries, The Human Library expanded into digital public libraries in Denmark (including Aarhus, Roskilde, and Albertslund), allowing residents to use library cards for 30-minute small-group sessions on The Human Library Online. Meanwhile, the European Erasmus+ project 'Every Story(Teller) Matters' brought Human Libraries into schools across six countries, showing measurable gains in empathy among teen participants.",
+    followUp: "最新動態追蹤（2025–2026）：真人圖書館目前已推廣至全球超過 85 個國家！近期丹麥多座公共圖書館（包含奧胡斯、羅斯基勒等地）更結合數位借書證推出「線上真人圖書館（The Human Library Online）」，讓民眾能透過視訊參與 30 分鐘小組對話；此外，歐盟 Erasmus+ 計畫「Every Story(Teller) Matters」也把真人圖書館帶進歐洲六國校園，調查顯示青少年在參與後，同理心與開放度都有顯著提升。",
+    takeawaysEn: [
+      "Unjudge classmates—and subjects too: Don't label a quiet classmate as 'unfriendly' or call English 'impossible' after one tough quiz. Spend 10 minutes getting to know the real story first!",
+      "Curiosity is better than perfection: You don't need fancy words to connect. Spending time listening and asking kind questions works wonders in both friendships and English conversation."
+    ],
+    takeaways: [
+      "別太快給同學和科目貼標籤：安靜的同學不一定難相處，考砸一次也不代表「我跟英文八字不合」。先花點時間重新認識，常常會有意想不到的翻轉！",
+      "「好奇傾聽」比「詞彙完美」更有魅力：練英文口說不用等到文法零失誤，只要願意花時間專心聽對方說、再問一個真誠的小問題，就是最棒的溝通超能力。"
+    ],
+    sources: [
+      {
+        title: "The Human Library Organization — Official Website",
+        url: "https://humanlibrary.org/"
+      },
+      {
+        title: "The Human Library — About & Unjudge Someone",
+        url: "https://humanlibrary.org/about/"
+      },
+      {
+        title: "Every Story(Teller) Matters — EU Erasmus+ School Human Libraries Project",
+        url: "https://everystorytellermatters.eu/"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic & Real Life",
+      badge: "會考必考「花費」動詞王牌",
+      focusEn: "spend + Time + V-ing / on + Noun",
+      focus: "花費時間做……（人當主詞！）",
+      whyWhenEn: "Want to talk about how you use your evening, study time, or pocket money? Use 'spend'! In Taiwan's junior high exams, 'spend' is a superstar verb with strict rules: a PERSON must be the subject, and the verb after time/money MUST end in '-ing' (or use 'on + Noun')!",
+      whyWhen: "想分享自己「花了多少時間讀英文、聊天或滑手機」，最自然的就是 spend！這也是台灣國中會考「三大花費動詞（spend / take / cost）」的必考魔王題：只要用 spend，主詞一定要是「人」，時間後面的動作一定要寫成 V-ing（如果是買東西或接名詞，則用 on + 名詞）喔！",
+      tipEn: "Exam golden rule: Person + spend + time + V-ing (I spent 30 minutes talking). Switch to 'It' as subject? Then use 'take + to V' (It took me 30 minutes to talk). Never write 'spend ... to talk'!",
+      tip: "秒殺口訣：「人」花時間用 spend，後面動詞加 -ing（spend 30 minutes talking）；「It / 事物」花時間才用 take + to V！千萬別寫成 spend ... to talk！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "Readers spend 30 minutes talking with a Human Book and listening to a real life story.",
+          zh: "讀者會花 30 分鐘與一本「真人書」聊天，聆聽真實的人生故事。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Our class spent the whole lunch break preparing questions for our guest speaker.",
+          zh: "我們班花了整個午休時間幫來訪的講者準備提問。"
+        },
+        {
+          contextEn: "Study Habit",
+          context: "學習日常",
+          en: "Kevin spends 15 minutes reading English stories aloud every night, and his speaking improved fast!",
+          zh: "Kevin 每天晚上花 15 分鐘大聲唸英文故事，口說進步超快！"
+        }
+      ],
+      formulaEn: "Person + spend(s)/spent + [Time / Money] + [V-ing / on Noun].",
+      formula: "人（主詞） + spend(s)/spent + 時間/金錢 + V-ing（或 on + 名詞）",
+      formulaNoteEn: "Watch the past tense: 'spend' changes to 'spent' (irregular!). Example: She spent 200 dollars on a new notebook.",
+      formulaNote: "不規則過去式提醒：spend 的過去式是 spent（不是 spended！）；接名詞記得用 on，例如 She spent 200 dollars on a notebook。"
+    },
+    discussion: {
+      questionEn: "If our class hosted a 20-minute 'Classroom Human Library,' what title would you give your own life story or favorite hobby—and what kind of Human Book would you like to spend time talking with?",
+      questionZh: "如果我們班在綜合課辦一場 20 分鐘的「班級真人圖書館」，你會幫自己的人生故事或最愛的興趣取什麼「書名」？又最想花時間跟哪一種真人書聊天？",
+      starters: [
+        {
+          en: "My Human Book title would be '...' because I spend lots of time ...",
+          zh: "我的真人書書名會叫做「……」，因為我平常花很多時間在……"
+        },
+        {
+          en: "I would love to spend 20 minutes talking with someone who...",
+          zh: "我很想花 20 分鐘跟一位……的人聊天。"
+        },
+        {
+          en: "Before judging a classmate by their cover, we can spend a little time...",
+          zh: "在只看表面就評斷同學之前，我們可以先花一點時間……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-20-repair-cafe-fixing-together",
     episode: "EP.08",
     date: "2026-12-20",
