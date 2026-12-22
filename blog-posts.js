@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-22-fog-catchers-catching-clouds-for-water",
+    episode: "EP.10",
+    date: "2026-12-22",
+    publishTime: "15:55",
+    navCat: "tech",
+    themeGroupEn: "Tech & Craft",
+    themeGroup: "科技與傳統智慧",
+    categoryEn: "Nature Tech · Water Wisdom",
+    category: "自然科技 · 向霧借水",
+    titleEn: "Catching Clouds for Clean Water: How Giant 'Fog Nets' Help Desert Towns Thrive",
+    titleZh: "沙漠不下雨也能裝滿水塔！秘魯與智利的「捕霧網」不插電，每天把白霧變清水",
+    coverImage: "assets/post-2026-12-22-ep10.jpg",
+    storyParagraphs: [
+      "如果家鄉一整年幾乎不下雨，水龍頭又沒有自來水，水要從哪裡來？在南美洲智利的阿塔卡馬沙漠（Atacama Desert）與秘魯利馬（Lima）周邊的乾燥山丘，雖然年雨量少到幾乎是零，但每天清晨都有厚厚的海霧飄上山頭。當地工程師與居民靈機一動，在迎風坡架起一張張巨大的「捕霧網（atrapanieblas）」，不靠任何一度電，就能把空氣裡的白霧攔下來！",
+      "原理超像自然課學過的凝結現象：當濕潤的海霧吹過細密的尼龍網，小水滴就會掛在網線上越聚越大，最後順著重力滴進底下的集水槽與儲水塔。一張 5 公尺見方的捕霧網，每天就能收集約 200 到 400 公升的水，不但幫社區省下昂貴的水車費用，還能澆灌蔬菜園、種回綠樹。就算老天爺沒下雨，人類只要懂得善用身邊的小資源，照樣能把「空氣」變成救命甘霖！"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "In some desert towns in Peru and Chile, it almost never rains. Although the land is very dry, thick morning fog rolls in from the sea.",
+          "People put up tall nets on the hills. The nets catch tiny water drops from the fog. Soon, fresh water fills big tanks for gardens and daily life!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "What can a town do when rain almost never falls? In parts of Chile and Peru, coastal hills stay dry all year round. Although these places get almost no rain, thick white fog rolls in from the Pacific Ocean every morning.",
+          "Instead of waiting for rain, engineers and local groups set up giant 'fog catchers' on the windy hills. Each fog catcher is a tall frame with fine plastic mesh. As fog blows through the net, tiny water drops stick to the threads, join together, and drip into a pipe. Without using any electricity, one large net can collect 200 to 400 liters of water a day to water plants and help families."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "Imagine living in a coastal desert where less than one millimeter of rain falls all year. Even though cities like Alto Hospicio in Chile and hillside neighborhoods outside Lima, Peru face extreme dryness, they sit next to a surprising gift of nature: dense coastal fog carried inland by cool ocean winds.",
+          "To tap into this floating water supply, communities and innovators like Abel Cruz built towering mesh screens known as 'atrapanieblas,' or fog catchers. When moist air passes through the fine netting, microscopic droplets cling to the fibers, grow heavy, and trickle down gutters into storage tanks by gravity alone. A single panel can gather hundreds of liters daily, cutting water-truck costs and turning dusty slopes green."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Along South America's hyper-arid Pacific coast, communities in northern Chile and the hills surrounding Lima endure some of the lowest rainfall totals on Earth. Although these settlements cannot rely on seasonal storms—and often depend on costly water-truck deliveries—cool Pacific currents deliver thick blankets of coastal fog across the ridges almost daily.",
+          "Harnessing simple physics rather than heavy machinery, fog catchers stretch fine mesh panels perpendicular to the prevailing breeze. As mist collides with the filaments, droplets coalesce and flow downward via gravity into sealed reservoirs without consuming a single watt of electricity. By transforming overlooked moisture into reliable water for gardens, reforestation, and filtered household use, fog harvesting proves that elegant, low-tech design can unlock abundance even in the harshest landscapes."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: A February 2025 study in Frontiers in Environmental Science evaluated fog harvesting for Alto Hospicio in Chile's Atacama Desert, finding yields averaging 2.5 liters—and peaking at 10 liters—per square meter daily to support urban neighborhoods and green spaces. Meanwhile, researchers at UC Chile launched Chile's first interactive Fog Water Map, charting 2,000 kilometers of coastline to turn fog into a planned municipal resource.",
+    followUp: "最新動態追蹤（2025–2026）：發表於《環境科學前沿（Frontiers in Environmental Science）》的研究實測指出，智利阿塔卡馬沙漠城市 Alto Hospicio 周邊的捕霧網平均每平方公尺每天可集水 2.5 公升，霧氣濃郁的季節甚至衝上 10 公升，展現供應都市綠地與社區用水的潛力；同時，智利天主教大學（UC Chile）研究團隊也打造了全國首份互動式「霧水資源地圖（Fog Water Map）」，精準測繪長達 2,000 公里的海岸線，幫助地方政府把空中霧氣納入長期供水藍圖。",
+    takeawaysEn: [
+      "Look closely at what you already have: Although desert hills lacked rain, they had plenty of fog. When you feel stuck on a tough exam topic, check the small tools around you—flashcards, audio clips, or a study buddy!",
+      "Big solutions don't always need fancy machines: A simple net and gravity solved a huge water problem. In learning English too, steady 10-minute daily habits beat waiting for a 'magic' shortcut."
+    ],
+    takeaways: [
+      "換個角度看身邊的「隱形資源」：沙漠雖然沒雨，卻有滿滿的霧。覺得英文或某個科目卡關時，別只盯著「我缺少什麼」，先看看手邊已經有的小工具——課本例句、語音朗讀或身旁的好同學！",
+      "好點子不用靠複雜神器：一張網子加上地心引力就能救旱象。學英文也是如此，每天穩穩花 10 分鐘跟讀、造一個短句，比等待神奇捷徑更有效！"
+    ],
+    sources: [
+      {
+        title: "Frontiers in Environmental Science — Unlocking the Fog in Alto Hospicio, Chile (2025)",
+        url: "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2025.1537058/full"
+      },
+      {
+        title: "EurekAlert! — Harvesting Fog Could Provide Water for Desert Cities",
+        url: "https://www.eurekalert.org/news-releases/1072950"
+      },
+      {
+        title: "UC Chile — First Fog Water Map Created in Chile",
+        url: "https://www.uc.cl/en/news/first-fog-water-map-created-in-chile/"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam #1 Conjunction Trap",
+      badge: "會考大魔王「雖然…但是」",
+      focusEn: "Although / Even though + S + V, S + V",
+      focus: "雖然……（絕對不能加 but！）",
+      whyWhenEn: "Want to show a cool contrast or a comeback story—like a desert collecting water without rain, or improving after a bad quiz? Start with 'Although' or 'Even though'! Here is Taiwan's #1 junior high exam trap: in Chinese we say '雖然…但是…', but in English you MUST pick only ONE—never write 'Although ..., but ...' in the same sentence!",
+      whyWhen: "想講出「雖然條件不好，但結果超反轉」的勵志故事（例如沙漠沒下雨卻能取水、考砸後卻翻盤），就要用 Although 或 Even though（語氣更強，表示「即使、就算」）！這也是台灣國中會考超級愛考的黃金陷阱：中文會說「雖然……但是……」，但英文裡 Although / Even though 和 but 絕對「王不見王」，兩者只能留一個喔！",
+      tipEn: "Golden check: 'Although it was raining, we went out.' (✓) / 'It was raining, but we went out.' (✓) / 'Although it was raining, but we went out.' (✗ NEVER!).",
+      tip: "考場秒殺原則：看到句首有 Although 或 Even though，後面的逗號旁邊「千萬不能出現 but」！兩個只能留一個（有 although 就沒 but；有 but 就沒 although）！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "Although it almost never rains in the desert town, giant fog nets still collect fresh water every morning.",
+          zh: "雖然這座沙漠小鎮幾乎不下雨，但巨大的捕霧網每天早上依然能收集到清水。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Even though the English speech contest made Leo nervous, he practiced hard and spoke clearly on stage.",
+          zh: "即使英文演講比賽讓 Leo 很緊張，他還是努力練習並在台上清楚地說出來。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "Although my umbrella broke in the wind, I shared one with my classmate on the walk home.",
+          zh: "雖然我的傘被風吹壞了，但回家的路上我和同學共撐一把傘。"
+        }
+      ],
+      formulaEn: "Although / Even though + [Clause A], [Clause B]. (NO 'but'!)",
+      formula: "Although / Even though + [子句 A], [子句 B]。（絕不加 but！）",
+      formulaNoteEn: "Swap order anytime: 'We smiled even though the quiz was hard.' Notice there is no comma when 'although' sits in the middle!",
+      formulaNote: "放句中也可以：把「雖然……」放到後半句時，前面通常不用加逗號，例如 We smiled even though the quiz was hard。"
+    },
+    discussion: {
+      questionEn: "Just like fog nets catch hidden moisture in dry air, what is one 'hidden resource' in your school or daily routine that we often overlook—and how could your class turn it into something helpful?",
+      questionZh: "就像捕霧網從乾燥空氣中接住隱形的水氣，在你的校園或日常生活中，有沒有什麼大家平常忽略的「隱藏版好資源」？你們班可以怎麼善用它？",
+      starters: [
+        {
+          en: "Although many students overlook ..., it can actually help our class ...",
+          zh: "雖然很多同學忽略了……，但它其實能幫助我們班……"
+        },
+        {
+          en: "Even though we only have a short break between classes, we can use it to ...",
+          zh: "即使下課只有短短幾分鐘，我們還是可以用來……"
+        },
+        {
+          en: "At first I thought ..., even though now I see we can ...",
+          zh: "我一開始以為……，但現在我發現其實我們可以……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-21-human-library-unjudge-someone",
     episode: "EP.09",
     date: "2026-12-21",
