@@ -3,6 +3,148 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-23-utrecht-bee-bus-stops-green-roofs",
+    episode: "EP.11",
+    date: "2026-12-23",
+    publishTime: "15:55",
+    navCat: "sustainability",
+    themeGroupEn: "Sustainable Cities",
+    themeGroup: "永續城市設計",
+    categoryEn: "Urban Ecology · Bee Bus Stops",
+    category: "城市生態 · 蜜蜂公車站",
+    titleEn: "Buzzing Above the Bus Stop: How Utrecht Turned 316 Shelter Roofs into Mini Bee Oases",
+    titleZh: "等公車順便幫蜜蜂加油！荷蘭烏得勒支把 316 座公車亭屋頂變成「空中花園」",
+    coverImage: "assets/post-2026-12-23-ep11.jpg",
+    storyParagraphs: [
+      "每天早上在公車站等車時，你抬頭看過候車亭的屋頂嗎？通常那裡只有灰塵和鐵皮，但在荷蘭第四大城烏得勒支（Utrecht），當地上班族與學生每天等車時，頭頂上卻是一片會開花的迷你綠洲！市政府與戶外廣告公司合作，一口氣把全城 316 座公車亭屋頂鋪上耐旱又好照顧的景天科多肉植物（sedum）和野花，打造出全球爆紅的「蜜蜂公車站（Bee Bus Stops）」。",
+      "這座「空中加油站」不僅讓飢餓的蜜蜂、熊蜂和蝴蝶在水泥叢林裡找到花蜜與歇腳處，還能順便接住暴雨雨水、吸附空氣裡的微塵，並在夏天幫等車的乘客降溫！更聰明的是，96 座公車亭還結合了太陽能板，全數換上省電 LED 燈與永續竹製座椅，連維護費用都由廣告收益支應、不用多花納稅人一毛錢。原來把生活角落多加一點用心，平凡的公車站也能同時照顧人類與大自然！"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "In Utrecht, a city in the Netherlands, bus stops have green roofs. People plant tiny flowers and green plants on top of 316 bus stops.",
+          "These green bus stops not only help hungry bees find food, but also keep the street cool in summer. Waiting for the bus feels fresh and happy!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "What is on top of your bus stop roof? Usually, there is nothing there. However, in the Dutch city of Utrecht, 316 bus stops wear a bright green hat of plants and small flowers! These special shelters are famous as 'bee bus stops.'",
+          "These green roofs not only give bees and butterflies a safe place to rest and eat, but also catch rainwater and cool down the hot street. Even better, 96 stops have solar panels, and all of them use bamboo benches and LED lights. Ads pay for the care, so one smart idea helps both students and nature every single day."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "For most students, a bus shelter is just a glass box that blocks wind and rain on the way to school. In Utrecht, the Netherlands, city planners saw those flat rooftops differently. Working with outdoor advertising partners, they topped 316 bus shelters with hardy sedum plants and wildflowers, creating a city-wide network of 'bee bus stops.'",
+          "These elevated mini-gardens not only feed urban bees and bumblebees between parks, but also trap fine dust, absorb heavy rain, and shade commuters underneath. Around 96 shelters also carry solar panels, while all 316 feature bamboo seating, energy-saving LED lights, and electric-vehicle maintenance crews—funded through ad contracts at no extra cost to taxpayers."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Across modern cities, flat transit roofs are usually overlooked slices of asphalt and metal. Utrecht in the Netherlands turned that wasted real estate into an urban biodiversity corridor by retrofitting 316 bus shelters with modular trays of drought-tolerant sedum—creating hundreds of 'bee stops' that link fragmented parks across busy streets.",
+          "Funded through long-term advertising contracts rather than extra municipal taxes, the network delivers multiple dividends at once: the living roofs not only sustain struggling pollinators and cool summer pavement, but also store stormwater and capture airborne particulates. Paired with solar panels on 96 shelters, recycled-concrete bases, bamboo benches, and electric maintenance vans, Utrecht's model shows how everyday public infrastructure can quietly serve both commuters and ecosystems."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: Scientists from SPUN (Society for the Protection of Underground Networks) sampled Utrecht's green bus stop roofs and revealed a hidden bonus: these tiny rooftop gardens not only feed bees above ground, but also act as aerial stepping stones for beneficial mycorrhizal fungi spores drifting across the city. Meanwhile, The Wildlife Trusts in the UK teamed up with outdoor shelter partners to roll out hundreds of 'Buzz Stops' across British towns and cities.",
+    followUp: "最新動態追蹤（2025–2026）：國際地下生態網絡保護組織（SPUN）實地採樣烏得勒支的公車亭綠屋頂後發現，這些迷你屋頂不只能餵飽地面的蜜蜂與蝴蝶，更像空中的「生態跳板」，接住隨風飄散的菌根真菌（mycorrhizal fungi）孢子，幫城市土壤維持看不見的生命力；同時，英國野生動物信託基金會（The Wildlife Trusts）也與戶外設施夥伴攜手，在英國多座城鎮推廣數百座「嗡嗡公車站（Buzz Stops）」，讓一項荷蘭巧思持續在各地開花！",
+    takeawaysEn: [
+      "Turn 'waiting spaces' into 'growing spaces': Utrecht did not build a giant new park—it upgraded small bus roofs people already pass every day. Think of your 10-minute bus ride or break time: you can not only rest, but also review three English words or listen to one short audio clip!",
+      "Smart teamwork multiplies kindness: The city partnered with ad companies so neither side had to carry the cost alone. In group projects at school too, sharing strengths helps everyone finish faster and feel prouder."
+    ],
+    takeaways: [
+      "把「等待的空白」變成「長大的小基地」：烏得勒支沒有蓋一座巨型新公園，而是善用大家每天經過的公車亭屋頂。想想你每天等公車或下課的 10 分鐘，不只能滑手機放空，還能順手聽一段英文朗讀、多認識三個單字，積少成多超有感！",
+      "好點子加上好合作，力量直接翻倍：市政府與廣告商各出強項，讓綠屋頂不必增加市民稅金就能長久維護。在班上做分組報告也一樣，彼此補位合作，往往比一個人單打獨鬥更快樂也更精彩！"
+    ],
+    sources: [
+      {
+        title: "City of Utrecht — Green-Roofed Bus Shelters in Utrecht",
+        url: "https://www.utrecht.nl/city-of-utrecht/green-roofed-bus-shelters-in-utrecht"
+      },
+      {
+        title: "bioGraphic — The Netherlands' Surprising Bus Stop Bounty",
+        url: "https://biographic.com/the-netherlands-surprising-bus-stop-bounty/"
+      },
+      {
+        title: "SPUN — Expeditions: Green Roofs of Utrecht",
+        url: "https://www.spun.earth/expeditions/green-roofs-of-utrecht"
+      },
+      {
+        title: "The Wildlife Trusts — New Bee Bus Stops",
+        url: "https://www.wildlifetrusts.org/news/new-bee-bus-stops"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam #1 Parallelism & Agreement",
+      badge: "會考必考「不僅…而且…」",
+      focusEn: "not only A but also B",
+      focus: "不僅……而且……（對稱＋就近原則）",
+      whyWhenEn: "Want to show off a smart idea that solves TWO problems at once—like a bus stop that helps both people and bees? Use 'not only A but also B'! Here are two quick junior high exam tips: (1) Keep A and B matching in form (verb + verb, noun + noun). (2) When 'Not only A but also B' is the subject, the verb follows B (the closer one)!",
+      whyWhen: "想介紹一個「一舉兩得」的好點子——例如公車亭不只能遮風避雨，還能餵飽蜜蜂——就要用 not only A but also B！國中會考超愛考它的兩個重點：(1) 對稱原則：A 跟 B 詞性要一模一樣（名詞配名詞、原形動詞配原形動詞）；(2) 就近原則：當 Not only A but also B 放在句首當主詞時，後面的動詞要跟著靠近它的 B 變化喔！",
+      tipEn: "Quick check: 'The green roof not only cools the street but also feeds bees.' (verb + verb ✓) / 'Not only the bees but also my little sister loves the flowers!' (verb 'loves' agrees with 'my little sister' ✓)",
+      tip: "考場秒殺口訣：先看前後「詞性有沒有對齊」，再看當主詞時動詞「跟近不跟遠」（看 but also 後面的 B 決定單複數）！另外 also 偶爾可以省略，意思一樣喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "The green bus stops not only help hungry bees find food, but also keep the city cooler on hot summer days.",
+          zh: "綠色公車亭不僅能幫飢餓的蜜蜂找食物，還能在炎熱的夏天讓城市更涼爽。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Our morning English read-aloud not only builds my vocabulary, but also makes me braver when speaking in class.",
+          zh: "早自習的英文朗讀不僅幫我累積字彙，也讓我在課堂上發言更有勇氣。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "Not only my classmates but also our English teacher enjoys waiting at the clean, shaded bus stop after school.",
+          zh: "不僅我的同學，連我們的英文老師放學後都很喜歡在乾淨又陰涼的公車亭等車。"
+        }
+      ],
+      formulaEn: "S + V + not only [Part A] but also [Part B]  (Match the grammar forms!)",
+      formula: "主詞 + 動詞 + not only [A] but also [B]（A 與 B 詞性須對稱！）",
+      formulaNoteEn: "Subject pattern: 'Not only [A] but also [B] + V (agrees with B)'. Example: 'Not only the students but also the teacher IS excited.'",
+      formulaNote: "當句首主詞時：Not only [A] but also [B] + 動詞（看 B 決定單複數）！例如：Not only the students but also the teacher is excited."
+    },
+    discussion: {
+      questionEn: "Utrecht turned plain bus stop roofs into tiny gardens for bees. What is one ordinary corner in your school or neighborhood—like a hallway wall, a staircase, or a bike shed—that could not only look nicer, but also help students or nature?",
+      questionZh: "烏得勒支把平凡的公車亭屋頂變成了蜜蜂的小花園。在你的校園或社區裡，有沒有哪個平常不起眼的角落（例如走廊牆面、樓梯轉角或腳踏車棚），改造一下就能「不僅看起來更美，而且還能幫助同學或大自然」？",
+      starters: [
+        {
+          en: "Our school's ... can not only look brighter, but also help students ...",
+          zh: "我們學校的……不僅可以看起來更明亮，還能幫助同學……"
+        },
+        {
+          en: "If we add ... near the bike shed, it will not only cool the area, but also ...",
+          zh: "如果我們在腳踏車棚旁加上……，不僅能降溫，還可以……"
+        },
+        {
+          en: "Not only my classmates but also our teachers would love to ...",
+          zh: "不僅我的同學，連老師們也會很喜歡……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-22-fog-catchers-catching-clouds-for-water",
     episode: "EP.10",
     date: "2026-12-22",
