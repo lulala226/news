@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-24-zimbabwe-friendship-bench-grandmothers",
+    episode: "EP.12",
+    date: "2026-12-24",
+    publishTime: "15:55",
+    navCat: "social",
+    themeGroupEn: "Kind Social Design",
+    themeGroup: "暖心社會設計",
+    categoryEn: "Community Care · Friendship Bench",
+    category: "暖心設計 · 友誼長椅",
+    titleEn: "A Grandmother, a Tree, and a Wooden Bench: How Zimbabwe's 'Friendship Bench' Makes Heavy Hearts Lighter",
+    titleZh: "一張木椅加上「阿嬤的耳朵」？辛巴威的友誼長椅，用大樹下的聊天接住無數疲憊的心",
+    coverImage: "assets/post-2026-12-24-ep12.jpg",
+    storyParagraphs: [
+      "考試快到、和朋友吵架，或心裡煩到「想太多（kufungisisa）」時，你最想找誰聊聊？在非洲辛巴威，全國曾一度只有極少數精神科醫師，許多心情低落或壓力爆表的居民根本掛不到號。2006 年，當地精神科醫師 Dixon Chibanda 突發奇想：既然診間不夠，何不請社區裡最德高望重、最懂人情味的「阿嬤（grandmothers）」來幫忙？他與最早的 14 位阿嬤合作，把一張張簡單木椅擺在診所外的大樹下，打造出溫暖的「友誼長椅（Friendship Bench）」。",
+      "這些阿嬤受過專業的傾聽與問題解決對話訓練，不打斷、不說教，也不貼標籤，只是陪你在樹蔭下坐一會兒，一起把大煩惱拆成今天就能踏出的小步驟。研究證實，大樹下的真誠對話讓許多人明顯走出陰霾！原來想讓一個人重新振作，不一定要靠昂貴的儀器，有時候只要一張長椅、一雙願意好好聽你說話的耳朵，就能讓沉重的心情變得輕盈許多。"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "In Zimbabwe, kind grandmothers sit on wooden benches under shady trees. They smile and listen when neighbors feel sad or worried.",
+          "A warm talk on the Friendship Bench makes tired people feel safe and happy. Sometimes, a good listener is the best medicine!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "What do you do when school stress makes you think too much? In Zimbabwe, there were very few mental health doctors, so Dr. Dixon Chibanda started a smart idea in 2006 called the Friendship Bench. He trained 14 local grandmothers to sit on wooden park benches under trees and talk with worried neighbors.",
+          "These warm grandmothers listen carefully and help people solve small problems step by step. Sitting on the bench makes lonely or stressed visitors feel calm again, and today this gentle idea is helping communities around the world."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "When exams pile up or friendships feel rocky, we all know what it feels like to be stuck 'thinking too much'—a feeling people in Zimbabwe call kufungisisa. Facing a severe shortage of psychiatrists back in 2006, Dr. Dixon Chibanda turned to a trusted community treasure: local grandmothers. Starting with 14 trained grandmothers sitting on simple wooden benches outside clinics, he launched the Friendship Bench.",
+          "Instead of cold clinic rooms, visitors meet under shady trees for free, structured talk therapy. By listening without judgment and guiding practical small steps, the grandmothers make overwhelmed neighbors feel heard and make heavy problems feel manageable."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Across much of the world, mental health care remains locked behind high fees, long waitlists, and social stigma. In 2006, Zimbabwean psychiatrist Dr. Dixon Chibanda reimagined care from the ground up when his country had only a handful of specialists: he trained 14 respected local grandmothers in evidence-based problem-solving therapy and placed wooden benches under clinic shade trees.",
+          "Rather than treating distress inside intimidating hospital walls, the Friendship Bench meets people where everyday life happens. Clinical studies show that these grounded conversations significantly ease symptoms of anxiety and depression—proving that accessible, empathetic listening can make communities both healthier and more connected."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: In May 2026, King Philippe and Queen Mathilde of Belgium presented Friendship Bench with the prestigious 2025–2026 KBF Africa Prize (a €250,000 grant) to scale its 'Friendship Bench-in-a-Box' model worldwide. Now adapted in countries including the US (New York and Washington, D.C.), the UK, Germany, Vietnam, and Kenya, the movement also hosted its global Friendship Bench Non-Conference in Victoria Falls, Zimbabwe in December 2026.",
+    followUp: "最新動態追蹤（2025–2026）：友誼長椅於 2026 年 5 月從全球近 900 個申請團隊中脫穎而出，榮獲比利時國王與王后親自頒發的「2025–2026 博杜安國王非洲獎（KBF Africa Prize）」及 25 萬歐元獎助金，持續將「友誼長椅工具包（Friendship Bench-in-a-Box）」推廣至世界各地！如今美國紐約、華盛頓特區、英國、德國、越南與肯亞等地都看得到它的身影，團隊更於 2026 年 12 月在辛巴威維多利亞瀑布城舉辦全球交流盛會。",
+    takeawaysEn: [
+      "You don't need big speeches to be a 'bench friend': Just sitting beside a stressed classmate at lunch and listening patiently can make their tough day much lighter.",
+      "Break big worries into tiny steps: Like the grandmothers teach on the bench, when an English test or big project feels scary, write down one small action you can finish in 10 minutes today!"
+    ],
+    takeaways: [
+      "當同學的「長椅好朋友」不必很會講大道理：下課或午休時，安靜坐在心情低落的同學旁邊好好聽他說完，就能讓對方覺得「我不是一個人」！",
+      "把「想太多」拆成今天做得到的一小步：就像阿嬤在長椅上教的，面對段考或英語報告很焦慮時，先挑一件 10 分鐘內能完成的小事（例如背 3 個例句）開始做，心就會慢慢安定下來。"
+    ],
+    sources: [
+      {
+        title: "Friendship Bench Zimbabwe — Official Website",
+        url: "https://www.friendshipbenchzimbabwe.org/"
+      },
+      {
+        title: "Friendship Bench Global — Official Site & Story",
+        url: "https://friendshipbench.org/"
+      },
+      {
+        title: "King Baudouin Foundation Africa Prize — 2025–2026 Laureate",
+        url: "https://kbfafricaprize.org/"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · Causative & Emotion",
+      badge: "會考必考使役動詞 make",
+      focusEn: "make + O + V (Base Form) / Adj.",
+      focus: "讓某人做某事／使某事物變得……",
+      whyWhenEn: "Want to explain how a person, song, or kind action changes someone's mood? Use 'make'! In Taiwan's junior high exams, 'make' has two golden formulas: (1) make + Object + Base Verb (NEVER add 'to' in active voice—say 'makes me smile', NOT 'makes me to smile'), and (2) make + Object + Adjective (use an adjective like 'happy' or 'lighter', NOT an adverb!).",
+      whyWhen: "想表達「這首歌讓我放鬆」、「阿嬤的微笑讓大家感到安心」，最道地又必考的句型就是使役動詞 make！台灣國中會考超愛考它的兩個黃金規則：(1) make + 受詞 + 原形動詞（主動語態後面「絕對不能加 to」，例如 makes me smile）；(2) make + 受詞 + 形容詞（表示讓某人／某事呈現什麼狀態，要用形容詞而不是副詞喔！）。",
+      tipEn: "Exam trap alert! Active: 'The warm talk made me feel better.' (no 'to'!). Adjective check: 'Your kind words made my day brighter.' (adjective, not adverb!). Note: Only in PASSIVE voice do you put 'to' back: 'I was made to wait.'",
+      tip: "考場秒殺口訣：主動「make + 人 + 原形 V」（絕不加 to！）、「make + 事 + 形容詞」；只有變成「被動語態（be made to V）」時，才要把 to 還給它喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "Listening patiently under a shady tree makes worried neighbors feel calm and safe.",
+          zh: "在大樹下耐心傾聽，讓焦慮的鄰居感到平靜又安心。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Our English teacher's warm smile always makes shy students brave enough to speak up.",
+          zh: "我們英文老師溫暖的笑容，總能讓害羞的同學鼓起勇氣開口說英文。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "Sharing your worries with a trusted friend can make a heavy day much lighter.",
+          zh: "把煩惱跟信任的朋友說出來，能讓沉重的一天變得輕鬆許多。"
+        }
+      ],
+      formulaEn: "S + make(s)/made + [Object] + [Base Verb]  OR  [Adjective]",
+      formula: "主詞 + make(s)/made + 受詞 + 原形動詞（或 形容詞）",
+      formulaNoteEn: "Passive reminder: 'made + O + V' changes to 'O + be made + to V' in passive voice. Example: 'We were made to finish the form.'",
+      formulaNote: "進階補充（會考小心機）：主動用 make + O + 原 V，但改成被動語態時要記得補回 to！例如：We were made to wait for ten minutes."
+    },
+    discussion: {
+      questionEn: "Zimbabwe's grandmothers use a simple wooden bench to make neighbors feel heard. If your class set up a 'Friendship Corner' for stressful exam weeks, what small rule or kind gesture would make classmates feel most welcome?",
+      questionZh: "辛巴威的阿嬤用一張簡單的木頭長椅，讓鄰居覺得被傾聽。如果我們班在段考週前也設置一個「友誼小角落」，你會設計什麼貼心小規定或暖心動作，讓同學最願意走進來聊天打氣？",
+      starters: [
+        {
+          en: "Putting warm tea or encouraging sticky notes at our corner would make classmates feel ...",
+          zh: "在角落放溫熱茶水或打氣便利貼，會讓同學覺得……"
+        },
+        {
+          en: "A 'listen first, no judging' rule can make nervous friends ...",
+          zh: "「先傾聽、不批評」的小規定能讓緊張的朋友……"
+        },
+        {
+          en: "Whenever a classmate looks stressed, I can sit beside them and ...",
+          zh: "每當有同學看起來壓力很大時，我可以坐在他身邊並且……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-23-utrecht-bee-bus-stops-green-roofs",
     episode: "EP.11",
     date: "2026-12-23",
