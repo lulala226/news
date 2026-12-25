@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-25-schoolyard-tiny-forests-miyawaki",
+    episode: "EP.13",
+    date: "2026-12-25",
+    publishTime: "15:55",
+    navCat: "education",
+    themeGroupEn: "Living Classrooms",
+    themeGroup: "校園綠色教室",
+    categoryEn: "Outdoor Learning · Tiny Forests",
+    category: "戶外學習 · 迷你森林",
+    titleEn: "600 Trees on a Tennis Court: How Schoolyard 'Tiny Forests' Turn Concrete into Living Classrooms",
+    titleZh: "網球場大小就能種出「600 棵樹的森林」？英國與歐洲校園吹起迷你森林風，把操場角落變身自然實驗室",
+    coverImage: "assets/post-2026-12-25-ep13.jpg",
+    storyParagraphs: [
+      "在學校裡，想要擁有一座森林需要多少空間？很多人以為一定要整座山頭才行，但英國與歐洲許多國中小學正流行一種超酷的「迷你森林（Tiny Forest）」：只要操場旁邊一塊「跟網球場差不多大（約 200 平方公尺）」的空地，就能一口氣種進 600 棵原生樹苗！這套點子源自日本植物學家宮脇昭（Akira Miyawaki）發明的「宮脇造林法」，把不同高度的原生樹種緊密種在一起，不用化學肥料，樹苗就會像好朋友比賽長高一樣彼此遮蔭、快速茁壯。",
+      "更棒的是，這些迷你森林不只是「裝飾用綠地」，而是學生每天都能走進去的「戶外活教室」！在環保組織 Earthwatch Europe 的帶領下，同學們會拿著捲尺和放大鏡化身「公民科學家」，定期量測樹高、觀察昆蟲與蝴蝶數量、測試土壤排水和樹蔭溫度。原來改變環境不用等以後長大，只要在學校角落留一塊小小空間、種下對的種子，兩三年內就能長成又涼快又熱鬧的綠色樂園！"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "Some schools in the UK plant tiny forests in their schoolyards. Six hundred small native trees grow together in a space the size of one tennis court.",
+          "Students go outside to measure the trees and watch butterflies. The tiny green forest is cool, quiet, and fun to learn in!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "How small can a real forest be? Across the UK and Europe, schools are planting 'Tiny Forests' on small empty corners of their playgrounds. A Tiny Forest is so compact that 600 native trees fit onto a space the size of one tennis court. Using a smart Japanese planting method, the young trees grow close together without chemical fertilizers.",
+          "Soon, the little patch becomes an outdoor classroom where students act like real scientists. They measure tree height, count insects, and enjoy cool shade between classes. This simple idea shows that even a small corner can bring nature right back to school!"
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "When you picture a forest, you probably imagine miles of wilderness—not a corner next to a school basketball court. Yet through Earthwatch Europe's Tiny Forest program, communities and schools are packing 600 native trees into plots of around 200 square meters, roughly the size of a tennis court. Inspired by Japanese botanist Akira Miyawaki, the trees are planted so densely that they compete gently for sunlight, grow faster than conventional plantations, and shield the soil naturally.",
+          "Even better, these mini-woodlands are built as living laboratories right where students spend their days. Guided by teachers and local Tree Keepers, young citizen scientists track biodiversity, test rainwater drainage, and feel firsthand how green spaces cool down hot city neighborhoods."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Rapid urbanization often leaves city schools surrounded by heat-trapping asphalt and concrete, with little room for traditional parks. Earthwatch Europe's Tiny Forest initiative offers an ingenious workaround built on Japanese botanist Akira Miyawaki's ecological restoration technique: roughly 600 native saplings are planted so tightly across a 200-square-meter tennis-court footprint that they rapidly form a multi-layered, self-sustaining woodland without synthetic fertilizers.",
+          "Crucially, these dense urban pockets double as outdoor classrooms for hands-on citizen science. By inviting students to monitor soil infiltration, carbon storage, and returning wildlife over time, schools turn climate education from abstract textbook warnings into tangible, hopeful daily discovery."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: Earthwatch Europe's platform now tracks 384 Tiny Forests (including more than 250 across the UK), with new school and community plantings continuing into 2026. According to the December 2025 Tiny Forest Monitoring Report, over 2,200 citizen scientists have helped gather data showing that rainwater drains 32% faster inside Tiny Forests (with 38% lower soil compaction) and that monitored sites already store roughly 35,000 kg of above-ground carbon—about 128 metric tonnes of CO₂.",
+    followUp: "最新動態追蹤（2025–2026）：Earthwatch Europe 平台目前已經記錄了 384 座迷你森林（其中英國就有超過 250 座），2025 至 2026 年仍持續在各地校園與社區擴散！根據團隊於 2025 年 12 月發布的最新監測報告，已有超過 2,200 位公民科學家參與實測：迷你森林內的土壤更鬆軟（土壤緊實度低 38%），雨水滲透速度比周圍空地快了 32%，更能有效減緩積水；目前已監測的迷你森林地上部固碳量達約 35,000 公斤（相當於 128 公噸二氧化碳），而且還會隨著樹木長大持續增加！",
+    takeawaysEn: [
+      "Small spaces can grow big change: You don't need a huge park to make a difference—starting with one potted plant, a classroom recycling corner, or a tiny kindness at school can spark real growth.",
+      "Learn like a citizen scientist: Next time you step into your schoolyard, try noticing five English words for what you see (shade, soil, breeze, leaf, insect)—real-world observation makes vocabulary stick!"
+    ],
+    takeaways: [
+      "小角落也能長出大改變：就像網球場大的迷你森林一樣，不用等擁有超多資源才開始！從整理自己的書桌綠意、維護教室小盆栽或做一件校園小善舉開始，累積起來就很驚人。",
+      "帶著「公民科學家」的好奇心學英文：下次下課走出教室時，試著觀察校園裡的樹蔭（shade）、微風（breeze）、土壤（soil）和昆蟲，把英文單字跟真實畫面連在一起，背起來超有感！"
+    ],
+    sources: [
+      {
+        title: "Earthwatch Europe — Tiny Forest Program",
+        url: "https://earthwatch.org.uk/program/tiny-forest/"
+      },
+      {
+        title: "Tiny Forest Data & Map Platform (Earthwatch Europe)",
+        url: "https://tinyforest.earthwatch.org.uk/"
+      },
+      {
+        title: "Earthwatch Europe — Reports (2025 Tiny Forest Monitoring Report)",
+        url: "https://earthwatch.org.uk/reports/"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · Cause & Result",
+      badge: "會考必考「如此…以至於」",
+      focusEn: "so + Adj./Adv. + that + S + V",
+      focus: "如此……以至於……",
+      whyWhenEn: "Want to connect a strong description ('so compact', 'so cool') directly to its amazing result? Use 'so + Adjective/Adverb + that + Clause'! Taiwan's junior high exams love testing two key contrasts: (1) 'so' goes with an adjective or adverb ('so small that...'), whereas 'such' goes before a noun phrase ('such a small forest that...'); and (2) negative 'so + Adj. + that + S + can't V' can often be rewritten as 'too + Adj. + to V'!",
+      whyWhen: "想把「程度有多厲害」和「帶來的結果」連成一句超有說服力的話，就要用會考核心句型「so + 形容詞/副詞 + that + 子句」！台灣國中會考最愛考兩大陷阱：(1) so 後面接「形容詞或副詞」，如果後面出現「名詞片語」就要換成 such（such a small forest that...）；(2) 當結果是「太……而無法……」時，常考「so + 形/副 + that + 主詞 + can't/couldn't V」與「too + 形/副 + to 原 V」的句型互換喔！",
+      tipEn: "Quick check: 'so + Adj./Adv. + that' vs. 'such + (a/an) + Adj. + Noun + that'. Example: 'The shade is SO cool that we love sitting there' = 'It is SUCH cool shade that we love sitting there.'",
+      tip: "考場秒殺口訣：有「名詞」用 such（such a good idea that...），只有「形／副」用 so（so good that...）；遇到「太…而不能」就能把 so...that...can't 換成 too...to！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "The 600 native trees are planted so close together that they grow fast and create cool shade.",
+          zh: "這 600 棵原生樹木種得如此緊密，以至於它們長得很快並創造出涼爽樹蔭。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Our outdoor science class was so interesting that nobody looked at the clock.",
+          zh: "我們的戶外自然課實在太有趣了，以至於沒有人看時鐘。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "The summer afternoon was so hot that our class decided to eat lunch under the big banyan tree.",
+          zh: "夏天的午後實在太熱了，以至於我們班決定到大榕樹下吃午餐。"
+        }
+      ],
+      formulaEn: "S + V + so + [Adj. / Adv.] + that + S + V",
+      formula: "主詞 + 動詞 + so + 形容詞／副詞 + that + 主詞 + 動詞",
+      formulaNoteEn: "Exam rewrite: 'The backpack was so heavy that I couldn't carry it.' = 'The backpack was too heavy for me to carry.'",
+      formulaNote: "會考句型互換必背：The box was so heavy that I couldn't move it. = The box was too heavy for me to move.（注意：too...to 句尾不重複寫 it！）"
+    },
+    discussion: {
+      questionEn: "Earthwatch's Tiny Forests turn a small corner of a schoolyard into a living outdoor classroom. If your school gave your class one tennis-court-sized space to redesign, what kind of 'living corner' would you create and why?",
+      questionZh: "英國校園把操場邊的小角落改造成「迷你森林活教室」。如果學校撥給你們班一塊像網球場大小（或教室陽台大小）的空間來重新設計，你最想打造什麼樣的「校園生活小角落」？為什麼？",
+      starters: [
+        {
+          en: "I would plant a tiny butterfly garden that is so peaceful that classmates can ...",
+          zh: "我想種一座小巧寧靜的蝴蝶花園，讓同學們可以……"
+        },
+        {
+          en: "If we set up an outdoor reading corner under the trees, students would feel so relaxed that ...",
+          zh: "如果我們在樹下設置戶外閱讀角，同學們會覺得很放鬆，進而……"
+        },
+        {
+          en: "My class could grow herbs and vegetables so well that ...",
+          zh: "我們班可以把香草和蔬菜種得很好，好到……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-24-zimbabwe-friendship-bench-grandmothers",
     episode: "EP.12",
     date: "2026-12-24",
