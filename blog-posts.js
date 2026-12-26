@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-26-rwanda-zipline-medical-drones",
+    episode: "EP.14",
+    date: "2026-12-26",
+    publishTime: "15:55",
+    navCat: "tech",
+    themeGroupEn: "Tech for Good",
+    themeGroup: "科技為善",
+    categoryEn: "Smart Logistics · Medical Drones",
+    category: "智慧科技 · 空中救命傘",
+    titleEn: "Medicine by Parachute: How Rwanda's Autonomous Drones Turn a Four-Hour Mountain Drive into a 20-Minute Flight",
+    titleZh: "不用跑道也能空投救命血袋！盧安達的「無人機小降落傘」，把四小時山路縮短成 20 分鐘飛行",
+    coverImage: "assets/post-2026-12-26-ep14.jpg",
+    storyParagraphs: [
+      "有時候，救人一命最大的敵人不是疾病，而是「塞在山路上的時間」。被稱為「千丘之國」的非洲國家盧安達（Rwanda）山巒起伏，一到雨季，泥濘彎曲的山路常讓救護車或貨車動輒開上兩到四小時，偏遠診所急需的血袋或藥品根本來不及送到。從 2016 年起，盧安達政府與無人機團隊 Zipline 合作，打造了全球第一個全國性醫療無人機配送網：只要診所醫護傳一則訊息下單，電動固定翼無人機就會從配送中心彈射起飛，以約每小時 100 公里的速度筆直越過山谷，把原本要花上數小時的路程，大幅縮短到 15 至 30 分鐘！",
+      "最聰明的是，偏鄉醫院根本沒有飛機跑道，無人機要怎麼「降落」呢？答案是根本不用降落！當無人機飛到診所上空時，會精準放開一個綁著「可分解紙降落傘」的防撞藥箱，讓血袋或疫苗像小傘兵一樣輕巧飄進醫院庭院，無人機則直接轉身飛回基地準備下一趟任務。原來真正厲害的科技不一定很複雜——繞開走不通的泥濘地面、從天空開出一條溫柔的捷徑，一張小紙傘也能接住無數家庭的希望。"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "Rwanda has many tall green hills. In the rain, muddy roads are slow, and it takes hours for a car to reach a small clinic.",
+          "Today, smart drones fly fast over the hills! Each drone drops a medicine box with a little paper parachute, and it takes only 20 minutes to save lives."
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "In Rwanda, a country full of green hills, driving medicine to mountain clinics used to be very hard. On rainy days, it often took two to four hours to deliver blood by truck. Starting in 2016, Rwanda teamed up with Zipline to send supplies through the sky instead.",
+          "When a clinic needs help, workers pack the medicine in a box and launch an electric drone. The drone flies straight over the hills at 100 kilometers per hour. It takes only 15 to 30 minutes to reach the clinic, and a small paper parachute drops the box safely right into the yard!"
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "Known as the 'Land of a Thousand Hills,' Rwanda once faced a tough healthcare puzzle: when heavy rain turned steep dirt roads into mud, it could take an ambulance up to four hours to carry emergency blood to rural clinics. Since 2016, however, the nation has been bypassing traffic altogether with Zipline's autonomous electric drones.",
+          "Instead of waiting for new highways or airport runways, clinics simply send a quick order by text or app. Fixed-wing drones launch from regional hubs, cruise smoothly over valleys at roughly 100 km/h, and release padded packages attached to biodegradable paper parachutes. By turning a four-hour drive into a 20-minute flight, a clever idea from the sky keeps life-saving supplies moving in any weather."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Across mountainous regions worldwide, the 'last mile' of medical logistics can literally decide life or death. In Rwanda, steep terrain and seasonal rains frequently meant it took several hours for ground vehicles to transport urgent blood products to remote health centers—causing dangerous delays as well as costly spoilage. Partnering with Zipline in 2016, Rwanda became the first nation to build a nationwide autonomous drone network to leapfrog those roadblocks.",
+          "Once a rural doctor places an order, distribution centers launch high-speed fixed-wing aircraft that navigate mountains at around 100 km/h and drop insulated boxes via compact paper parachutes—requiring zero landing strips at hospitals. By slashing delivery times to under half an hour and centralizing inventory, the system has helped sharply cut blood waste and preventable maternal emergencies."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: Building on a decade of pioneering medical flights in Rwanda (now serving over 150 hospitals and clinics), Zipline surpassed 2 million total commercial deliveries worldwide by early 2026. In February 2026, the Government of Rwanda signed a historic expansion agreement with Zipline—the first milestone under Zipline's $150 million U.S. State Department pay-for-performance award—to achieve full nationwide autonomous delivery coverage for over 11 million citizens, open a third hub in Karongi District, and launch Africa's first urban drone delivery network (using quiet tether-drop Platform 2 drones) in Kigali.",
+    followUp: "最新動態追蹤（2025–2026）：盧安達自 2016 年率先啟用醫療無人機至今，已服務超過 150 間醫院與診所；截至 2026 年初，Zipline 在全球累計已突破 200 萬次商業配送！更令人振奮的是，盧安達政府於 2026 年 2 月與 Zipline 簽署歷史性擴張協議（這也是美國國務院 1.5 億美元「按績效付費」計畫的首個重要里程碑）：不僅在西部卡隆吉（Karongi）增設第三座配送中心、成為全球第一個實現「全國 1,100 多萬人口全覆蓋」的無人機配送國家，還在首都吉佳利（Kigali）導入更安靜的都市型懸停垂降無人機（Platform 2），把非洲第一個城市無人機物流網也跑起來了！",
+    takeawaysEn: [
+      "When the road is muddy, look up for a smarter path: If memorizing English words one way feels slow and frustrating, switch strategies—try reading aloud with audio or drawing mind maps instead of forcing the same old routine.",
+      "Measure your growth with 'It takes...': Notice how long it takes you to read a short English paragraph today, and compare it after two weeks of practice—watching 15 minutes shrink to 5 minutes feels awesome!"
+    ],
+    takeaways: [
+      "地面太泥濘時，試著「換個維度」繞過去：寫英文題目或背單字卡關時，不一定要死背硬撐！試著改用「聽音檔跟讀」或「圖像記憶」換條路走，往往就像無人機直接越過山頭一樣快又輕鬆。",
+      "用「花了多少時間」看見自己的進步：今天唸完一篇 A1–A2 英文短文需要幾分鐘？先記下來，練習兩週後再測一次，看到時間從 10 分鐘縮短成 4 分鐘，成就感會直接爆表！"
+    ],
+    sources: [
+      {
+        title: "Zipline — Autonomous Drone Delivery Official Website",
+        url: "https://www.zipline.com/"
+      },
+      {
+        title: "Zipline Newsroom — Global Milestones & Rwanda Expansion",
+        url: "https://www.zipline.com/newsroom"
+      },
+      {
+        title: "Wikipedia — Zipline (Drone Delivery Overview & Impact)",
+        url: "https://en.wikipedia.org/wiki/Zipline_(drone_delivery)"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · Dummy Subject It",
+      badge: "會考必考「假主詞 It 花時間」",
+      focusEn: "It takes (+ O) + Time + to V",
+      focus: "做某事花費（某人）多少時間",
+      whyWhenEn: "Want to compare how long an old method takes versus a smart new solution? Use 'It takes (+ person) + time + to + base verb'! In Taiwan's junior high exams, 'take' is the star of the famous 'spend / take / cost / pay' quiz: (1) The subject of 'take' is 'It' (dummy subject) or an action, NEVER a person; and (2) the verb after the time MUST be an infinitive ('to V'), NOT 'V-ing'!",
+      whyWhen: "想比較「開車要花四小時」跟「飛無人機只要花 20 分鐘」，最道地又必考的句型就是假主詞 It 句型「It takes (+ 人) + 時間 + to 原形動詞」！這也是台灣國中會考「花費四大天王（spend / take / cost / pay）」每年必搶的送分題，記住兩大鐵則就不會錯：(1) take 的主詞是「It（或事情）」，絕對不能放「人」；(2) 時間後面的動作一定用「to + 原形動詞」，不能加 -ing 喔！",
+      tipEn: "Exam shortcut: 'It takes + Time + to V' vs. 'Person + spends + Time + V-ing'! Watch: 'It took me 20 minutes to finish the quiz.' = 'I spent 20 minutes finishing the quiz.' (Never say 'I took 20 minutes to finish'!)",
+      tip: "考場秒殺口訣：「It takes 時間 to V」對決「人 spend 時間 V-ing」！主詞是「人」立刻選 spend（動作加 -ing），主詞是「It」立刻選 take（動作寫 to 原 V）；至於花「錢」則記住「物 cost 錢、人 pay 錢 for 物」！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "By drone, it takes only 20 minutes to deliver medicine to a mountain clinic.",
+          zh: "搭無人機只需要花 20 分鐘，就能把藥品送到山區診所。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "It took our group half an hour to finish the English poster together.",
+          zh: "我們這組一起花費了半小時才完成這張英文海報。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "How long does it take you to walk from the MRT station to your school?",
+          zh: "你從捷運站走到學校要花多久時間呢？"
+        }
+      ],
+      formulaEn: "It + takes / took / will take + (Object) + [Time] + to + [Base Verb]",
+      formula: "It + takes / took / will take + (受詞) + 時間 + to + 原形動詞",
+      formulaNoteEn: "Exam question & rewrite: Ask duration with 'How long does it take...?' and remember: 'It takes her ten minutes to read one story.' = 'She spends ten minutes reading one story.'",
+      formulaNote: "會考問句與互換必背：問「要花多久」用 How long does it take (you) to V?；句型互換：It takes Tom an hour to practice speaking. = Tom spends an hour practicing speaking."
+    },
+    discussion: {
+      questionEn: "Rwanda's drones use small paper parachutes to save precious hours over muddy mountain roads. If your school or neighborhood could launch a friendly delivery drone, what helpful item would it carry, and how much time would it take to help someone?",
+      questionZh: "盧安達的無人機用小紙降落傘越過泥濘山路、搶下寶貴的黃金救援時間。如果我們學校或社區也能擁有一架「暖心小無人機」，你最希望它幫忙運送什麼東西？大概只要花多久時間就能幫上誰的忙？",
+      starters: [
+        {
+          en: "With a school drone, it would take only five minutes to bring forgotten ...",
+          zh: "有了校園無人機，只需要花五分鐘就能送來忘記帶的……"
+        },
+        {
+          en: "On rainy days, it usually takes students too long to ..., so a drone could ...",
+          zh: "下雨天時，同學通常要花太久時間去……，所以無人機可以……"
+        },
+        {
+          en: "My neighborhood drone could deliver warm ... to elderly neighbors because it takes ...",
+          zh: "我們社區的無人機可以送溫暖的……給長輩鄰居，因為只要花……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-25-schoolyard-tiny-forests-miyawaki",
     episode: "EP.13",
     date: "2026-12-25",
