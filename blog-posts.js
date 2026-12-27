@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-27-london-library-of-things",
+    episode: "EP.15",
+    date: "2026-12-27",
+    publishTime: "15:55",
+    navCat: "sustainability",
+    themeGroupEn: "Sharing Economy",
+    themeGroup: "共享經濟與減廢",
+    categoryEn: "Circular Living · Library of Things",
+    category: "循環生活 · 物品圖書館",
+    titleEn: "Borrow a Drill Like a Book: How London's 'Library of Things' Helps Neighbors Save Money and Cut Waste",
+    titleZh: "電鑽跟帳篷也能像借書一樣用借的？倫敦的「物品圖書館」，讓鄰居輕鬆省荷包又減廢！",
+    coverImage: "assets/post-2026-12-27-ep15.jpg",
+    storyParagraphs: [
+      "想想看：一支電鑽、一頂露營帳篷、一台地毯清潔機或派對用的投影機，你一年真正拿出來用幾次？多數家庭買回家用個一兩次後，它們就躺在儲藏室或櫃子深處默默積灰塵。早在 2014 年，南倫敦一群朋友突發奇想，在西諾伍德圖書館（West Norwood Library）進行了一場三個月實驗：既然書本可以借，生活用品為什麼不能用借的？如今這個點子成長為倫敦知名的「物品圖書館（Library of Things）」——只要上網預約、每天花幾英鎊，就能直接走到社區圖書館或活動中心的彩色智慧寄物櫃，把高品質的電鑽、縫紉機、修剪機或音響像借書一樣輕鬆借回家！",
+      "這套設計最聰明又暖心的地方，在於把「每戶人家各自買一台」變成「整個街區一起共享」。團隊專門挑選耐用的品牌工具，每次歸還後還有專人檢查與維修保養，確保下一位借用者拿到的工具一樣好使；如此一來，大家既省下大筆購物開銷與家裡收納空間，也大幅減少了電子垃圾與製造碳排。更驚喜的是，把智慧借物櫃放進公共圖書館，還替圖書館帶來大量新訪客！原來響應環保不必犧牲便利——把少用的東西分享出來，反而讓整個社區的生活品質更豐富。"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "Libraries have books, but London has a special library for tools! People can borrow a drill, a tent, or a sewing machine for a small fee.",
+          "You pick up the item from a smart locker and return it after you finish. Sharing tools saves money and keeps our planet clean!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "How often do you use a power drill or a camping tent? Most families buy things that they only use once or twice a year, and then leave them in a dark closet. In 2014, a group in London asked a smart question: why not borrow tools just like library books? Today, their 'Library of Things' helps neighbors share over 45 useful items—from drills and sewing machines to party speakers.",
+          "Borrowing is super easy. You book the tool that you need online, pick it up from a self-service locker at a local library, and return it clean when you are done. People who use this service save money, free up space at home, and stop tons of waste from going to landfills."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "Think about the tools sitting in your home right now—a heavy-duty drill, a portable projector, or a tent for a weekend trip. Because we buy gadgets that spend most of the year gathering dust, homes get crowded and factories keep producing things nobody really needs to own. Starting with a tiny three-month experiment at West Norwood Library in 2014, London's 'Library of Things' proved that neighbors are eager to rent instead of buy.",
+          "With self-service kiosks placed right inside public libraries and community hubs across 23 London locations, residents who want to try a DIY project or clean a carpet can reserve quality gear online for just a few pounds a day. Fixers maintain every item so it lasts for years, turning everyday errands into a friendly habit that protects both family budgets and the planet."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Modern consumerism often traps households into buying expensive appliances and DIY tools that sit idle for 99 percent of their lifespan—fueling both household clutter and surging electronic waste. Launched as a grassroots three-month trial in South London in 2014 and later expanded via crowdfunded shipping containers in 2016, the social enterprise 'Library of Things' reimagined neighborhood sharing by embedding automated rental lockers inside public libraries and community centers.",
+          "Today, partners including major toolmakers supply durable, repairable equipment across 23 London locations, while dedicated technicians keep each drill, steam cleaner, or sewing machine running smoothly. By making borrowing as effortless as clicking 'buy now,' the initiative shows how circular infrastructure can ease cost-of-living pressures, cut carbon emissions, and revitalize local civic spaces that bring communities together."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Update: Operating across 23 locations around London (offering 45+ everyday items), Library of Things reported up through September 2025 that over 39,000 members have completed 75,000+ affordable rentals—collectively saving residents more than £10 million while preventing 480 tonnes of waste, reusing 525 tonnes of electricals, cutting 1,500 tonnes of CO2e, and sparking 187,000+ extra visits to public libraries and community hubs. Continuing its push into late 2026, the network even launched a year-end holiday campaign (December 23, 2026 to January 2, 2027) offering 11 days of borrowing for the price of 1.5 days to encourage festive sharing over impulse buying.",
+    followUp: "最新動態追蹤（2025–2026）：倫敦「物品圖書館」目前已在 23 個社區與圖書館據點提供超過 45 種實用品項！根據官方截至 2025 年 9 月的累計影響力數據，已有超過 39,000 位會員完成逾 75,000 次平價租借——合計替居民省下超過 1,000 萬英鎊，減少 480 公噸垃圾、讓 525 公噸電器獲得重複使用、減碳達 1,500 公噸，還為各地公共圖書館與社區中心帶來超過 187,000 次額外造訪人潮！邁入 2026 年底，團隊更持續推廣分享生活，在 2026 年 12 月 23 日至 2027 年 1 月 2 日推出年末優惠（租借 11 天只收 1.5 天的費用），鼓勵大家過節聚會優先用借的、少衝動購物！",
+    takeawaysEn: [
+      "Borrow and share before you buy: Before buying a reference book, compass, or art tool you will only use once for a class project, check with classmates, siblings, or your school library first—sharing saves pocket money and builds friendships.",
+      "Use relative clauses to explain words you forget: When speaking English and you forget a specific noun, don't freeze! Describe it with 'a tool that...' or 'someone who...' (like 'a machine that cleans carpets')—people will understand you right away!"
+    ],
+    takeaways: [
+      "下單之前先問一句「能借嗎？」：做科展、美術或家政作業時，那些只會用到一兩次的器材或參考書，先向同學、學長姐或學校圖書館借用，既能省下零用錢、又能跟朋友開啟話題！",
+      "忘記英文單字不卡關，用「關係代名詞」神救援：口說時突然忘記某個物品怎麼講？別緊張，直接用「a tool that...（一個用來……的工具）」或「a machine which...」去描述它的功能，外國人照樣一秒聽懂！"
+    ],
+    sources: [
+      {
+        title: "Library of Things — Official Website & Locations",
+        url: "https://www.libraryofthings.co.uk/"
+      },
+      {
+        title: "Library of Things — Our Mission, Story & Impact Data",
+        url: "https://www.libraryofthings.co.uk/why"
+      },
+      {
+        title: "Wikipedia — Library of Things (Global Movement Overview)",
+        url: "https://en.wikipedia.org/wiki/Library_of_Things"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · Relative Pronouns",
+      badge: "會考必考「關係代名詞」",
+      focusEn: "who / which / that (Relative Clauses)",
+      focus: "關係代名詞 who / which / that 引導形容詞子句",
+      whyWhenEn: "Want to add clear details right after a person or object—like 'a tool that saves money' or 'neighbors who share'? Use a relative pronoun ('who' for people, 'which' for things, and 'that' for both)! In Taiwan's junior high exams, watch three golden rules: (1) The verb after 'who/which/that' MUST agree with the antecedent (singular vs. plural); (2) NEVER use 'that' right after a comma (,) or a preposition; and (3) if the antecedent includes BOTH a person and a thing, or follows 'the only / the very / superlatives', choose 'that'!",
+      whyWhen: "想把兩句話合而為一、精準形容「什麼樣的人或物品」（例如：大家少用的『工具』、樂於分享的『鄰居』），就要用台灣國中九年級與會考必考大魔王「關係代名詞 who / which / that」！記住考場三大鐵則：(1) 先行詞是「人」用 who／that，「事物」用 which／that，後面動詞的單複數由「先行詞」決定；(2) 逗號（,）或介系詞後面「絕對不能用 that」；(3) 當先行詞同時包含「人＋物」，或前面出現最高級 / the only / all 等字時，關代只能選 that！",
+      tipEn: "Exam shortcut: Check what comes right BEFORE the blank! Person -> who/that; Thing -> which/that; Comma (,) before the blank -> NO 'that'! And when 'who/which/that' is followed by 'S + V' (acting as an object), it can even be omitted!",
+      tip: "考場秒殺口訣：先看空格前的「先行詞」是人還是物，再對照後面動詞單複數；看到「逗號 ,」立刻刪掉 that！如果關代後面已經有「主詞＋動詞」，代表關代當受詞，還可以省略喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "The Library of Things lends useful items that most people only need once or twice a year.",
+          zh: "物品圖書館出借大多數人一年只會用到一兩次的實用物品。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Students who share notes and study tips together often feel happier before exams.",
+          zh: "會一起分享筆記和讀書撇步的同學，在考前通常會覺得更開心踏實。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "This is the English storybook which my teacher recommended to our whole class.",
+          zh: "這就是我們老師推薦給全班同學看的那本英文故事書。"
+        }
+      ],
+      formulaEn: "[Antecedent: Person / Thing] + who / which / that + [Verb ... or S + V ...]",
+      formula: "先行詞（人 / 事物）+ who / which / that +（動詞... 或 主詞＋動詞...）",
+      formulaNoteEn: "Subject vs. Object check: When 'who/which/that' is followed directly by a verb (subject), it CANNOT be omitted; when it is followed by 'S + V' (object), you may drop it (e.g., 'the drill [that] I borrowed').",
+      formulaNote: "主格 vs. 受格關鍵判斷：關代後面「直接接動詞」時為主格，不可省略（如 tools which help us）；關代後面「接主詞＋動詞」時為受格，可省略（如 the drill [that] I borrowed yesterday）！"
+    },
+    discussion: {
+      questionEn: "London's Library of Things helps neighbors share items that they rarely use at home, like drills, tents, and sewing machines. If our class or school started a mini 'Library of Things,' what item would you put inside, and how would it help students?",
+      questionZh: "倫敦的物品圖書館讓鄰居分享家裡很少用到的物品（例如電鑽、帳篷和縫紉機）。如果我們班上或學校也成立一個迷你「物品圖書館」，你最想放進哪一樣大家偶爾才用得到的東西？它能怎麼幫到同學？",
+      starters: [
+        {
+          en: "I would put a ... that students only need when they ...",
+          zh: "我想放進一個同學只有……時才會用到的……"
+        },
+        {
+          en: "Students who join a school club or art project could borrow a ... which ...",
+          zh: "參加社團或做美術專題的同學可以借一個能夠……的……"
+        },
+        {
+          en: "Sharing things that sit in our drawers would help our class save ... and ...",
+          zh: "把放在抽屜生灰塵的東西拿出來分享，能幫全班省下……而且……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-26-rwanda-zipline-medical-drones",
     episode: "EP.14",
     date: "2026-12-26",
