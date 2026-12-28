@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-28-tokyo-avatar-robot-cafe",
+    episode: "EP.16",
+    date: "2026-12-28",
+    publishTime: "15:55",
+    navCat: "social",
+    themeGroupEn: "Inclusive Innovation",
+    themeGroup: "共融社會設計",
+    categoryEn: "Human-Centered Tech · Avatar Robot Café",
+    category: "暖心科技 · 分身機器人咖啡廳",
+    titleEn: "No AI Inside: How Tokyo's Avatar Robot Café Lets Bedridden 'Pilots' Serve Coffee from Home",
+    titleZh: "機器人店員裡面沒有 AI！東京「分身咖啡廳」讓臥床與身障朋友在家就能遠端上班聊聊天",
+    coverImage: "assets/post-2026-12-28-ep16.jpg",
+    storyParagraphs: [
+      "走進東京日本橋的「DAWN ver.β」咖啡廳，你會看到桌上坐著小巧可愛的白色機器人店員和你熱情打招呼，另一頭還有 120 公分高的機器人端著咖啡穩穩送餐。大多數客人第一眼都以為「這一定是最新 AI 機器人吧？」——錯！這些機器人裡面完全沒有人工智慧，每一舉手一投足，其實都是由遠在千里之外、住在自家或醫院病房的人類「領航員（Pilots）」即時遠端操控！他們之中有許多人是因為漸凍症（ALS）、脊髓損傷或嚴重疾病而無法自由出門的朋友，只要透過電腦、滑鼠，甚至只靠「眼球追蹤（eye-gaze tracking）」凝視螢幕，就能讓咖啡廳裡的機器人替自己點頭微笑、跟客人聊上幾句。",
+      "這個超暖心的點子，來自日本創辦人吉藤健太朗的親身經歷：他小時候曾因體弱長期休學在家、深感孤單，長大後便立志打造「心靈的輪椅（wheelchair for the heart）」，讓無法外出的人依然能工作、交朋友、感覺自己被需要。自 2021 年常設店開幕以來，這群遠端領航員已經累積超過 100 位！原來科技最厲害的魔法，不是把人變成多餘，而是替原本被門檻擋住的人，開出一扇能走進世界的門。"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "In Tokyo, cute white robots work in a warm café. They say hello, chat with guests, and bring hot coffee to the table!",
+          "There is no AI inside these robots. Each robot is moved by a real person at home who cannot go out—using a computer or just their eyes!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "When you visit Avatar Robot Café DAWN in Tokyo, you are greeted by friendly white robots called OriHime. Small robots sit on the tables to talk with guests, while taller ones roll around and carry trays of coffee. At first, many visitors think the robots are run by AI—but there is a heartwarming surprise!",
+          "Every robot is controlled in real time by a human 'pilot' working from home or a hospital bed. These pilots have illnesses or disabilities that make leaving home very hard. With a laptop or even simple eye movements, they can serve drinks, earn money, and make new friends every day."
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "At first glance, Avatar Robot Café DAWN ver.β in Nihonbashi, Tokyo, looks like a showcase for artificial intelligence. Sleek white robots greet customers at the door, take orders, and deliver freshly brewed coffee. Yet not a single line of AI decides what they say. Instead, each robot is operated remotely by a human 'pilot' who is living with a severe disability, chronic illness, or caregiving duty that keeps them indoors.",
+          "Created by robotics entrepreneur Kentaro Yoshifuji—who spent years isolated at home as a sick child—the café was designed to fight loneliness rather than replace workers. Using specialized computers or eye-tracking sensors, pilots from across Japan and abroad can wave, joke with visitors, and work as tele-baristas, proving that thoughtful technology opens doors for everyone."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Automation is often framed as a force that pushes human workers aside, yet Tokyo's Avatar Robot Café DAWN ver.β flips that narrative on its head. Opened as a permanent experimental space in June 2021 by OryLab Inc., the café replaces neither service nor empathy with algorithms: its OriHime and mobile OriHime-D units are telepresence avatars driven live by more than 100 remote 'pilots' who face severe mobility barriers, including people with ALS and long-term patients.",
+          "Inspired by founder Kentaro Yoshifuji's own childhood isolation, the system treats technology as a 'wheelchair for the heart.' Even pilots who can only move their eyes use gaze-tracking software to navigate the café floor, pour specialty drinks via tele-barista rigs, and share unscripted conversation—turning social isolation into meaningful employment and genuine human connection."
+        ]
+      }
+    },
+    followUpEn: "2021–2026 Update: Since opening its permanent Nihonbashi café in June 2021, OryLab's DAWN ver.β has grown to employ over 100 remote pilots across Japan and overseas—many of whom had never been able to hold a job before. Continuing strong into 2025–2026, the café offers walk-in coffee visits where table-top OriHime robots chat with guests, a 'Tele-Barista' counter where pilots brew custom orders remotely, and the reservation-only 'OriHime Diner' for 60-minute personal conversations.",
+    followUp: "最新動態追蹤（2021–2026）：自 2021 年 6 月於東京日本橋常設開幕以來，DAWN ver.β 咖啡廳已累積超過 100 位來自日本各地甚至海外的遠端領航員，其中許多人更是人生第一次擁有一份正式工作！邁入 2025–2026 年，咖啡廳持續推出多元體驗：包含免預約即可與桌上型 OriHime 聊天的門店咖啡時光、讓領航員遠端手沖特製飲品的「Tele-Barista 遠端咖啡師」吧台，以及能專享 60 分鐘深度對話的預約制「OriHime Diner」餐桌體驗。",
+    takeawaysEn: [
+      "Design with empathy, not just speed: The coolest inventions don't replace people—they include people who were left out. In group projects or school events, ask yourself: 'How can everyone join in with their own strengths?'",
+      "Use Passive Voice to spotlight the receiver: When the person or object receiving an action is the real focus (like 'The robot is controlled by a pilot'), switch to 'be + p.p.'—it makes your English sound crisp and natural!"
+    ],
+    takeaways: [
+      "真正厲害的科技，是「多拉一把」而不是「取代人」：無論做科展、辦班級活動或分組報告，多問一句「這個設計能讓每個人都參與嗎？」就能讓原本安靜或不便的同學一起發光！",
+      "看懂「主詞是東西」的英文描述秘密：當句子主詞是咖啡、機器人或規則（動作的承受者）時，英文常用「be + 過去分詞 (p.p.)」的被動語態來表達「被……」，讀外媒或寫會考閱讀都超順！"
+    ],
+    sources: [
+      {
+        title: "Avatar Robot Café DAWN ver.β — Official English Website (OryLab)",
+        url: "https://dawn2021.orylab.com/en/"
+      },
+      {
+        title: "OryLab Inc. — OriHime, OriHime-D & OriHime eye Overview",
+        url: "https://orylab.com/en/"
+      },
+      {
+        title: "Zenbird — Avatar Robot Cafe DAWN ver.β Feature",
+        url: "https://zenbird.life/brands/avatar-robot-cafe-dawn-ver-%ce%b2/"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · Passive Voice",
+      badge: "會考必考「被動語態」",
+      focusEn: "be + p.p. (+ by + Agent)",
+      focus: "被動語態：be 動詞 + 過去分詞 (p.p.) + (by 動作者)",
+      whyWhenEn: "When we care more about WHAT happens to something—like 'Coffee is served by a robot' or 'The café was opened in 2021'—we use the Passive Voice (be + past participle)! In Taiwan's junior high exams, remember three key checks: (1) Always match 'be' to BOTH tense and subject number (is/are, was/were, will be, has/have been); (2) Check whether the subject performs the action (active) or receives it (passive); and (3) Notice that 'by + agent' is often omitted when the doer is unknown or obvious, and certain phrases use other prepositions (e.g., 'be interested in', 'be surprised at', 'be filled with').",
+      whyWhen: "當我們想把焦點放在「誰／什麼東西被怎麼樣了」（例如：機器人『被』遠端操控、咖啡廳『在』2021 年被成立），就要使用台灣國中與會考超級大熱門「被動語態：be + p.p.」！考場三大得分關鍵：(1) be 動詞要跟著「時態」與「主詞單複數」變化（is/are、was/were、will be、has/have been），後面的動詞永遠固定用「過去分詞 p.p.」；(2) 先判斷主詞是自己「做動作」還是「被對待」；(3) 當動作者是大家或不明確時可省略 by ...，且固定搭配片語不一定要用 by（如 be interested in、be surprised at、be covered with）！",
+      tipEn: "Exam shortcut: Look at the subject! Can a robot or a cup of coffee act on its own? If NOT, pick 'be + p.p.'! And watch out for 'was/were + p.p.' when there is a past time marker like 'in 2021'.",
+      tip: "考場秒殺口訣：先看主詞「會不會自己做動作」！書不會自己寫、咖啡不會自己煮、機器人不會自己說話 -> 立刻選「be + p.p.」！看到 in 2021、yesterday 記得把 be 動詞改成 was / were！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "Every robot in the Tokyo café is controlled by a human pilot at home.",
+          zh: "這間東京咖啡廳裡的每一台機器人，都是由在家中的人類領航員所操控的。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Our class poster was designed by three students who love drawing.",
+          zh: "我們班的海報是由三位喜歡畫畫的同學一起設計的。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "Warm snacks and drinks are served at the school fair every year.",
+          zh: "每年的校慶園遊會都會供應熱騰騰的點心與飲料。"
+        }
+      ],
+      formulaEn: "[Receiver Subject] + be (am / is / are / was / were / will be) + p.p. (+ by [Agent])",
+      formula: "接受動作者（主詞）+ be 動詞（依時態與單複數變化）+ 過去分詞 p.p.（+ by 動作者）",
+      formulaNoteEn: "Active-to-passive swap: 'A pilot controls the robot.' -> 'The robot is controlled by a pilot.' (Object becomes the new Subject; Verb becomes 'be + p.p.').",
+      formulaNote: "主動變被動三步驟：(1) 把原本的「受詞」搬到最前面當主詞；(2) 動詞變成「be + p.p.」（時態不能變！）；(3) 原本的主詞加上「by」放後面（不需要強調誰做的就省略）。"
+    },
+    discussion: {
+      questionEn: "At Tokyo's Avatar Robot Café DAWN, technology helps people who cannot leave home work, chat, and make friends. If our school could design one inclusive tool or activity so that every student feels welcome, what would it be?",
+      questionZh: "在東京的「分身機器人咖啡廳」，科技讓無法出門的朋友也能工作、聊天和交朋友。如果我們學校也能設計一項「共融小工具或暖心活動」，讓每位不同狀況的同學都覺得被歡迎，你想設計什麼呢？",
+      starters: [
+        {
+          en: "If our school had a special tool that is shared by everyone, it could help students who ...",
+          zh: "如果學校有一項大家都可以使用的特別工具，它可以幫助那些……的同學"
+        },
+        {
+          en: "An inclusive event could be planned by our class so that shy or sick classmates can ...",
+          zh: "我們班可以一起策劃一個共融活動，讓比較害羞或生病請假的同學也能……"
+        },
+        {
+          en: "I believe true kindness is shown when we ...",
+          zh: "我相信真正的體貼，會在我們……的時候展現出來"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-27-london-library-of-things",
     episode: "EP.15",
     date: "2026-12-27",
