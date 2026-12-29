@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-29-kenya-ocean-sole-flip-flop-art",
+    episode: "EP.17",
+    date: "2026-12-29",
+    publishTime: "15:55",
+    navCat: "sustainability",
+    themeGroupEn: "Green Innovation",
+    themeGroup: "綠色永續創新",
+    categoryEn: "Marine Conservation · Flip-Flop Art",
+    category: "海洋保育 · 夾腳拖動物雕塑",
+    titleEn: "From Beach Trash to Rainbow Giraffes: How Kenya's 'Ocean Sole' Turns Lost Flip-Flops into Art and Jobs",
+    titleZh: "海灘垃圾變身彩虹長頸鹿！肯亞「Ocean Sole」把擱淺夾腳拖雕成動物藝術，守護海龜又創造就業",
+    coverImage: "assets/post-2026-12-29-ep17.jpg",
+    storyParagraphs: [
+      "你有想過，掉進海裡的舊夾腳拖最後都去哪裡了嗎？在東非肯亞的海岸線上，每年有數十萬隻來自各地的泡沫塑膠夾腳拖隨著洋流漂上岸，厚厚鋪滿沙灘，不僅危害海洋生物，更讓瀕危的海龜找不到地方挖沙產卵。1999 年，海洋生物學家茱莉・丘奇（Julie Church）在肯亞沿海做保育研究時，意外看見當地小朋友把撿來的彩色夾腳拖做成小玩具——這一幕讓她靈機一動：如果把令人頭痛的海灘垃圾變成藝術品呢？",
+      "她隨後創辦了社會企業「Ocean Sole」，邀集當地媽媽與木雕工藝師加入，把撿回來的夾腳拖刷洗乾淨、黏合成厚實的彩色泡棉磚，再一刀一刀雕刻成色彩繽紛的長頸鹿、大象與海龜雕塑！二十多年來，Ocean Sole 每年回收再造超過 75 萬隻廢棄夾腳拖，為當地創造約百位以上的穩定工作機會，更因為改用回收夾腳拖取代木材雕刻而少砍了許多樹木。原來只要換個角度，被海浪退回來的垃圾，也能變成守護海洋與撐起家庭的彩虹寶藏。"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "On beaches in Kenya, people find many old flip-flops in the sand. These lost shoes hurt sea turtles and make the ocean dirty.",
+          "Since 1999, a group called Ocean Sole has cleaned the beaches. Local artists wash the colorful shoes and carve them into cute giraffes and turtles!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "Have you ever wondered where lost flip-flops go? Along the coast of Kenya, millions of plastic flip-flops wash up on the beaches every year. Because the foam shoes do not break down easily, they pile up on the sand and block endangered sea turtles from laying eggs. In 1999, marine biologist Julie Church saw local children turning old flip-flops into toys—and that sparked a big idea.",
+          "She started Ocean Sole to turn ocean trash into colorful wildlife art. Since then, Ocean Sole has cleaned hundreds of thousands of flip-flops off beaches and waterways each year. Local artists wash the shoes, glue the bright layers into thick blocks, and carve them into giraffes, elephants, and sea turtles—creating steady jobs while keeping the sea clean!"
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "Billions of inexpensive foam flip-flops are produced around the world, and many end up drifting across the Indian Ocean onto East African shores. Back in 1999, while working in northern Kenya, marine conservationist Julie Church noticed that mounds of washed-up sandals were choking coastal habitats and stopping sea turtles from nesting. Seeing village kids craft toys from the colorful scraps inspired her to organize local mothers to clean, cut, and reshape the litter.",
+          "Over the years, that grassroots spark has grown into Ocean Sole, a celebrated social enterprise. Skilled Kenyan artisans—many of them former woodcarvers—compress and glue scrubbed flip-flops into rainbow foam blocks before hand-carving life-sized elephants, giraffes, and marine animals. By turning marine waste into sought-after sculptures, the workshop has created dignified jobs, saved trees from carving, and protected Kenya's beaches for more than two decades."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "Each year, vast quantities of non-biodegradable footwear enter rivers and ocean currents, eventually washing ashore in East Africa where coastal ecosystems pay the price. When marine biologist Julie Church worked along Kenya's Kiunga Marine National Reserve in 1999, she saw how thick blankets of discarded flip-flops threatened sea turtle nesting sites. Rather than treating the pollution as hopeless waste, she teamed up with local women who had already watched their children improvise toys from the bright rubber debris.",
+          "What began as a neighborhood cleanup has evolved into Ocean Sole, a circular social enterprise that pairs ecological restoration with sustainable livelihoods. For more than twenty-five years, the organization has rescued over 750,000 flip-flops annually, providing fair-wage employment to roughly 100 local collectors and master carvers. Transforming washed-up foam into bold wildlife sculptures doesn't just clear coastlines and curb microplastic runoff—it turns an everyday throwaway product into an unforgettable emblem of ocean stewardship."
+        ]
+      }
+    },
+    followUpEn: "Impact & Ongoing Work: Starting from a community conservation effort in 1999, Ocean Sole has grown into a global circular-art workshop based in Kenya. Through beach cleanups and upcycling, the team recycles over 750,000 discarded flip-flops—roughly 40 to 50+ tons of waste—in a typical year, while providing steady employment to around 100+ local artisans and coastal collectors and supporting conservation and school eco-education programs.",
+    followUp: "持續影響力追蹤：從 1999 年在肯亞海岸起步的社區保育行動，Ocean Sole 如今已發展成享譽國際的循環藝術工坊。透過定期淨灘與回收再製，團隊每年能清運並升級再造超過 75 萬隻廢棄夾腳拖（相當於約 40 至 50 公噸以上垃圾），並為當地約 100 多位工藝師與海岸清潔員提供穩定且有尊嚴的收入，同時將部分收益回饋給海龜保育與在地校園環境教育計畫。",
+    takeawaysEn: [
+      "See value where others see trash: A 'problem' like old flip-flops or scrap cardboard can become a cool art project or science solution when we look at it with curiosity and creativity!",
+      "Use 'have / has + p.p.' to share your progress: Whenever you want to show how long you've worked on a habit—like 'I have read English for 10 minutes every day since Monday'—the Present Perfect connects your past effort to today's pride!"
+    ],
+    takeaways: [
+      "在別人眼裡的「垃圾」中看見價值：不管是擱淺的夾腳拖，還是教室裡的廢紙箱與寶特瓶，只要多一點好奇心與創意，麻煩的垃圾也能變身校園美術或科展的亮點！",
+      "用「現在完成式」記錄自己的堅持：想跟老師或朋友分享「自己堅持了多久」（例如 I have practiced English for three weeks），記得用 have / has + p.p. 搭配 since 或 for，把過去的努力一路連到現在的成就感！"
+    ],
+    sources: [
+      {
+        title: "Ocean Sole — Official Global Website & Conservation Store",
+        url: "https://oceansole.com/"
+      },
+      {
+        title: "Ocean Sole Kenya — Local Workshop & Impact Overview",
+        url: "https://oceansolekenya.com/"
+      },
+      {
+        title: "CNN — Ocean Sole: Turning Washed-Up Flip-Flops into Art in Kenya",
+        url: "https://edition.cnn.com/2014/02/05/world/africa/ocean-sole-flip-flops/index.html"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · Present Perfect",
+      badge: "會考必考「現在完成式」",
+      focusEn: "have / has + p.p. (+ since / for)",
+      focus: "現在完成式：have / has + 過去分詞 (p.p.)（搭配 since / for）",
+      whyWhenEn: "When an action started in the past and STILL continues up to now—like 'Ocean Sole has cleaned beaches since 1999' or 'We have learned English for three years'—English uses the Present Perfect (have / has + past participle)! In Taiwan's junior high exams, remember three key rules: (1) Use 'since + a past starting point' (since 1999, since last year, since I was ten) and 'for + a length of time' (for 20 years, for three days); (2) NEVER pair 'have/has + p.p.' with a specific finished past time like 'yesterday' or 'in 1999' alone; and (3) Notice 'have been to' (visited before) vs. 'have gone to' (left and not back yet)!",
+      whyWhen: "想表達一個動作「從過去一直持續到現在」，或是「曾經有過什麼經驗」（例如：Ocean Sole 從 1999 年起就持續淨灘至今、我們已經學英文三年了），就要派出台灣國中與會考超級大熱門「現在完成式：have / has + 過去分詞 (p.p.)」！考場三大必殺重點：(1) 『since + 過去時間點』（如 since 1999、since last month、since + 過去式子句），而『for + 一段時間』（如 for two hours、for 20 years）；(2) 句尾若單獨出現 yesterday、two days ago、in 1999 等明確過去時間，只能用過去式，不能用現在完成式；(3) 必考陷阱辨析：have been to（曾經去過、已回來）vs. have gone to（已經去了、人不在這）！",
+      tipEn: "Exam shortcut: Spot 'since' or 'for + time length' in a sentence? Immediately look for 'have / has + p.p.'! And watch the subject: I/You/We/They -> have; He/She/It/A group -> has!",
+      tip: "考場秒殺口訣：看到「since + 過去時間點 / 過去式子句」或「for + 一段時間」，立刻找「have / has + p.p.」！單數主詞（像 Ocean Sole、she、it）別忘記把 have 換成 has 喔！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "Ocean Sole has turned millions of lost flip-flops into colorful sculptures since 1999.",
+          zh: "自 1999 年以來，Ocean Sole 已經把數百萬隻遺失的夾腳拖變成了色彩繽紛的雕塑。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "Our class has practiced this English dialogue for two weeks, so we feel very ready.",
+          zh: "我們班已經練習這段英文對話兩週了，所以大家都覺得很有把握。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "Have you ever reused an old bottle or plastic bag to make something useful?",
+          zh: "你曾經把舊瓶子或塑膠袋拿來改造成實用的東西嗎？"
+        }
+      ],
+      formulaEn: "[Subject] + have / has + p.p. (+ since [Starting Point] / for [Duration])",
+      formula: "主詞 + have / has + 過去分詞 p.p.（+ since 過去起點 / for 一段時間）",
+      formulaNoteEn: "Question & Experience check: To ask about life experience, move Have/Has to the front: 'Have you ever + p.p. ...?' Answer with 'Yes, I have.' or 'No, I haven't.'",
+      formulaNote: "問句與經驗句型切換：問別人「曾經……過嗎？」把 Have/Has 移到句首搭配 ever（Have you ever + p.p. ...?）；簡答只要用 Yes, I have. / No, I haven't. 即可！"
+    },
+    discussion: {
+      questionEn: "Ocean Sole artists turned ugly beach trash—old flip-flops—into bright wildlife sculptures that protect sea turtles and create jobs. What is one piece of everyday waste at school or home that could be turned into something useful or creative?",
+      questionZh: "Ocean Sole 的工藝師把海灘上令人頭痛的廢棄夾腳拖，變成了守護海龜又創造收入的繽紛動物雕塑。在學校或家裡，有沒有哪一種常見的「廢棄物或回收物」，其實也能被改造成實用或有創意的作品呢？",
+      starters: [
+        {
+          en: "At school, students have thrown away many ..., and we could turn them into ...",
+          zh: "在學校裡，大家常丟掉很多……，其實我們可以把它們改造成……"
+        },
+        {
+          en: "Since this semester started, our class has collected ... to reuse for ...",
+          zh: "自從這學期開始，我們班已經收集了……，準備拿來重複利用在……"
+        },
+        {
+          en: "I have never thought that ... could become art, because ...",
+          zh: "我從來沒想過……居然也能變成藝術品，因為……"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-28-tokyo-avatar-robot-cafe",
     episode: "EP.16",
     date: "2026-12-28",
