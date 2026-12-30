@@ -3,6 +3,144 @@
 // Insert new episodes at index 0 (newest first)
 window.MERIDIAN_BLOG_POSTS = [
   {
+    id: "2026-12-30-bangladesh-solar-floating-schools",
+    episode: "EP.18",
+    date: "2026-12-30",
+    publishTime: "15:55",
+    navCat: "education",
+    themeGroupEn: "Resilient Education",
+    themeGroup: "韌性教育創新",
+    categoryEn: "Climate & Learning · Solar Floating Schools",
+    category: "氣候適應教育 · 太陽能水上漂浮學校",
+    titleEn: "When Floods Block the Road, the Classroom Sails In: Bangladesh's Solar-Powered Floating Schools",
+    titleZh: "大水淹沒上學路，那就把教室開上船！孟加拉「太陽能漂浮學校」用太陽照亮課本，勇奪聯合國大獎",
+    coverImage: "assets/post-2026-12-30-ep18.jpg",
+    storyParagraphs: [
+      "如果每年雨季一來，家門口的馬路與學校操場就被大水淹沒好幾個月，孩子該怎麼上學？在南亞孟加拉地勢低窪的查蘭比爾（Chalan Beel）濕地，這曾是數萬個家庭每年的無奈日常。2002 年，在當地長大的建築師穆罕默德・雷茲萬（Mohammed Rezwan）決定換個思維：「如果孩子因為洪水來不了學校，那就讓學校自己開到孩子家門口吧！」他運用當地傳統造船工藝，打造出既是「校車」又是「教室」的太陽能漂浮學校（Shidhulai Swanirvar Sangstha）。",
+      "每天清晨，這些木造船校沿著河道挨家挨戶接學生上船，靠岸後立刻搖身一變成明亮的教室！船頂裝設的太陽能板不只替電燈和電風扇供電，還支援船上的筆記型電腦、網路與水上圖書館；到了傍晚，孩子也能把充滿電的太陽能小夜燈帶回家寫功課。二十多年來，這個暖心計畫已打造超過百艘太陽能教育船，陪伴約十萬名學生與家庭走過洪水的考驗，更在 2025 年 9 月榮獲聯合國教科文組織「孔子掃盲獎」肯定——原來遇到繞不過去的障礙時，只要換條水路，夢想一樣能準時靠岸。"
+    ],
+    leveledEnglish: {
+      "Pre-A1": {
+        label: "Pre-A1 Starter",
+        labelZh: "超入門",
+        hintEn: "Short, simple sentences with everyday starter words.",
+        hint: "基礎高頻字與極短句，適合暖身跟讀",
+        paragraphs: [
+          "In Bangladesh, big rains flood roads for months, so many kids cannot walk to school. A kind builder made wooden school boats!",
+          "Solar panels on each boat roof give power for bright lights, books, and laptops. If floods come, students can still learn happily on the water!"
+        ]
+      },
+      "A1-A2": {
+        label: "A1–A2 Core",
+        labelZh: "國中核心",
+        hintEn: "Clear everyday vocabulary aligned with junior high essentials.",
+        hint: "貼近台灣國中會考核心字彙與實用句型",
+        paragraphs: [
+          "What happens if heavy rain floods your neighborhood every year? In rural wetlands of Bangladesh, monsoon floods used to close schools for months. In 2002, architect Mohammed Rezwan had a brilliant thought: if students cannot come to school, the school will go to them! He started a program that turns traditional wooden boats into floating classrooms.",
+          "Each morning, the boat picks up students along the river and docks safely to start class. Solar panels on the roof power bright lights, books, and laptops—so learning never stops, rain or shine. Over the past twenty years, these solar boat schools have helped about 100,000 students keep reading and dreaming!"
+        ]
+      },
+      "B1": {
+        label: "B1 Intermediate",
+        labelZh: "進階閱讀",
+        hintEn: "Natural storytelling with richer connectors and real-world details.",
+        hint: "自然道地的敘事連接與完整細節",
+        paragraphs: [
+          "Every monsoon season in Bangladesh's Chalan Beel wetlands, rising rivers wash over roads and cut entire villages off from dry land. Growing up there, architect Mohammed Rezwan watched children lose months of schooling each year. In 2002, he founded the nonprofit Shidhulai Swanirvar Sangstha with a simple rule: if floodwaters block the path to the classroom, the classroom will sail right to the students' doorsteps.",
+          "Built by local boatmakers, each wooden vessel works as both a school bus and a solar-powered learning center. Photovoltaic panels on the curved roof run LED lamps, laptops, and mobile libraries filled with hundreds of books. In September 2025, the project won the UNESCO Confucius Prize for Literacy, proving that smart design and clean energy can protect a child's right to learn."
+        ]
+      },
+      "B2": {
+        label: "B2 Upper-Intermediate",
+        labelZh: "外媒深度",
+        hintEn: "Editorial-level analysis and nuanced public-life vocabulary.",
+        hint: "接近國際媒體評論語氣與公共議題詞彙",
+        paragraphs: [
+          "In low-lying river deltas like Bangladesh's Chalan Beel wetlands, intensifying monsoon floods routinely turn traditional brick-and-mortar schools into unreachable islands. Rather than waiting for dry ground, Bangladeshi architect Mohammed Rezwan launched Shidhulai Swanirvar Sangstha in 2002 to reimagine public education around water itself. His fleet of solar-powered wooden boats navigates flooded waterways to collect rural learners, functioning seamlessly as both school transport and climate-resilient classrooms.",
+          "Equipped with rooftop solar arrays, onboard laptops, internet access, and lending libraries, the boats keep lessons running even after sunset—when working youth and adults gather to study. Having built over 100 vessels serving roughly 100,000 students over two decades, the initiative earned the 2025 UNESCO Confucius Prize for Literacy, offering a hopeful global blueprint for adapting education to a changing climate."
+        ]
+      }
+    },
+    followUpEn: "2025–2026 Recognition & Impact: Since 2002, Shidhulai Swanirvar Sangstha has built over 100 solar-powered boats—including floating classrooms, libraries, health clinics, and agricultural training centers—reaching around 100,000 students and wetland residents. In September 2025, the program was awarded the prestigious 20th UNESCO Confucius Prize for Literacy in Qufu, China (and celebrated nationally by UNESCO Dhaka), spotlighting floating schools in 2026 as a global model for climate-resilient education.",
+    followUp: "最新動態追蹤（2025–2026）：自 2002 年創辦以來，Shidhulai Swanirvar Sangstha 已累計打造超過 100 艘太陽能船隻，涵蓋水上教室、漂浮圖書館、行動醫療船與農民培訓中心，累積服務約 10 萬名學生與濕地居民。2025 年 9 月，這項計畫在中國曲阜獲頒第 20 屆聯合國教科文組織「孔子掃盲獎」（UNESCO Confucius Prize for Literacy），並由 UNESCO 達卡辦事處舉行全國慶祝典禮；邁入 2026 年，孟加拉也將此模式納入氣候調適教育藍圖，持續啟發全球各地的韌性校園設計。",
+    takeawaysEn: [
+      "Change the route, not the goal: When floods blocked roads, Rezwan didn't give up on school—he put the school on water! When you hit a tough English unit or exam setback, try changing your study method instead of quitting.",
+      "Master 'If + Present Simple, S + will / can + V': Remember that English uses the Present Simple inside the 'If' condition—even when talking about tomorrow! Practice making one 'If' goal for the new year ahead."
+    ],
+    takeaways: [
+      "路不通就換條水路，但別放棄目標：大水淹沒陸地，建築師沒有等水退去，而是讓教室學會游泳！讀書或學英文卡關時也是如此——換個練習方法或找老師同學討論，一樣能順利靠岸。",
+      "記住「If 前現在、後未來」的黃金規則：在條件句裡，即使講的是明天的事（例如 If it rains tomorrow...），If 後面也絕對不能放 will，一定要用現在簡單式喔！"
+    ],
+    sources: [
+      {
+        title: "Shidhulai Swanirvar Sangstha — Official Website",
+        url: "https://www.shidhulai.org/"
+      },
+      {
+        title: "UNESCO — Confucius Prizes 2025: Transforming Lives Through Literacy",
+        url: "https://www.unesco.org/en/articles/unesco-confucius-prizes-2025-transforming-lives-through-literacy"
+      },
+      {
+        title: "The Daily Star — Shidhulai Swanirvar Sangstha Receives UNESCO Prize for Floating Schools",
+        url: "https://www.thedailystar.net/news/bangladesh/news/shidhulai-swanirvar-sangstha-receives-unesco-prize-floating-schools-4202351"
+      }
+    ],
+    grammar: {
+      badgeEn: "Exam Classic · First Conditional (If)",
+      badge: "會考必考「If 條件句」",
+      focusEn: "If + S + V (Present Simple), S + will / can + V",
+      focus: "條件句：If + 主詞 + 現在簡單式, 主詞 + will / can + 原形動詞",
+      whyWhenEn: "When we talk about a real future possibility—like 'If floods block the roads, the boat school will pick students up' or 'If we practice every day, our English will improve'—English uses the First Conditional! In Taiwan's junior high exams, watch out for three classic rules: (1) NEVER use 'will' inside the 'If' clause—always use the Present Simple (don't forget '-s/-es' for he/she/it, like 'If it rains...'); (2) The main clause uses 'will / can / may / should + base verb' (or an imperative); and (3) Don't confuse Conditional 'if' (如果) with Noun-Clause 'if' (是否) after 'ask / wonder / don't know'—ONLY 'whether/if = 是否' can take 'will'!",
+      whyWhen: "想表達「如果發生某個條件，接下來就會有什麼結果」（例如：如果明天洪水淹路，校船就會來接學生；如果我們每天練習，英文就會進步），就要用台灣國中與會考超級大魔王「If 條件句：前現在、後未來」！考場三大得分鐵則：(1) 表示「如果」的 If 副詞子句裡「絕不能出現 will」，即使有 tomorrow 或 next week 也要用「現在簡單式」代替未來式（第三人稱單數別忘了加 -s/-es，如 If it rains tomorrow...）；(2) 主要子句才用 will / can / should + 原形動詞（或祈使句）；(3) 超級陷阱辨析：放在 ask / wonder / don't know 後面的 if 是名詞子句「是否」，那種「是否」後面才可以放 will（如 I don't know if it will rain tomorrow.）！",
+      tipEn: "Exam shortcut: Spot 'If' meaning '如果'? Cross out 'will' in the If-part immediately! Pick Present Simple in the If-clause, and 'will + base verb' in the main result clause!",
+      tip: "考場秒殺口訣：看到「如果 If」立刻檢查緊跟在後面的動詞——「If 子句不放 will，單數主詞記得加 s」；另外一邊的主要子句才放 will / can！"
+    },
+    patterns: {
+      examples: [
+        {
+          contextEn: "Story Scene",
+          context: "故事場景",
+          en: "If heavy rain floods the village roads, the solar boat school will come to pick up the students.",
+          zh: "如果大雨淹沒了村莊道路，太陽能船校就會前來接學生上課。"
+        },
+        {
+          contextEn: "Campus Life",
+          context: "校園生活",
+          en: "If you review ten new English words before bed, you will remember them much better tomorrow.",
+          zh: "如果你在睡前複習十個新英文單字，明天就會記得更清楚。"
+        },
+        {
+          contextEn: "Daily Life",
+          context: "生活日常",
+          en: "We can finish our group poster before 4 p.m. if everyone helps with one small part.",
+          zh: "如果每個人都幫忙一小部分，我們就能在下午四點前完成分組海報。"
+        }
+      ],
+      formulaEn: "If + [S + Present Simple], [S + will / can + Base Verb]",
+      formula: "If + 主詞 + 現在簡單式, 主詞 + will / can + 原形動詞",
+      formulaNoteEn: "Punctuation & 'Unless' tip: Put a comma when 'If...' starts the sentence, and drop the comma when 'if...' is in the middle! Also remember 'If ... not' = 'Unless (除非)': 'Unless it rains, we will play outside.'",
+      formulaNote: "逗號與同義改寫提醒：If 子句放句首時中間要加逗號，放句中時不加逗號！另外「If ... not（如果不……）」常與「Unless（除非）」互換，如 Unless it rains, we will go out. = If it doesn't rain, we will go out."
+    },
+    discussion: {
+      questionEn: "Mohammed Rezwan turned monsoon floods from a reason to cancel school into a new way to bring solar-powered classrooms to students. If you could design one special 'mobile classroom' (on a boat, bus, train, or bike) for your school, where would it go and what would students learn inside?",
+      questionZh: "建築師雷茲萬沒有被季風洪水打敗，反而把教室搬上太陽能船，開到每個孩子家門口。如果你可以為學校設計一間專屬的「行動教室」（例如水上船校、圖書巴士、自然探索列車或單車教室），你會想讓它開去哪裡、在裡面學些什麼？",
+      starters: [
+        {
+          en: "If I design a mobile classroom on a ..., it will travel to ... so students can learn ...",
+          zh: "如果我設計一間在……上的行動教室，它會開往……，讓學生可以學習……"
+        },
+        {
+          en: "If our class studies on a solar-powered boat for one day, we will ...",
+          zh: "如果我們班有一整天能在太陽能船上上課，我們將會……"
+        },
+        {
+          en: "Even if the weather is bad, learning will continue if schools ...",
+          zh: "即使天氣不好，只要學校……，學習就能持續進行。"
+        }
+      ]
+    }
+  },
+  {
     id: "2026-12-29-kenya-ocean-sole-flip-flop-art",
     episode: "EP.17",
     date: "2026-12-29",
